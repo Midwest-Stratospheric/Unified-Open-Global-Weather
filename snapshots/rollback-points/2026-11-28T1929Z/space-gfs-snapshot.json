@@ -1,0 +1,569 @@
+{
+  "schema": "uogw.space_gfs_snapshot.v1",
+  "ok": true,
+  "date_utc": "2026-11-28",
+  "generated_at_utc": "2026-11-28T13:16:25Z",
+  "data_vs_telemetry": {
+    "live_telemetry": "Serial/APRS/WSPR/GPS packets from an MSDS payload or a radiosonde while it is transmitting in flight.",
+    "near_real_time_products": "SWPC Kp and GOES X-rays update frequently from operational sensors \u2014 still not MSDS flight telemetry.",
+    "model_forecast": "NOAA GFS (and Open-Meteo GFS seamless) are predicted grids, not measured balloon or radiosonde paths.",
+    "archive_counts": "Illinois radiosonde 3-day counts come from public RAOB archives (launch schedule times), not live trackers on each balloon."
+  },
+  "space": {
+    "ok": true,
+    "source": "NOAA SWPC",
+    "data_class": "near_real_time_space_environment",
+    "not_telemetry": "These are space-environment monitors (ground/satellite instruments), not MSDS balloon payload telemetry and not radiosonde tracks.",
+    "kp_latest": {
+      "time_tag": "2026-11-28T13:12:00",
+      "kp_index": 3,
+      "estimated_kp": 3.0,
+      "kp": "3Z"
+    },
+    "xray_latest": {
+      "time_tag": "2026-11-28T13:12:00Z",
+      "satellite": 18,
+      "flux": 4.5656733504984004e-07,
+      "observed_flux": 4.606519041772117e-07,
+      "electron_correction": 4.084555804695356e-09,
+      "electron_contaminaton": false,
+      "energy": "0.1-0.8nm"
+    },
+    "kp_series": [
+      {
+        "time": "2026-11-28T12:25:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:26:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:27:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:28:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:29:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:30:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:31:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:32:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:33:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:34:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:35:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:36:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:37:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:38:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:39:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:40:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:41:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:42:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:43:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:44:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:45:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:46:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:47:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:48:00",
+        "kp": 2
+      },
+      {
+        "time": "2026-11-28T12:49:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T12:50:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T12:51:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T12:52:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T12:53:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T12:54:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T12:55:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T12:56:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T12:57:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T12:58:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T12:59:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:00:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:01:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:02:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:03:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:04:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:05:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:06:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:07:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:08:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:09:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:10:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:11:00",
+        "kp": 3
+      },
+      {
+        "time": "2026-11-28T13:12:00",
+        "kp": 3
+      }
+    ],
+    "xray_series_tail": [
+      {
+        "time": "2026-11-28T12:58:00Z",
+        "flux": 5.002251057817375e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T12:58:00Z",
+        "flux": 4.902697696707037e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T12:59:00Z",
+        "flux": 4.866244296408695e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T12:59:00Z",
+        "flux": 4.928720613861515e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:00:00Z",
+        "flux": 5.3880904182790346e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:00:00Z",
+        "flux": 4.968565008311998e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:01:00Z",
+        "flux": 5.834279281913268e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:01:00Z",
+        "flux": 4.951614300807705e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:02:00Z",
+        "flux": 5.619377407839465e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:02:00Z",
+        "flux": 4.895131269222475e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:03:00Z",
+        "flux": 5.962272897619414e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:03:00Z",
+        "flux": 4.864542688665097e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:04:00Z",
+        "flux": 5.221286514256462e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:04:00Z",
+        "flux": 4.790077809957438e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:05:00Z",
+        "flux": 4.739814318810431e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:05:00Z",
+        "flux": 4.715745092198631e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:06:00Z",
+        "flux": 4.947509957275997e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:06:00Z",
+        "flux": 4.6827992150610953e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:07:00Z",
+        "flux": 4.535648301384754e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:07:00Z",
+        "flux": 4.653593919101695e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:08:00Z",
+        "flux": 2.817996280768398e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:08:00Z",
+        "flux": 4.6601118697253696e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:09:00Z",
+        "flux": 2.917095676124859e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:09:00Z",
+        "flux": 4.6124694108584663e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:10:00Z",
+        "flux": 2.2529398346904372e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:10:00Z",
+        "flux": 4.643453053176927e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:11:00Z",
+        "flux": 1.6294416926854183e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:11:00Z",
+        "flux": 4.5936107540001103e-07,
+        "energy": "0.1-0.8nm"
+      },
+      {
+        "time": "2026-11-28T13:12:00Z",
+        "flux": 2.2108046504598633e-09,
+        "energy": "0.05-0.4nm"
+      },
+      {
+        "time": "2026-11-28T13:12:00Z",
+        "flux": 4.5656733504984004e-07,
+        "energy": "0.1-0.8nm"
+      }
+    ]
+  },
+  "gfs": {
+    "ok": true,
+    "model": "NOAA GFS (via Open-Meteo gfs_seamless)",
+    "data_class": "numerical_weather_prediction_model",
+    "not_telemetry": "GFS is a forecast model grid, not observations from a balloon, radiosonde, or live tracker.",
+    "site": {
+      "lat": 39.299,
+      "lon": -87.992,
+      "name": "Casey, IL"
+    },
+    "current": {
+      "time": "2026-11-28T07:15",
+      "interval": 900,
+      "temperature_2m": 0.9,
+      "relative_humidity_2m": 87,
+      "pressure_msl": 1009.6,
+      "wind_speed_10m": 14.0,
+      "wind_gusts_10m": 25.9,
+      "weather_code": 0
+    },
+    "hourly": {
+      "time": [
+        "2026-11-28T00:00",
+        "2026-11-28T01:00",
+        "2026-11-28T02:00",
+        "2026-11-28T03:00",
+        "2026-11-28T04:00",
+        "2026-11-28T05:00",
+        "2026-11-28T06:00",
+        "2026-11-28T07:00",
+        "2026-11-28T08:00",
+        "2026-11-28T09:00",
+        "2026-11-28T10:00",
+        "2026-11-28T11:00",
+        "2026-11-28T12:00",
+        "2026-11-28T13:00",
+        "2026-11-28T14:00",
+        "2026-11-28T15:00",
+        "2026-11-28T16:00",
+        "2026-11-28T17:00",
+        "2026-11-28T18:00",
+        "2026-11-28T19:00",
+        "2026-11-28T20:00",
+        "2026-11-28T21:00",
+        "2026-11-28T22:00",
+        "2026-11-28T23:00",
+        "2026-11-29T00:00",
+        "2026-11-29T01:00",
+        "2026-11-29T02:00",
+        "2026-11-29T03:00",
+        "2026-11-29T04:00",
+        "2026-11-29T05:00",
+        "2026-11-29T06:00",
+        "2026-11-29T07:00",
+        "2026-11-29T08:00",
+        "2026-11-29T09:00",
+        "2026-11-29T10:00",
+        "2026-11-29T11:00"
+      ],
+      "temperature_2m": [
+        1.7,
+        1.6,
+        1.7,
+        1.6,
+        1.6,
+        2.2,
+        1.3,
+        0.9,
+        2.1,
+        4.2,
+        6.0,
+        7.0,
+        8.2,
+        9.3,
+        9.8,
+        9.6,
+        8.3,
+        6.8,
+        5.9,
+        5.5,
+        5.3,
+        5.0,
+        4.9,
+        5.2,
+        4.9,
+        4.9,
+        5.2,
+        4.7,
+        4.2,
+        5.1,
+        5.5,
+        5.8,
+        6.0,
+        6.2,
+        6.5,
+        6.5
+      ],
+      "cape": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_msl": [
+        1011.5,
+        1011.3,
+        1011.0,
+        1010.6,
+        1010.2,
+        1009.8,
+        1010.5,
+        1009.7,
+        1009.5,
+        1010.1,
+        1009.5,
+        1008.5,
+        1008.0,
+        1008.6,
+        1009.0,
+        1008.4,
+        1008.3,
+        1009.1,
+        1008.9,
+        1009.0,
+        1009.2,
+        1009.7,
+        1009.3,
+        1008.9,
+        1010.4,
+        1010.0,
+        1009.6,
+        1009.4,
+        1008.4,
+        1007.6,
+        1007.1,
+        1006.4,
+        1005.5,
+        1004.5,
+        1003.6,
+        1002.2
+      ]
+    },
+    "upstream_noaa_nomads": "https://nomads.ncep.noaa.gov/"
+  },
+  "nomads": {
+    "ok": true,
+    "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod/",
+    "filter_ui": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl",
+    "note": "NCEP NOMADS serves full GFS GRIB2 cycles; Open-Meteo provides a convenient subset for hub charts.",
+    "data_class": "model_file_archive_distribution"
+  },
+  "charts": {
+    "kp": "visuals/latest/space-kp-index.png",
+    "xray": "visuals/latest/space-goes-xray.png",
+    "gfs_casey": "visuals/latest/gfs-casey-forecast.png"
+  },
+  "curator": "Aerostratospheric",
+  "hub": "https://midwestsds.com/msds-data-hub.html#space-data"
+}
