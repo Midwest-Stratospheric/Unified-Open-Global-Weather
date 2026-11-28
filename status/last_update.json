@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-11-27T19:06:10Z",
+  "generated_at_utc": "2026-11-28T16:39:49Z",
   "catalog_datasets": 38,
-  "layer_json_files": 1712,
+  "layer_json_files": 1726,
   "sources": {
     "anomaly": {
       "source": "uogw-anomaly-detection",
       "ok": true,
       "schema": "uogw.anomaly_report.v2",
-      "date": "2026-11-26",
-      "total": 5,
-      "alerts": 4,
-      "data_entry": "data/entries/2026-11-26/anomaly-report.json",
-      "generated_at_utc": "2026-11-26T19:12:31Z"
+      "date": "2026-11-27",
+      "total": 3,
+      "alerts": 1,
+      "data_entry": "data/entries/2026-11-27/anomaly-report.json",
+      "generated_at_utc": "2026-11-27T19:06:51Z"
     },
     "baseline": {
       "source": "uogw-rolling-baseline",
@@ -23,26 +23,26 @@
     "charts": {
       "source": "uogw-charts",
       "ok": true,
-      "date": "2026-11-27",
-      "generated_at_utc": "2026-11-27T18:38:00Z"
+      "date": "2026-11-28",
+      "generated_at_utc": "2026-11-28T16:25:29Z"
     },
     "component-snapshots": {
       "ok": true,
-      "date": "2026-11-27",
-      "generated_at_utc": "2026-11-27T17:40:05Z"
+      "date": "2026-11-28",
+      "generated_at_utc": "2026-11-28T13:49:07Z"
     },
     "fair": {
       "source": "uogw-fair-metadata",
       "ok": true,
-      "date": "2026-11-26",
-      "data_entry": "data/entries/2026-11-26/fair-metadata.json",
-      "generated_at_utc": "2026-11-26T19:16:29Z"
+      "date": "2026-11-27",
+      "data_entry": "data/entries/2026-11-27/fair-metadata.json",
+      "generated_at_utc": "2026-11-27T19:10:32Z"
     },
     "global-samples": {
       "source": "open-meteo-samples",
       "ok": true,
       "city_count": 34,
-      "ok_count": 34,
+      "ok_count": 31,
       "country_count": 30,
       "countries": [
         "AE",
@@ -76,22 +76,22 @@
         "US",
         "ZA"
       ],
-      "data_entry": "data/entries/2026-11-27/global-cities.json",
-      "generated_at_utc": "2026-11-27T14:29:49Z"
+      "data_entry": "data/entries/2026-11-28/global-cities.json",
+      "generated_at_utc": "2026-11-28T13:45:36Z"
     },
     "heal": {
       "schema": "uogw.heal_actions.v1",
-      "generated_at_utc": "2026-11-27T01:11:39Z",
+      "generated_at_utc": "2026-11-28T00:44:24Z",
       "actions": [
         {
-          "rollback_point": "2026-11-27T0111Z"
+          "rollback_point": "2026-11-28T0044Z"
         }
       ]
     },
     "health": {
       "schema": "uogw.health_report.v1",
-      "date_utc": "2026-11-27",
-      "generated_at_utc": "2026-11-27T01:11:39Z",
+      "date_utc": "2026-11-28",
+      "generated_at_utc": "2026-11-28T00:44:24Z",
       "ok": true,
       "critical_fail": false,
       "checks": [
@@ -186,7 +186,7 @@
       ],
       "heal_actions": [
         {
-          "rollback_point": "2026-11-27T0111Z"
+          "rollback_point": "2026-11-28T0044Z"
         }
       ],
       "redispatch_workflows": [],
@@ -203,21 +203,21 @@
     },
     "hub-endpoints": {
       "ok": true,
-      "date": "2026-11-27",
-      "generated_at_utc": "2026-11-27T18:38:02Z"
+      "date": "2026-11-28",
+      "generated_at_utc": "2026-11-28T16:25:31Z"
     },
     "igra": {
       "source": "noaa-igra",
       "ok": true,
       "station_count": 2931,
       "file_count": 0,
-      "data_entry": "data/entries/2026-11-27/igra-index.json",
-      "generated_at_utc": "2026-11-27T16:55:11Z"
+      "data_entry": "data/entries/2026-11-28/igra-index.json",
+      "generated_at_utc": "2026-11-28T15:45:59Z"
     },
     "illinois-radiosonde-count": {
       "ok": true,
-      "generated_at_utc": "2026-11-27T14:23:56Z",
-      "launches_3_days": 6,
+      "generated_at_utc": "2026-11-28T14:32:56Z",
+      "launches_3_days": 5,
       "devices_likely_aloft": 0
     },
     "international": {
@@ -226,24 +226,24 @@
       "ghcn_station_count": 133041,
       "ghcn_country_count": 218,
       "foreign_source_count": 18,
-      "generated_at_utc": "2026-11-27T15:26:43Z"
+      "generated_at_utc": "2026-11-28T14:25:32Z"
     },
     "msds-ground": {
       "source": "msds-casey-ground",
       "ok": true,
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "observation_count": 24,
-      "data_entry": "data/entries/2026-11-26/casey-hourly.json",
-      "generated_at_utc": "2026-11-27T16:43:14Z"
+      "data_entry": "data/entries/2026-11-27/casey-hourly.json",
+      "generated_at_utc": "2026-11-28T15:41:12Z"
     },
     "msds-xsense": {
       "source": "msds-casey-xsense",
       "ok": true,
-      "date": "2026-11-19",
-      "observation_count": 2,
-      "native_sample_count": 3,
-      "data_entry": "data/entries/2026-11-19/casey-xsense.json",
-      "generated_at_utc": "2026-11-27T19:02:24Z"
+      "date": "2026-11-26",
+      "observation_count": 24,
+      "native_sample_count": 1440,
+      "data_entry": "data/entries/2026-11-26/casey-xsense.json",
+      "generated_at_utc": "2026-11-27T19:06:15Z"
     },
     "ndbc": {
       "source": "ndbc",
@@ -260,20 +260,20 @@
         "46029"
       ],
       "realtime_observation_count": 6,
-      "data_entry": "data/entries/2026-11-27/ndbc-realtime.json",
-      "generated_at_utc": "2026-11-27T17:39:39Z"
+      "data_entry": "data/entries/2026-11-28/ndbc-realtime.json",
+      "generated_at_utc": "2026-11-28T16:24:57Z"
     },
     "ozone-health": {
       "ok": true,
-      "date": "2026-11-27",
-      "generated_at_utc": "2026-11-27T18:59:42Z",
+      "date": "2026-11-28",
+      "generated_at_utc": "2026-11-28T16:25:24Z",
       "casey_band": "good"
     },
     "pre-tornado-clark": {
       "ok": true,
-      "date": "2026-11-27",
-      "generated_at_utc": "2026-11-27T18:52:07Z",
-      "score": 31,
+      "date": "2026-11-28",
+      "generated_at_utc": "2026-11-28T10:49:10Z",
+      "score": 26,
       "level": "elevated"
     },
     "research-package": {
@@ -288,22 +288,22 @@
       "source": "uogw-satellite-radiance",
       "ok": true,
       "product_count": 6,
-      "data_entry": "data/entries/2026-11-26/satellite-radiance-index.json",
-      "generated_at_utc": "2026-11-26T19:25:33Z"
+      "data_entry": "data/entries/2026-11-27/satellite-radiance-index.json",
+      "generated_at_utc": "2026-11-27T19:21:20Z"
     },
     "science-analytics": {
       "source": "uogw-science-analytics",
       "ok": true,
-      "date": "2026-11-26",
-      "generated_at_utc": "2026-11-26T21:36:21Z",
-      "data_entry": "data/entries/2026-11-26/science-analytics.json",
+      "date": "2026-11-27",
+      "generated_at_utc": "2026-11-27T21:20:16Z",
+      "data_entry": "data/entries/2026-11-27/science-analytics.json",
       "highlight_count": 5
     },
     "space-gfs": {
       "ok": true,
-      "generated_at_utc": "2026-11-27T12:46:49Z",
+      "generated_at_utc": "2026-11-28T13:16:25Z",
       "space_ok": true,
-      "gfs_ok": false,
+      "gfs_ok": true,
       "nomads_ok": true
     }
   },
