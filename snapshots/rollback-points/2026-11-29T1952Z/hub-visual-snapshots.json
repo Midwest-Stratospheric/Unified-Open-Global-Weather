@@ -1,0 +1,180 @@
+{
+  "schema": "uogw.hub_visual_snapshots.v1",
+  "ok": true,
+  "date_utc": "2026-11-29",
+  "generated_at_utc": "2026-11-29T18:20:09Z",
+  "heat": {
+    "title": "Heat & humidity snapshot",
+    "global_temp_f": {
+      "n": 34,
+      "min": 17.6,
+      "max": 87.6,
+      "mean": 57.368,
+      "median": 55.4,
+      "pstdev": 19.766
+    },
+    "global_rh": {
+      "n": 34,
+      "min": 17.0,
+      "max": 100.0,
+      "mean": 72.265,
+      "median": 74.0,
+      "pstdev": 19.344
+    },
+    "casey_temp_f": {
+      "n": 24,
+      "min": 34.5,
+      "max": 52.5,
+      "mean": 42.017,
+      "median": 42.35,
+      "pstdev": 6.142
+    },
+    "heat_index_flags": [
+      {
+        "name": "Lagos, NG",
+        "temperature_f": 87.6,
+        "relative_humidity_pct": 71,
+        "heat_index_f": 99.7,
+        "level": "extreme_caution"
+      }
+    ],
+    "extremes": {
+      "hottest": {
+        "name": "Lagos, NG",
+        "id": "lagos_ng",
+        "temperature_c": 30.9,
+        "temperature_f": 87.6,
+        "lat": 6.5244,
+        "lon": 3.3792,
+        "country": "NG"
+      },
+      "coldest": {
+        "name": "Anchorage, AK, US",
+        "id": "anchorage_us",
+        "temperature_c": -8.0,
+        "temperature_f": 17.6,
+        "lat": 61.2181,
+        "lon": -149.9003,
+        "country": "US"
+      }
+    }
+  },
+  "marine": {
+    "title": "Marine NDBC snapshot",
+    "station_count": 6,
+    "rows": [
+      {
+        "station": "46026",
+        "wave_height_m": null,
+        "water_temp_f": 61.0,
+        "air_temp_f": null
+      },
+      {
+        "station": "44025",
+        "wave_height_m": 0.9,
+        "water_temp_f": 63.5,
+        "air_temp_f": null
+      },
+      {
+        "station": "46013",
+        "wave_height_m": null,
+        "water_temp_f": null,
+        "air_temp_f": 57.9
+      },
+      {
+        "station": "46042",
+        "wave_height_m": null,
+        "water_temp_f": 64.6,
+        "air_temp_f": 62.4
+      },
+      {
+        "station": "41008",
+        "wave_height_m": null,
+        "water_temp_f": null,
+        "air_temp_f": 78.3
+      },
+      {
+        "station": "46029",
+        "wave_height_m": null,
+        "water_temp_f": 58.8,
+        "air_temp_f": 58.1
+      }
+    ]
+  },
+  "casey": {
+    "title": "Casey local conditions",
+    "date": "2026-11-28",
+    "observation_count": 24,
+    "temp_f_min": 34.5,
+    "temp_f_max": 52.5,
+    "temp_f_mean": 42.0,
+    "hourly": [
+      {
+        "time": "2026-11-28T12:00",
+        "temperature_f": 49.5,
+        "humidity": 64
+      },
+      {
+        "time": "2026-11-28T13:00",
+        "temperature_f": 51.3,
+        "humidity": 64
+      },
+      {
+        "time": "2026-11-28T14:00",
+        "temperature_f": 52.5,
+        "humidity": 52
+      },
+      {
+        "time": "2026-11-28T15:00",
+        "temperature_f": 52.0,
+        "humidity": 55
+      },
+      {
+        "time": "2026-11-28T16:00",
+        "temperature_f": 50.0,
+        "humidity": 61
+      },
+      {
+        "time": "2026-11-28T17:00",
+        "temperature_f": 46.8,
+        "humidity": 62
+      },
+      {
+        "time": "2026-11-28T18:00",
+        "temperature_f": 43.7,
+        "humidity": 69
+      },
+      {
+        "time": "2026-11-28T19:00",
+        "temperature_f": 42.8,
+        "humidity": 72
+      },
+      {
+        "time": "2026-11-28T20:00",
+        "temperature_f": 42.1,
+        "humidity": 77
+      },
+      {
+        "time": "2026-11-28T21:00",
+        "temperature_f": 42.1,
+        "humidity": 78
+      },
+      {
+        "time": "2026-11-28T22:00",
+        "temperature_f": 42.6,
+        "humidity": 80
+      },
+      {
+        "time": "2026-11-28T23:00",
+        "temperature_f": 43.3,
+        "humidity": 77
+      }
+    ]
+  },
+  "charts": {
+    "heat": "visuals/latest/hub-heat-cities.png",
+    "pressure": "visuals/latest/pressure-wind-sample.png",
+    "marine": "visuals/latest/hub-marine-waves.png",
+    "casey": "visuals/latest/hub-casey-recent.png"
+  }
+}
