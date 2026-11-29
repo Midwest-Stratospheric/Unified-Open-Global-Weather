@@ -2,7 +2,7 @@
   "schema": "uogw.pre_tornado_clark.v1",
   "ok": true,
   "date_utc": "2026-11-29",
-  "generated_at_utc": "2026-11-29T08:39:23Z",
+  "generated_at_utc": "2026-11-29T09:20:50Z",
   "site": {
     "name": "Clark County, Illinois (Casey area)",
     "county": "Clark",
@@ -13,10 +13,10 @@
   },
   "disclaimer": "RESEARCH SCREENING ONLY. This is NOT a National Weather Service watch, warning, or forecast. Tornadoes can occur with little notice. Always follow NWS, local emergency management, and NOAA Weather Radio.",
   "probability_research": {
-    "score_0_to_100": 24,
-    "level": "quiet",
-    "level_label": "Quiet",
-    "meaning": "Background conditions. No elevated pre-tornado research signals for Clark County in this automated screen.",
+    "score_0_to_100": 29,
+    "level": "elevated",
+    "level_label": "Elevated",
+    "meaning": "Some instability/moisture/wind factors are rising. Stay weather-aware; this is not an official watch.",
     "method": "Weighted composite of CAPE, lifted index, CIN, dewpoint moisture, wind gust proxy, and 3-hour pressure tendency from Open-Meteo near Casey, IL. Not calibrated storm probability."
   },
   "components": {
@@ -27,7 +27,7 @@
     },
     "lifted_index": {
       "points": 1,
-      "value": 13.2,
+      "value": 12.7,
       "note": "Stable LI"
     },
     "cin": {
@@ -37,33 +37,33 @@
     },
     "moisture": {
       "points": 2,
-      "value": 3.9,
+      "value": 4.0,
       "note": "Dry"
     },
     "wind": {
       "points": 7,
-      "value": 19.4,
+      "value": 19.1,
       "note": "Moderate gusts"
     },
     "pressure_tendency": {
-      "points": 2,
-      "value": null,
-      "note": "Tendency unavailable"
+      "points": 7,
+      "value": -1.9,
+      "note": "Falling pressure"
     }
   },
   "observations": {
     "cape_jkg": 0.0,
     "cin_jkg": 0.0,
-    "lifted_index": 13.2,
-    "dewpoint_c": 3.9,
-    "dewpoint_f": 39.0,
-    "relative_humidity_pct": 82.0,
-    "wind_speed_kmh": 9.9,
-    "wind_gusts_kmh": 19.4,
-    "pressure_msl_hpa": 1009.5,
-    "pressure_tendency_3h_hpa": null,
-    "temperature_c": 6.7,
-    "temperature_f": 44.1
+    "lifted_index": 12.7,
+    "dewpoint_c": 4.0,
+    "dewpoint_f": 39.2,
+    "relative_humidity_pct": 83.0,
+    "wind_speed_kmh": 10.5,
+    "wind_gusts_kmh": 19.1,
+    "pressure_msl_hpa": 1008.4,
+    "pressure_tendency_3h_hpa": -1.9,
+    "temperature_c": 6.6,
+    "temperature_f": 43.9
   },
   "trend_hourly": [
     {
