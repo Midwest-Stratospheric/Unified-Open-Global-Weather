@@ -2,7 +2,7 @@
 
 Temperatures shown in **Fahrenheit (°F)**. Generated automatically from repository data.
 
-_Generated at 2026-12-01T03:59:16Z UTC · Aerostratospheric_
+_Generated at 2026-12-01T23:19:32Z UTC · Aerostratospheric_
 
 ## PNG charts
 
@@ -84,6 +84,6 @@ pie showData
 |--------|-------|
 | Date UTC | 2026-12-01 |
 | Cities OK | 34 |
-| City T min/max °F | 9.3 / 88.5 |
+| City T min/max °F | 19.6 / 82.2 |
 | Anomaly total | 5 |
 
