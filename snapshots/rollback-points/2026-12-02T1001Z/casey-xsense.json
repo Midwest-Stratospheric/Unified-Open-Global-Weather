@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-30",
+  "site": {
+    "name": "Casey, Illinois \u2014 MSDS ground station",
+    "latitude": 39.2992,
+    "longitude": -87.9925,
+    "elevation_m": 200,
+    "timezone": "America/Chicago",
+    "instrument": "X-Sense thermo-hygrometer"
+  },
+  "source": {
+    "provider": "X-Sense",
+    "kind": "in-situ ground station email export",
+    "email_from": "support@x-sense-iot.com",
+    "filename": "2026-11-30.csv",
+    "raw_file": "layers/ground/casey/xsense/raw/2026-11-30.csv",
+    "retrieved_at_utc": "2026-12-01T19:04:54Z",
+    "curator": "Aerostratospheric"
+  },
+  "data_kind": "in_situ_observations",
+  "native_interval": "1min",
+  "product_interval": "hourly",
+  "observation_count": 2,
+  "native_sample_count": 2,
+  "stats": {
+    "temperature_c_min": 21.78,
+    "temperature_c_max": 22.61,
+    "temperature_c_mean": 22.2,
+    "temperature_f_min": 71.2,
+    "temperature_f_max": 72.7,
+    "temperature_f_mean": 71.95,
+    "relative_humidity_pct_min": 38.0,
+    "relative_humidity_pct_max": 42.1,
+    "relative_humidity_pct_mean": 40.0
+  },
+  "observations": [
+    {
+      "time": "2026-11-30T00:00:00",
+      "sample_count": 1,
+      "temperature_f": 71.2,
+      "temperature_c": 21.78,
+      "temperature_f_min": 71.2,
+      "temperature_f_max": 71.2,
+      "relative_humidity_pct": 42.1,
+      "relative_humidity_pct_min": 42.1,
+      "relative_humidity_pct_max": 42.1
+    },
+    {
+      "time": "2026-11-30T23:00:00",
+      "sample_count": 1,
+      "temperature_f": 72.7,
+      "temperature_c": 22.61,
+      "temperature_f_min": 72.7,
+      "temperature_f_max": 72.7,
+      "relative_humidity_pct": 38.0,
+      "relative_humidity_pct_min": 38.0,
+      "relative_humidity_pct_max": 38.0
+    }
+  ],
+  "meta": {
+    "generator": "uogw/ingest_xsense_ground.py",
+    "uogw": true,
+    "native_dates": [
+      "2026-11-30"
+    ]
+  }
+}
