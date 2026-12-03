@@ -2,57 +2,85 @@
   "schema": "uogw.hub_visual_snapshots.v1",
   "ok": true,
   "date_utc": "2026-12-03",
-  "generated_at_utc": "2026-12-03T07:31:29Z",
+  "generated_at_utc": "2026-12-03T12:04:40Z",
   "heat": {
     "title": "Heat & humidity snapshot",
     "global_temp_f": {
       "n": 34,
-      "min": 19.6,
-      "max": 82.2,
-      "mean": 55.859,
-      "median": 59.2,
-      "pstdev": 18.656
+      "min": 16.7,
+      "max": 97.0,
+      "mean": 57.547,
+      "median": 55.15,
+      "pstdev": 20.151
     },
     "global_rh": {
       "n": 34,
-      "min": 45.0,
-      "max": 100.0,
-      "mean": 77.676,
-      "median": 83.5,
-      "pstdev": 16.271
+      "min": 20.0,
+      "max": 98.0,
+      "mean": 75.765,
+      "median": 83.0,
+      "pstdev": 19.894
     },
     "casey_temp_f": {
       "n": 24,
-      "min": 30.6,
-      "max": 49.5,
-      "mean": 38.263,
-      "median": 37.65,
-      "pstdev": 6.528
+      "min": 34.7,
+      "max": 57.7,
+      "mean": 45.483,
+      "median": 48.55,
+      "pstdev": 7.977
     },
     "heat_index_flags": [
       {
+        "name": "Singapore, SG",
+        "temperature_f": 89.8,
+        "relative_humidity_pct": 65,
+        "heat_index_f": 102.1,
+        "level": "extreme_caution"
+      },
+      {
+        "name": "Jakarta, ID",
+        "temperature_f": 91.4,
+        "relative_humidity_pct": 57,
+        "heat_index_f": 101.3,
+        "level": "extreme_caution"
+      },
+      {
+        "name": "Bangkok, TH",
+        "temperature_f": 91.4,
+        "relative_humidity_pct": 50,
+        "heat_index_f": 97.3,
+        "level": "extreme_caution"
+      },
+      {
+        "name": "Sydney, AU",
+        "temperature_f": 97.0,
+        "relative_humidity_pct": 20,
+        "heat_index_f": 93.8,
+        "level": "extreme_caution"
+      },
+      {
         "name": "Lagos, NG",
-        "temperature_f": 82.2,
-        "relative_humidity_pct": 89,
-        "heat_index_f": 91.8,
+        "temperature_f": 81.7,
+        "relative_humidity_pct": 90,
+        "heat_index_f": 90.6,
         "level": "extreme_caution"
       }
     ],
     "extremes": {
       "hottest": {
-        "name": "Lagos, NG",
-        "id": "lagos_ng",
-        "temperature_c": 27.9,
-        "temperature_f": 82.2,
-        "lat": 6.5244,
-        "lon": 3.3792,
-        "country": "NG"
+        "name": "Sydney, AU",
+        "id": "sydney_au",
+        "temperature_c": 36.1,
+        "temperature_f": 97.0,
+        "lat": -33.8688,
+        "lon": 151.2093,
+        "country": "AU"
       },
       "coldest": {
         "name": "Anchorage, AK, US",
         "id": "anchorage_us",
-        "temperature_c": -6.9,
-        "temperature_f": 19.6,
+        "temperature_c": -8.5,
+        "temperature_f": 16.7,
         "lat": 61.2181,
         "lon": -149.9003,
         "country": "US"
@@ -66,38 +94,38 @@
       {
         "station": "46026",
         "wave_height_m": null,
-        "water_temp_f": 61.2,
+        "water_temp_f": 60.6,
         "air_temp_f": null
       },
       {
         "station": "44025",
-        "wave_height_m": 1.7,
-        "water_temp_f": 63.7,
+        "wave_height_m": 1.1,
+        "water_temp_f": 63.3,
         "air_temp_f": null
       },
       {
         "station": "46013",
         "wave_height_m": null,
         "water_temp_f": null,
-        "air_temp_f": 59.7
+        "air_temp_f": 57.2
       },
       {
         "station": "46042",
         "wave_height_m": null,
-        "water_temp_f": 66.2,
-        "air_temp_f": 65.7
+        "water_temp_f": 64.4,
+        "air_temp_f": 60.6
       },
       {
         "station": "41008",
         "wave_height_m": null,
         "water_temp_f": null,
-        "air_temp_f": 69.1
+        "air_temp_f": 68.9
       },
       {
         "station": "46029",
         "wave_height_m": null,
-        "water_temp_f": 58.6,
-        "air_temp_f": 57.6
+        "water_temp_f": 56.5,
+        "air_temp_f": 55.8
       }
     ]
   },
