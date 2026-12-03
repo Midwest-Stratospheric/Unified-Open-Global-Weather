@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-03",
+  "generated_at_utc": "2026-12-03T15:04:45Z",
+  "entries": {
+    "global-cities": {
+      "ok": true,
+      "observation_count": 34,
+      "file": "data/entries/2026-12-03/global-cities.json"
+    },
+    "igra-index": {
+      "ok": false,
+      "station_count": 0,
+      "y2d_file_count": 0,
+      "file": "data/entries/2026-12-03/igra-index.json"
+    },
+    "ndbc-realtime": {
+      "ok": true,
+      "observation_count": 6,
+      "station_ids": [
+        "46026",
+        "44025",
+        "46013",
+        "46042",
+        "41008",
+        "46029"
+      ],
+      "file": "data/entries/2026-12-03/ndbc-realtime.json"
+    },
+    "research-summary": {
+      "ok": true,
+      "file": "data/entries/2026-12-03/research-summary.json",
+      "dataset_count": 38,
+      "global_cities_ok": 34,
+      "ndbc_realtime_stations": 6,
+      "casey_hourly_count": 24,
+      "daily_climate_cities": 10
+    },
+    "science-package": {
+      "ok": true,
+      "file": "data/entries/2026-12-03/science-package.json"
+    },
+    "daily-climate": {
+      "ok": true,
+      "observation_count": 10,
+      "file": "data/entries/2026-12-03/daily-climate.json"
+    },
+    "anomaly-report": {
+      "ok": true,
+      "total": 8,
+      "alerts": 6,
+      "watches": 2,
+      "file": "data/entries/2026-12-03/anomaly-report.json"
+    },
+    "science-analytics": {
+      "ok": true,
+      "file": "data/entries/2026-12-03/science-analytics.json",
+      "highlights": 5,
+      "anomaly_total": 8
+    },
+    "satellite-radiance-index": {
+      "ok": true,
+      "product_count": 6,
+      "file": "data/entries/2026-12-03/satellite-radiance-index.json"
+    }
+  },
+  "curator": "Aerostratospheric",
+  "indexes": {
+    "igra_stations": 0,
+    "igra_y2d_files": 0,
+    "ndbc_stations": 1945,
+    "ghcn_stations": 0,
+    "ghcn_countries": 0,
+    "foreign_open_sources": 18,
+    "global_city_samples": 34,
+    "global_city_ok": 34
+  },
+  "derived_surface_stats": {
+    "global_city_temperature_c": {
+      "mean": 14.188,
+      "min": -8.5,
+      "max": 36.1
+    },
+    "global_city_humidity_pct": {
+      "mean": 75.765
+    },
+    "global_city_pressure_hpa": {
+      "mean": 1019.076
+    },
+    "global_city_wind_ms": {
+      "mean": 2.774
+    },
+    "casey_temperature_c": {
+      "min": 1.5,
+      "max": 14.3,
+      "mean": 7.496
+    },
+    "ndbc_wave_height_m": {
+      "mean": 1.1,
+      "n": 1
+    },
+    "ndbc_water_temp_c": {
+      "mean": 16.225,
+      "n": 4
+    },
+    "ndbc_air_temp_c": {
+      "mean": 15.9,
+      "n": 4
+    }
+  }
+}
