@@ -1,12 +1,17 @@
 {
-  "date": "2026-12-02",
-  "generated_at_utc": "2026-12-02T10:55:35Z",
+  "date": "2026-12-03",
+  "generated_at_utc": "2026-12-03T15:04:45Z",
   "entries": {
-    "igra-index": {
+    "global-cities": {
       "ok": true,
-      "station_count": 2931,
+      "observation_count": 34,
+      "file": "data/entries/2026-12-03/global-cities.json"
+    },
+    "igra-index": {
+      "ok": false,
+      "station_count": 0,
       "y2d_file_count": 0,
-      "file": "data/entries/2026-12-02/igra-index.json"
+      "file": "data/entries/2026-12-03/igra-index.json"
     },
     "ndbc-realtime": {
       "ok": true,
@@ -19,11 +24,11 @@
         "41008",
         "46029"
       ],
-      "file": "data/entries/2026-12-02/ndbc-realtime.json"
+      "file": "data/entries/2026-12-03/ndbc-realtime.json"
     },
     "research-summary": {
       "ok": true,
-      "file": "data/entries/2026-12-02/research-summary.json",
+      "file": "data/entries/2026-12-03/research-summary.json",
       "dataset_count": 38,
       "global_cities_ok": 34,
       "ndbc_realtime_stations": 6,
@@ -32,84 +37,85 @@
     },
     "science-package": {
       "ok": true,
-      "file": "data/entries/2026-12-02/science-package.json"
+      "file": "data/entries/2026-12-03/science-package.json"
     },
     "daily-climate": {
       "ok": true,
       "observation_count": 10,
-      "file": "data/entries/2026-12-02/daily-climate.json"
+      "file": "data/entries/2026-12-03/daily-climate.json"
     },
     "anomaly-report": {
       "ok": true,
       "total": 8,
-      "alerts": 4,
-      "watches": 4,
-      "file": "data/entries/2026-12-02/anomaly-report.json"
+      "alerts": 6,
+      "watches": 2,
+      "file": "data/entries/2026-12-03/anomaly-report.json"
     },
     "science-analytics": {
       "ok": true,
-      "file": "data/entries/2026-12-02/science-analytics.json",
+      "file": "data/entries/2026-12-03/science-analytics.json",
       "highlights": 5,
       "anomaly_total": 8
     },
     "satellite-radiance-index": {
       "ok": true,
       "product_count": 6,
-      "file": "data/entries/2026-12-02/satellite-radiance-index.json"
+      "file": "data/entries/2026-12-03/satellite-radiance-index.json"
     },
     "casey-hourly": {
       "ok": true,
       "observation_count": 24,
-      "file": "data/entries/2026-12-02/casey-hourly.json"
+      "file": "data/entries/2026-12-03/casey-hourly.json"
     },
     "casey-xsense": {
       "ok": true,
-      "observation_count": 1,
-      "native_sample_count": 2,
-      "file": "data/entries/2026-12-02/casey-xsense.json",
+      "observation_count": 24,
+      "native_sample_count": 1440,
+      "file": "data/entries/2026-12-03/casey-xsense.json",
       "source": "X-Sense in-situ"
     }
   },
+  "curator": "Aerostratospheric",
   "indexes": {
-    "igra_stations": 2931,
+    "igra_stations": 0,
     "igra_y2d_files": 0,
     "ndbc_stations": 1945,
-    "ghcn_stations": 133041,
-    "ghcn_countries": 218,
+    "ghcn_stations": 0,
+    "ghcn_countries": 0,
     "foreign_open_sources": 18,
     "global_city_samples": 34,
     "global_city_ok": 34
   },
   "derived_surface_stats": {
     "global_city_temperature_c": {
-      "mean": 13.253,
-      "min": -6.9,
-      "max": 27.9
+      "mean": 14.188,
+      "min": -8.5,
+      "max": 36.1
     },
     "global_city_humidity_pct": {
-      "mean": 77.676
+      "mean": 75.765
     },
     "global_city_pressure_hpa": {
-      "mean": 1017.426
+      "mean": 1019.076
     },
     "global_city_wind_ms": {
-      "mean": 2.799
+      "mean": 2.774
     },
     "casey_temperature_c": {
-      "min": -0.8,
-      "max": 9.7,
-      "mean": 3.475
+      "min": 1.5,
+      "max": 14.3,
+      "mean": 7.496
     },
     "ndbc_wave_height_m": {
-      "mean": 1.7,
+      "mean": 1.1,
       "n": 1
     },
     "ndbc_water_temp_c": {
-      "mean": 16.9,
+      "mean": 16.225,
       "n": 4
     },
     "ndbc_air_temp_c": {
-      "mean": 17.225,
+      "mean": 15.9,
       "n": 4
     }
   }
