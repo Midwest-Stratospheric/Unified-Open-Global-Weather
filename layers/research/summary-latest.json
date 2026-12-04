@@ -1,7 +1,7 @@
 {
   "schema": "uogw.research_summary.v1",
-  "date_utc": "2026-12-03",
-  "generated_at_utc": "2026-12-03T10:53:55Z",
+  "date_utc": "2026-12-04",
+  "generated_at_utc": "2026-12-04T17:37:41Z",
   "curator": "Aerostratospheric",
   "repository": "https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather",
   "data_hub": "https://www.midwestsds.com/portal.html",
@@ -18,11 +18,11 @@
     ]
   },
   "indexes": {
-    "igra_stations": 0,
+    "igra_stations": 2931,
     "igra_y2d_files": 0,
     "ndbc_stations": 1945,
-    "ghcn_stations": 0,
-    "ghcn_countries": 0,
+    "ghcn_stations": 133041,
+    "ghcn_countries": 218,
     "foreign_open_sources": 18,
     "global_city_samples": 34,
     "global_city_ok": 34
@@ -35,51 +35,54 @@
   },
   "derived_surface_stats": {
     "global_city_temperature_c": {
-      "mean": 14.188,
-      "min": -8.5,
-      "max": 36.1
+      "mean": 14.329,
+      "min": -5.8,
+      "max": 34.6
     },
     "global_city_humidity_pct": {
-      "mean": 75.765
+      "mean": 75.118
     },
     "global_city_pressure_hpa": {
-      "mean": 1019.076
+      "mean": 1019.391
     },
     "global_city_wind_ms": {
-      "mean": 2.774
+      "mean": 2.431
     },
     "casey_temperature_c": {
-      "min": 1.5,
-      "max": 14.3,
-      "mean": 7.496
+      "min": 7.0,
+      "max": 16.0,
+      "mean": 11.329
     },
     "ndbc_wave_height_m": {
-      "mean": 1.1,
+      "mean": 2.6,
       "n": 1
     },
     "ndbc_water_temp_c": {
-      "mean": 16.225,
+      "mean": 16.175,
       "n": 4
     },
     "ndbc_air_temp_c": {
-      "mean": 15.9,
+      "mean": 15.825,
       "n": 4
     }
   },
   "files": {
-    "layer_json_count": 1792,
+    "layer_json_count": 1810,
     "entry_files": [
-      "data/entries/2026-12-03/global-cities.json",
-      "data/entries/2026-12-03/heat-humidity.json",
-      "data/entries/2026-12-03/hub-endpoints.json",
-      "data/entries/2026-12-03/hub-visual-snapshots.json",
-      "data/entries/2026-12-03/igra-index.json",
-      "data/entries/2026-12-03/marine-snapshot.json",
-      "data/entries/2026-12-03/ndbc-realtime.json",
-      "data/entries/2026-12-03/ozone-health.json",
-      "data/entries/2026-12-03/pressure-wind.json",
-      "data/entries/2026-12-03/summary.json",
-      "data/entries/2026-12-03/visuals-manifest.json"
+      "data/entries/2026-12-04/global-cities.json",
+      "data/entries/2026-12-04/heat-humidity.json",
+      "data/entries/2026-12-04/hub-endpoints.json",
+      "data/entries/2026-12-04/hub-visual-snapshots.json",
+      "data/entries/2026-12-04/igra-index.json",
+      "data/entries/2026-12-04/illinois-radiosonde-count.json",
+      "data/entries/2026-12-04/marine-snapshot.json",
+      "data/entries/2026-12-04/ndbc-realtime.json",
+      "data/entries/2026-12-04/ozone-health.json",
+      "data/entries/2026-12-04/pre-tornado-clark.json",
+      "data/entries/2026-12-04/pressure-wind.json",
+      "data/entries/2026-12-04/space-gfs-snapshot.json",
+      "data/entries/2026-12-04/summary.json",
+      "data/entries/2026-12-04/visuals-manifest.json"
     ]
   },
   "science_notes": [
@@ -91,11 +94,11 @@
   "status_sources": {
     "igra": {
       "source": "noaa-igra",
-      "ok": false,
-      "station_count": 0,
+      "ok": true,
+      "station_count": 2931,
       "file_count": 0,
-      "data_entry": "data/entries/2026-12-03/igra-index.json",
-      "generated_at_utc": "2026-12-03T08:04:09Z"
+      "data_entry": "data/entries/2026-12-04/igra-index.json",
+      "generated_at_utc": "2026-12-04T15:14:43Z"
     },
     "ndbc": {
       "source": "ndbc",
@@ -112,8 +115,8 @@
         "46029"
       ],
       "realtime_observation_count": 6,
-      "data_entry": "data/entries/2026-12-03/ndbc-realtime.json",
-      "generated_at_utc": "2026-12-03T09:27:28Z"
+      "data_entry": "data/entries/2026-12-04/ndbc-realtime.json",
+      "generated_at_utc": "2026-12-04T16:25:51Z"
     },
     "global_samples": {
       "source": "open-meteo-samples",
@@ -153,24 +156,24 @@
         "US",
         "ZA"
       ],
-      "data_entry": "data/entries/2026-12-03/global-cities.json",
-      "generated_at_utc": "2026-12-03T04:27:29Z"
+      "data_entry": "data/entries/2026-12-04/global-cities.json",
+      "generated_at_utc": "2026-12-04T05:39:10Z"
     },
     "msds_ground": {
       "source": "msds-casey-ground",
       "ok": true,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "observation_count": 24,
-      "data_entry": "data/entries/2026-12-02/casey-hourly.json",
-      "generated_at_utc": "2026-12-03T07:30:51Z"
+      "data_entry": "data/entries/2026-12-03/casey-hourly.json",
+      "generated_at_utc": "2026-12-04T14:54:59Z"
     },
     "international": {
       "source": "international-indexes",
-      "ok": false,
-      "ghcn_station_count": 0,
-      "ghcn_country_count": 0,
+      "ok": true,
+      "ghcn_station_count": 133041,
+      "ghcn_country_count": 218,
       "foreign_source_count": 18,
-      "generated_at_utc": "2026-12-03T05:25:40Z"
+      "generated_at_utc": "2026-12-04T06:12:44Z"
     }
   }
 }
