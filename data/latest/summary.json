@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at_utc": "2026-12-05T13:55:14Z",
+  "generated_at_utc": "2026-12-05T17:39:48Z",
   "entries": {
     "global-cities": {
       "ok": true,
@@ -25,7 +25,68 @@
         "46029"
       ],
       "file": "data/entries/2026-12-05/ndbc-realtime.json"
+    },
+    "research-summary": {
+      "ok": true,
+      "file": "data/entries/2026-12-05/research-summary.json",
+      "dataset_count": 38,
+      "global_cities_ok": 34,
+      "ndbc_realtime_stations": 6,
+      "casey_hourly_count": 24,
+      "daily_climate_cities": 10
+    },
+    "science-package": {
+      "ok": true,
+      "file": "data/entries/2026-12-05/science-package.json"
+    },
+    "daily-climate": {
+      "ok": true,
+      "observation_count": 10,
+      "file": "data/entries/2026-12-05/daily-climate.json"
     }
   },
-  "curator": "Aerostratospheric"
+  "curator": "Aerostratospheric",
+  "indexes": {
+    "igra_stations": 2931,
+    "igra_y2d_files": 0,
+    "ndbc_stations": 1945,
+    "ghcn_stations": 133041,
+    "ghcn_countries": 218,
+    "foreign_open_sources": 18,
+    "global_city_samples": 34,
+    "global_city_ok": 34
+  },
+  "derived_surface_stats": {
+    "global_city_temperature_c": {
+      "mean": 14.712,
+      "min": -8.9,
+      "max": 30.0
+    },
+    "global_city_humidity_pct": {
+      "mean": 76.676
+    },
+    "global_city_pressure_hpa": {
+      "mean": 1019.165
+    },
+    "global_city_wind_ms": {
+      "mean": 2.312
+    },
+    "casey_temperature_c": {
+      "min": 11.6,
+      "max": 15.6,
+      "mean": 13.062
+    },
+    "ndbc_wave_height_m": {
+      "mean": 2.7,
+      "n": 1
+    },
+    "ndbc_water_temp_c": {
+      "mean": 16.325,
+      "n": 4
+    },
+    "ndbc_air_temp_c": {
+      "mean": 17.2,
+      "n": 4
+    }
+  }
 }
