@@ -1,6 +1,6 @@
-# UOGW Weekly Status Report — 2026-W49
+# UOGW Weekly Status Report — 2026-W50
 
-**Generated:** 2026-11-30 23:04 UTC
+**Generated:** 2026-12-07 23:31 UTC
 **Curator:** Aerostratospheric
 **Repository:** https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather
 **Data Hub:** https://midwestsds.com/msds-data-hub.html
@@ -19,29 +19,30 @@
 | Casey hourly observations | **24** |
 | NDBC realtime samples | **6** stations |
 | Health checks | **11 / 11 OK** |
-| Anomaly flags (research) | **5** (3 Alert · 2 Watch) |
+| Anomaly flags (research) | **5** (0 Alert · 4 Watch) |
 | Pre-tornado Clark Co. score | **19 / 100 (Quiet)** |
 
 ---
 
 ## Surface Conditions (Global City Sample)
 
-- **Temperature range:** 9.3 °F → **88.5 °F**
-  Mean ≈ 56.5 °F · Median ≈ 52.9 °F
-- Hottest sample: **Buenos Aires, AR** (88.5 °F)
-- Coldest sample: **Anchorage, AK, US** (9.3 °F)
+- **Temperature range:** 25.2 °F → **89.8 °F**
+  Mean ≈ 55.6 °F · Median ≈ 53.5 °F
+- Hottest sample: **Buenos Aires, AR** (89.8 °F)
+- Coldest sample: **Anchorage, AK, US** (25.2 °F)
 
 ### Heat-Index Flags (research)
 
 | City | T (°F) | RH % | Heat Index (°F) | Level |
 |------|--------|------|-----------------|-------|
-| Lagos, NG | 82.0 | 87 | **90.6** | extreme_caution |
+| Lagos, NG | 84.9 | 77 | **95.2** | extreme_caution |
+| Bangkok, TH | 82.9 | 82 | **91.7** | extreme_caution |
 
 ---
 
 ## Local Midwest Focus — Casey, IL
 
-- Daily range: 39.6 – 48.4 °F (mean 45.3 °F)
+- Daily range: 43.9 – 65.8 °F (mean 54.9 °F)
 - NASA GLOBE registration: **GO-4VW9B**
 
 ### Pre-Tornado Research Score (Clark County)
@@ -55,16 +56,16 @@
 
 | Severity | Count |
 |----------|-------|
-| Alert | 3 |
-| Watch | 2 |
-| Info | 0 |
+| Alert | 0 |
+| Watch | 4 |
+| Info | 1 |
 
 Top flags:
-- **Alert** — Rome, IT: Robust MAD z-score |z|>=5 (outlier-resistant)
-- **Alert** — Moscow, RU: Robust MAD z-score |z|>=5 (outlier-resistant)
-- **Watch** — Cairo, EG: Robust MAD z-score |z|>=3.5
-- **Alert** — Lagos, NG: Robust MAD z-score |z|>=5 (outlier-resistant)
-- **Watch** — Bangkok, TH: Robust MAD z-score |z|>=3.5
+- **Info** — Paris, FR: Very high MSLP >= 1040 hPa
+- **Watch** — Anchorage, AK, US: Very low MSLP <= 980 hPa (example: 972 hPa deep low)
+- **Watch** — Paris, FR: Robust MAD z-score |z|>=3.5
+- **Watch** — Moscow, RU: Robust MAD z-score |z|>=3.5
+- **Watch** — Istanbul, TR: Robust MAD z-score |z|>=3.5
 
 Full details: `data/latest/anomaly-report.json` · `docs/ANOMALY_METHODS.md`
 
