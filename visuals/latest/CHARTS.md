@@ -2,7 +2,7 @@
 
 Temperatures shown in **Fahrenheit (°F)**. Generated automatically from repository data.
 
-_Generated at 2026-12-08T21:04:16Z UTC · Aerostratospheric_
+_Generated at 2026-12-08T21:30:12Z UTC · Aerostratospheric_
 
 ## PNG charts
 
@@ -52,7 +52,7 @@ UOGW counts **research flags** for the daily sample set — **not** National Wea
 | **Watch** | Elevated interest — heat/cold, wind, low pressure, or |z| >= 2.5 vs the 7-day baseline. |
 | **Info** | Lower urgency (hot + very dry, strong high, warm water sample). |
 
-Today: **alert 0** · **watch 4** · **info 1** · total **5**
+Today: **alert 0** · **watch 1** · **info 0** · total **1**
 
 Full methods: [docs/ANOMALY_METHODS.md](../../docs/ANOMALY_METHODS.md) · [ANOMALY_GUIDE.md](../ANOMALY_GUIDE.md) · [CHART_DESCRIPTIONS.md](../CHART_DESCRIPTIONS.md)
 
@@ -74,8 +74,8 @@ Full methods: [docs/ANOMALY_METHODS.md](../../docs/ANOMALY_METHODS.md) · [ANOMA
 pie showData
   title Anomaly flags 2026-12-08
   "alert" : 0
-  "watch" : 4
-  "info" : 1
+  "watch" : 1
+  "info" : 0
 ```
 
 ## Snapshot table (°F)
@@ -85,5 +85,5 @@ pie showData
 | Date UTC | 2026-12-08 |
 | Cities OK | 34 |
 | City T min/max °F | 19.9 / 87.4 |
-| Anomaly total | 5 |
+| Anomaly total | 1 |
 
