@@ -1,24 +1,62 @@
 {
   "schema": "uogw.hub_visual_snapshots.v1",
   "ok": true,
-  "date_utc": "2026-12-12",
-  "generated_at_utc": "2026-12-12T11:07:50Z",
+  "date_utc": "2026-12-13",
+  "generated_at_utc": "2026-12-13T01:36:14Z",
   "heat": {
     "title": "Heat & humidity snapshot",
-    "global_temp_f": {},
-    "global_rh": {},
+    "global_temp_f": {
+      "n": 34,
+      "min": 21.4,
+      "max": 82.9,
+      "mean": 55.362,
+      "median": 55.2,
+      "pstdev": 20.038
+    },
+    "global_rh": {
+      "n": 34,
+      "min": 37.0,
+      "max": 100.0,
+      "mean": 76.294,
+      "median": 82.0,
+      "pstdev": 16.527
+    },
     "casey_temp_f": {
       "n": 24,
-      "min": 31.8,
-      "max": 43.9,
-      "mean": 36.971,
-      "median": 36.75,
-      "pstdev": 3.703
+      "min": 29.7,
+      "max": 47.3,
+      "mean": 37.533,
+      "median": 38.0,
+      "pstdev": 5.547
     },
-    "heat_index_flags": [],
+    "heat_index_flags": [
+      {
+        "name": "Lagos, NG",
+        "temperature_f": 82.9,
+        "relative_humidity_pct": 89,
+        "heat_index_f": 94.0,
+        "level": "extreme_caution"
+      }
+    ],
     "extremes": {
-      "hottest": null,
-      "coldest": null
+      "hottest": {
+        "name": "Lagos, NG",
+        "id": "lagos_ng",
+        "temperature_c": 28.3,
+        "temperature_f": 82.9,
+        "lat": 6.5244,
+        "lon": 3.3792,
+        "country": "NG"
+      },
+      "coldest": {
+        "name": "Beijing, CN",
+        "id": "beijing_cn",
+        "temperature_c": -5.9,
+        "temperature_f": 21.4,
+        "lat": 39.9042,
+        "lon": 116.4074,
+        "country": "CN"
+      }
     }
   },
   "marine": {
@@ -65,71 +103,71 @@
   },
   "casey": {
     "title": "Casey local conditions",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "observation_count": 24,
-    "temp_f_min": 31.8,
-    "temp_f_max": 43.9,
-    "temp_f_mean": 37.0,
+    "temp_f_min": 29.7,
+    "temp_f_max": 47.3,
+    "temp_f_mean": 37.5,
     "hourly": [
       {
-        "time": "2026-12-10T12:00",
-        "temperature_f": 43.3,
-        "humidity": 79
+        "time": "2026-12-11T12:00",
+        "temperature_f": 44.4,
+        "humidity": 71
       },
       {
-        "time": "2026-12-10T13:00",
-        "temperature_f": 40.6,
-        "humidity": 92
+        "time": "2026-12-11T13:00",
+        "temperature_f": 46.2,
+        "humidity": 61
       },
       {
-        "time": "2026-12-10T14:00",
-        "temperature_f": 40.5,
-        "humidity": 93
+        "time": "2026-12-11T14:00",
+        "temperature_f": 47.3,
+        "humidity": 60
       },
       {
-        "time": "2026-12-10T15:00",
-        "temperature_f": 39.7,
-        "humidity": 93
+        "time": "2026-12-11T15:00",
+        "temperature_f": 46.8,
+        "humidity": 62
       },
       {
-        "time": "2026-12-10T16:00",
-        "temperature_f": 39.7,
-        "humidity": 93
+        "time": "2026-12-11T16:00",
+        "temperature_f": 44.8,
+        "humidity": 65
       },
       {
-        "time": "2026-12-10T17:00",
-        "temperature_f": 40.5,
-        "humidity": 90
+        "time": "2026-12-11T17:00",
+        "temperature_f": 41.5,
+        "humidity": 72
       },
       {
-        "time": "2026-12-10T18:00",
-        "temperature_f": 39.6,
-        "humidity": 86
+        "time": "2026-12-11T18:00",
+        "temperature_f": 40.1,
+        "humidity": 74
       },
       {
-        "time": "2026-12-10T19:00",
-        "temperature_f": 38.8,
-        "humidity": 85
+        "time": "2026-12-11T19:00",
+        "temperature_f": 39.2,
+        "humidity": 72
       },
       {
-        "time": "2026-12-10T20:00",
+        "time": "2026-12-11T20:00",
+        "temperature_f": 38.5,
+        "humidity": 75
+      },
+      {
+        "time": "2026-12-11T21:00",
+        "temperature_f": 38.3,
+        "humidity": 74
+      },
+      {
+        "time": "2026-12-11T22:00",
         "temperature_f": 37.9,
-        "humidity": 80
+        "humidity": 75
       },
       {
-        "time": "2026-12-10T21:00",
-        "temperature_f": 37.0,
-        "humidity": 76
-      },
-      {
-        "time": "2026-12-10T22:00",
-        "temperature_f": 36.1,
+        "time": "2026-12-11T23:00",
+        "temperature_f": 38.1,
         "humidity": 73
-      },
-      {
-        "time": "2026-12-10T23:00",
-        "temperature_f": 35.6,
-        "humidity": 76
       }
     ]
   },
