@@ -1,12 +1,12 @@
 {
   "schema": "uogw.science_package.v1",
-  "date_utc": "2026-12-14",
-  "generated_at_utc": "2026-12-14T00:24:20Z",
+  "date_utc": "2026-12-15",
+  "generated_at_utc": "2026-12-15T05:58:30Z",
   "curator": "Aerostratospheric",
   "summary": {
     "schema": "uogw.research_summary.v1",
-    "date_utc": "2026-12-14",
-    "generated_at_utc": "2026-12-14T00:24:20Z",
+    "date_utc": "2026-12-15",
+    "generated_at_utc": "2026-12-15T05:58:30Z",
     "curator": "Aerostratospheric",
     "repository": "https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather",
     "data_hub": "https://www.midwestsds.com/portal.html",
@@ -40,40 +40,54 @@
     },
     "derived_surface_stats": {
       "global_city_temperature_c": {
-        "mean": 13.062,
-        "min": -7.8,
-        "max": 28.7
+        "mean": 11.903,
+        "min": -11.2,
+        "max": 28.3
       },
       "global_city_humidity_pct": {
-        "mean": 76.088
+        "mean": 78.706
       },
       "global_city_pressure_hpa": {
-        "mean": 1013.897
+        "mean": 1014.285
       },
       "global_city_wind_ms": {
-        "mean": 2.514
+        "mean": 2.453
       },
       "casey_temperature_c": {
-        "min": 3.2,
-        "max": 13.3,
-        "mean": 8.021
+        "min": -2.6,
+        "max": 3.5,
+        "mean": 0.721
       },
       "ndbc_wave_height_m": {
-        "mean": 0.7,
+        "mean": 1.7,
         "n": 1
       },
       "ndbc_water_temp_c": {
-        "mean": 16.725,
+        "mean": 16.475,
         "n": 4
       },
       "ndbc_air_temp_c": {
-        "mean": 16.75,
+        "mean": 16.0,
         "n": 4
       }
     },
     "files": {
-      "layer_json_count": 1943,
-      "entry_files": []
+      "layer_json_count": 1959,
+      "entry_files": [
+        "data/entries/2026-12-15/heat-humidity.json",
+        "data/entries/2026-12-15/hub-endpoints.json",
+        "data/entries/2026-12-15/hub-visual-snapshots.json",
+        "data/entries/2026-12-15/igra-index.json",
+        "data/entries/2026-12-15/illinois-radiosonde-count.json",
+        "data/entries/2026-12-15/marine-snapshot.json",
+        "data/entries/2026-12-15/ndbc-realtime.json",
+        "data/entries/2026-12-15/ozone-health.json",
+        "data/entries/2026-12-15/pre-tornado-clark.json",
+        "data/entries/2026-12-15/pressure-wind.json",
+        "data/entries/2026-12-15/space-gfs-snapshot.json",
+        "data/entries/2026-12-15/summary.json",
+        "data/entries/2026-12-15/visuals-manifest.json"
+      ]
     },
     "science_notes": [
       "Surface city samples use Open-Meteo (CC BY 4.0).",
@@ -87,8 +101,8 @@
         "ok": true,
         "station_count": 2931,
         "file_count": 0,
-        "data_entry": "data/entries/2026-12-13/igra-index.json",
-        "generated_at_utc": "2026-12-13T22:05:53Z"
+        "data_entry": "data/entries/2026-12-15/igra-index.json",
+        "generated_at_utc": "2026-12-15T02:29:05Z"
       },
       "ndbc": {
         "source": "ndbc",
@@ -105,8 +119,8 @@
           "46029"
         ],
         "realtime_observation_count": 6,
-        "data_entry": "data/entries/2026-12-13/ndbc-realtime.json",
-        "generated_at_utc": "2026-12-13T23:10:49Z"
+        "data_entry": "data/entries/2026-12-15/ndbc-realtime.json",
+        "generated_at_utc": "2026-12-15T04:04:06Z"
       },
       "global_samples": {
         "source": "open-meteo-samples",
@@ -146,16 +160,16 @@
           "US",
           "ZA"
         ],
-        "data_entry": "data/entries/2026-12-13/global-cities.json",
-        "generated_at_utc": "2026-12-13T19:37:10Z"
+        "data_entry": "data/entries/2026-12-14/global-cities.json",
+        "generated_at_utc": "2026-12-14T21:50:13Z"
       },
       "msds_ground": {
         "source": "msds-casey-ground",
         "ok": true,
-        "date": "2026-12-12",
+        "date": "2026-12-14",
         "observation_count": 24,
-        "data_entry": "data/entries/2026-12-12/casey-hourly.json",
-        "generated_at_utc": "2026-12-13T21:44:20Z"
+        "data_entry": "data/entries/2026-12-14/casey-hourly.json",
+        "generated_at_utc": "2026-12-15T01:54:14Z"
       },
       "international": {
         "source": "international-indexes",
@@ -163,7 +177,7 @@
         "ghcn_station_count": 133041,
         "ghcn_country_count": 218,
         "foreign_source_count": 18,
-        "generated_at_utc": "2026-12-13T20:11:41Z"
+        "generated_at_utc": "2026-12-14T23:06:30Z"
       }
     }
   },
@@ -172,141 +186,141 @@
       "id": "casey_il",
       "lat": 39.2992,
       "lon": -87.9925,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ok": true,
-      "temperature_max_c": 8.6,
-      "temperature_min_c": 0.5,
-      "temperature_mean_c": 4.6,
-      "precipitation_mm": 2.6,
-      "wind_max_ms": 5.77,
-      "shortwave_radiation_mj_m2": 9.12,
-      "et0_mm": 1.13
+      "temperature_max_c": 3.5,
+      "temperature_min_c": -1.2,
+      "temperature_mean_c": 0.9,
+      "precipitation_mm": 20.9,
+      "wind_max_ms": 8.41,
+      "shortwave_radiation_mj_m2": 3.2,
+      "et0_mm": 0.42
     },
     {
       "id": "chicago_il",
       "lat": 41.8781,
       "lon": -87.6298,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ok": true,
-      "temperature_max_c": 5.6,
-      "temperature_min_c": -0.8,
-      "temperature_mean_c": 2.0,
-      "precipitation_mm": 0.0,
-      "wind_max_ms": 6.14,
-      "shortwave_radiation_mj_m2": 8.35,
-      "et0_mm": 1.04
+      "temperature_max_c": 1.7,
+      "temperature_min_c": -1.3,
+      "temperature_mean_c": 0.2,
+      "precipitation_mm": 8.0,
+      "wind_max_ms": 6.44,
+      "shortwave_radiation_mj_m2": 3.41,
+      "et0_mm": 0.63
     },
     {
       "id": "london_uk",
       "lat": 51.5074,
       "lon": -0.1278,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ok": true,
-      "temperature_max_c": 11.0,
-      "temperature_min_c": 7.9,
-      "temperature_mean_c": 9.2,
-      "precipitation_mm": 2.9,
-      "wind_max_ms": 3.9,
-      "shortwave_radiation_mj_m2": 2.76,
-      "et0_mm": 0.61
+      "temperature_max_c": 12.8,
+      "temperature_min_c": 7.8,
+      "temperature_mean_c": 10.8,
+      "precipitation_mm": 0.2,
+      "wind_max_ms": 4.3,
+      "shortwave_radiation_mj_m2": 2.25,
+      "et0_mm": 0.82
     },
     {
       "id": "tokyo_jp",
       "lat": 35.6762,
       "lon": 139.6503,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ok": true,
-      "temperature_max_c": 10.7,
-      "temperature_min_c": 4.9,
-      "temperature_mean_c": 7.6,
-      "precipitation_mm": 4.4,
-      "wind_max_ms": 1.7,
-      "shortwave_radiation_mj_m2": 6.14,
-      "et0_mm": 0.86
+      "temperature_max_c": 8.7,
+      "temperature_min_c": 5.6,
+      "temperature_mean_c": 7.1,
+      "precipitation_mm": 16.1,
+      "wind_max_ms": 2.28,
+      "shortwave_radiation_mj_m2": 1.48,
+      "et0_mm": 0.33
     },
     {
       "id": "sydney_au",
       "lat": -33.8688,
       "lon": 151.2093,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ok": true,
-      "temperature_max_c": 32.5,
-      "temperature_min_c": 22.0,
-      "temperature_mean_c": 26.2,
-      "precipitation_mm": 0.0,
-      "wind_max_ms": 5.22,
-      "shortwave_radiation_mj_m2": 27.58,
-      "et0_mm": 5.87
+      "temperature_max_c": 29.5,
+      "temperature_min_c": 21.4,
+      "temperature_mean_c": 26.1,
+      "precipitation_mm": 0.4,
+      "wind_max_ms": 5.11,
+      "shortwave_radiation_mj_m2": 25.73,
+      "et0_mm": 5.54
     },
     {
       "id": "nairobi_ke",
       "lat": -1.2921,
       "lon": 36.8219,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ok": true,
-      "temperature_max_c": 25.7,
-      "temperature_min_c": 14.6,
-      "temperature_mean_c": 19.6,
-      "precipitation_mm": 0.1,
-      "wind_max_ms": 4.28,
-      "shortwave_radiation_mj_m2": 25.69,
-      "et0_mm": 5.15
+      "temperature_max_c": 27.0,
+      "temperature_min_c": 15.0,
+      "temperature_mean_c": 20.6,
+      "precipitation_mm": 0.0,
+      "wind_max_ms": 3.41,
+      "shortwave_radiation_mj_m2": 25.54,
+      "et0_mm": 5.35
     },
     {
       "id": "sao_paulo_br",
       "lat": -23.5505,
       "lon": -46.6333,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ok": true,
-      "temperature_max_c": 30.4,
-      "temperature_min_c": 19.5,
-      "temperature_mean_c": 24.1,
-      "precipitation_mm": 2.0,
-      "wind_max_ms": 3.05,
-      "shortwave_radiation_mj_m2": 25.56,
-      "et0_mm": 5.18
+      "temperature_max_c": 33.1,
+      "temperature_min_c": 20.7,
+      "temperature_mean_c": 27.0,
+      "precipitation_mm": 1.3,
+      "wind_max_ms": 3.23,
+      "shortwave_radiation_mj_m2": 28.0,
+      "et0_mm": 6.13
     },
     {
       "id": "berlin_de",
       "lat": 52.52,
       "lon": 13.405,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ok": true,
-      "temperature_max_c": 0.9,
+      "temperature_max_c": 1.6,
       "temperature_min_c": -0.9,
-      "temperature_mean_c": 0.0,
-      "precipitation_mm": 9.6,
-      "wind_max_ms": 2.95,
-      "shortwave_radiation_mj_m2": 0.51,
-      "et0_mm": 0.12
+      "temperature_mean_c": 0.1,
+      "precipitation_mm": 2.5,
+      "wind_max_ms": 2.97,
+      "shortwave_radiation_mj_m2": 1.46,
+      "et0_mm": 0.18
     },
     {
       "id": "mumbai_in",
       "lat": 19.076,
       "lon": 72.8777,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ok": true,
-      "temperature_max_c": 31.3,
-      "temperature_min_c": 22.5,
-      "temperature_mean_c": 25.8,
+      "temperature_max_c": 30.6,
+      "temperature_min_c": 20.1,
+      "temperature_mean_c": 24.7,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 4.35,
-      "shortwave_radiation_mj_m2": 16.6,
-      "et0_mm": 4.46
+      "wind_max_ms": 4.0,
+      "shortwave_radiation_mj_m2": 17.03,
+      "et0_mm": 4.35
     },
     {
       "id": "reykjavik_is",
       "lat": 64.1466,
       "lon": -21.9426,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ok": true,
-      "temperature_max_c": 4.0,
-      "temperature_min_c": 0.9,
-      "temperature_mean_c": 1.8,
-      "precipitation_mm": 6.7,
-      "wind_max_ms": 15.1,
-      "shortwave_radiation_mj_m2": 0.13,
-      "et0_mm": 0.43
+      "temperature_max_c": 6.8,
+      "temperature_min_c": 3.2,
+      "temperature_mean_c": 5.2,
+      "precipitation_mm": 3.8,
+      "wind_max_ms": 9.4,
+      "shortwave_radiation_mj_m2": 0.08,
+      "et0_mm": 0.3
     }
   ],
   "global_city_observations": [
@@ -318,27 +332,27 @@
       "lon": -87.9925,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T13:30",
-        "temperature_c": 6.9,
-        "relative_humidity_pct": 62,
-        "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_ms": 3.35,
-        "wind_direction_deg": 32,
-        "pressure_msl_hpa": 1019.2
+        "time": "2026-12-14T15:45",
+        "temperature_c": 0.1,
+        "relative_humidity_pct": 94,
+        "precipitation_mm": 0.1,
+        "weather_code": 73,
+        "wind_speed_ms": 6.12,
+        "wind_direction_deg": 1,
+        "pressure_msl_hpa": 1006.6
       },
       "current_raw": {
-        "time": "2026-12-13T13:30",
+        "time": "2026-12-14T15:45",
         "interval": 900,
-        "temperature_2m": 6.9,
-        "relative_humidity_2m": 62,
-        "precipitation": 0.0,
-        "weather_code": 3,
-        "wind_speed_10m": 3.35,
-        "wind_direction_10m": 32,
-        "pressure_msl": 1019.2
+        "temperature_2m": 0.1,
+        "relative_humidity_2m": 94,
+        "precipitation": 0.1,
+        "weather_code": 73,
+        "wind_speed_10m": 6.12,
+        "wind_direction_10m": 1,
+        "pressure_msl": 1006.6
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "chicago_il",
@@ -348,27 +362,27 @@
       "lon": -87.6298,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T13:30",
-        "temperature_c": 4.7,
-        "relative_humidity_pct": 54,
-        "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_ms": 3.72,
-        "wind_direction_deg": 240,
-        "pressure_msl_hpa": 1019.4
+        "time": "2026-12-14T15:45",
+        "temperature_c": -0.1,
+        "relative_humidity_pct": 92,
+        "precipitation_mm": 0.1,
+        "weather_code": 73,
+        "wind_speed_ms": 5.55,
+        "wind_direction_deg": 29,
+        "pressure_msl_hpa": 1008.8
       },
       "current_raw": {
-        "time": "2026-12-13T13:30",
+        "time": "2026-12-14T15:45",
         "interval": 900,
-        "temperature_2m": 4.7,
-        "relative_humidity_2m": 54,
-        "precipitation": 0.0,
-        "weather_code": 3,
-        "wind_speed_10m": 3.72,
-        "wind_direction_10m": 240,
-        "pressure_msl": 1019.4
+        "temperature_2m": -0.1,
+        "relative_humidity_2m": 92,
+        "precipitation": 0.1,
+        "weather_code": 73,
+        "wind_speed_10m": 5.55,
+        "wind_direction_10m": 29,
+        "pressure_msl": 1008.8
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "houston_tx",
@@ -378,27 +392,27 @@
       "lon": -95.3698,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T13:30",
-        "temperature_c": 20.5,
-        "relative_humidity_pct": 94,
+        "time": "2026-12-14T15:45",
+        "temperature_c": 9.5,
+        "relative_humidity_pct": 73,
         "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_ms": 3.04,
-        "wind_direction_deg": 29,
-        "pressure_msl_hpa": 1007.1
+        "weather_code": 1,
+        "wind_speed_ms": 6.09,
+        "wind_direction_deg": 332,
+        "pressure_msl_hpa": 1013.5
       },
       "current_raw": {
-        "time": "2026-12-13T13:30",
+        "time": "2026-12-14T15:45",
         "interval": 900,
-        "temperature_2m": 20.5,
-        "relative_humidity_2m": 94,
+        "temperature_2m": 9.5,
+        "relative_humidity_2m": 73,
         "precipitation": 0.0,
-        "weather_code": 3,
-        "wind_speed_10m": 3.04,
-        "wind_direction_10m": 29,
-        "pressure_msl": 1007.1
+        "weather_code": 1,
+        "wind_speed_10m": 6.09,
+        "wind_direction_10m": 332,
+        "pressure_msl": 1013.5
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "toronto_ca",
@@ -408,27 +422,27 @@
       "lon": -79.3832,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T14:30",
-        "temperature_c": 8.9,
-        "relative_humidity_pct": 86,
-        "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_ms": 4.84,
-        "wind_direction_deg": 230,
-        "pressure_msl_hpa": 1018.5
+        "time": "2026-12-14T16:45",
+        "temperature_c": 4.8,
+        "relative_humidity_pct": 93,
+        "precipitation_mm": 0.1,
+        "weather_code": 51,
+        "wind_speed_ms": 3.51,
+        "wind_direction_deg": 15,
+        "pressure_msl_hpa": 1003.2
       },
       "current_raw": {
-        "time": "2026-12-13T14:30",
+        "time": "2026-12-14T16:45",
         "interval": 900,
-        "temperature_2m": 8.9,
-        "relative_humidity_2m": 86,
-        "precipitation": 0.0,
-        "weather_code": 3,
-        "wind_speed_10m": 4.84,
-        "wind_direction_10m": 230,
-        "pressure_msl": 1018.5
+        "temperature_2m": 4.8,
+        "relative_humidity_2m": 93,
+        "precipitation": 0.1,
+        "weather_code": 51,
+        "wind_speed_10m": 3.51,
+        "wind_direction_10m": 15,
+        "pressure_msl": 1003.2
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "mexico_city_mx",
@@ -438,27 +452,27 @@
       "lon": -99.1332,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T13:30",
-        "temperature_c": 23.4,
-        "relative_humidity_pct": 32,
+        "time": "2026-12-14T15:45",
+        "temperature_c": 22.9,
+        "relative_humidity_pct": 31,
         "precipitation_mm": 0.0,
-        "weather_code": 2,
-        "wind_speed_ms": 3.56,
-        "wind_direction_deg": 169,
-        "pressure_msl_hpa": 1009.8
+        "weather_code": 3,
+        "wind_speed_ms": 1.17,
+        "wind_direction_deg": 40,
+        "pressure_msl_hpa": 1006.9
       },
       "current_raw": {
-        "time": "2026-12-13T13:30",
+        "time": "2026-12-14T15:45",
         "interval": 900,
-        "temperature_2m": 23.4,
-        "relative_humidity_2m": 32,
+        "temperature_2m": 22.9,
+        "relative_humidity_2m": 31,
         "precipitation": 0.0,
-        "weather_code": 2,
-        "wind_speed_10m": 3.56,
-        "wind_direction_10m": 169,
-        "pressure_msl": 1009.8
+        "weather_code": 3,
+        "wind_speed_10m": 1.17,
+        "wind_direction_10m": 40,
+        "pressure_msl": 1006.9
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "sao_paulo_br",
@@ -468,27 +482,27 @@
       "lon": -46.6333,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T16:30",
+        "time": "2026-12-14T18:45",
         "temperature_c": 27.2,
-        "relative_humidity_pct": 66,
-        "precipitation_mm": 0.05,
-        "weather_code": 51,
-        "wind_speed_ms": 0.75,
-        "wind_direction_deg": 266,
-        "pressure_msl_hpa": 1011.5
+        "relative_humidity_pct": 68,
+        "precipitation_mm": 0.0,
+        "weather_code": 3,
+        "wind_speed_ms": 3.31,
+        "wind_direction_deg": 285,
+        "pressure_msl_hpa": 1011.8
       },
       "current_raw": {
-        "time": "2026-12-13T16:30",
+        "time": "2026-12-14T18:45",
         "interval": 900,
         "temperature_2m": 27.2,
-        "relative_humidity_2m": 66,
-        "precipitation": 0.05,
-        "weather_code": 51,
-        "wind_speed_10m": 0.75,
-        "wind_direction_10m": 266,
-        "pressure_msl": 1011.5
+        "relative_humidity_2m": 68,
+        "precipitation": 0.0,
+        "weather_code": 3,
+        "wind_speed_10m": 3.31,
+        "wind_direction_10m": 285,
+        "pressure_msl": 1011.8
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "buenos_aires_ar",
@@ -498,27 +512,27 @@
       "lon": -58.3816,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T16:30",
-        "temperature_c": 28.4,
-        "relative_humidity_pct": 59,
+        "time": "2026-12-14T18:45",
+        "temperature_c": 26.4,
+        "relative_humidity_pct": 49,
         "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_ms": 2.09,
-        "wind_direction_deg": 46,
-        "pressure_msl_hpa": 1004.5
+        "weather_code": 0,
+        "wind_speed_ms": 5.31,
+        "wind_direction_deg": 252,
+        "pressure_msl_hpa": 1003.9
       },
       "current_raw": {
-        "time": "2026-12-13T16:30",
+        "time": "2026-12-14T18:45",
         "interval": 900,
-        "temperature_2m": 28.4,
-        "relative_humidity_2m": 59,
+        "temperature_2m": 26.4,
+        "relative_humidity_2m": 49,
         "precipitation": 0.0,
-        "weather_code": 3,
-        "wind_speed_10m": 2.09,
-        "wind_direction_10m": 46,
-        "pressure_msl": 1004.5
+        "weather_code": 0,
+        "wind_speed_10m": 5.31,
+        "wind_direction_10m": 252,
+        "pressure_msl": 1003.9
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "lima_pe",
@@ -528,27 +542,27 @@
       "lon": -77.0428,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T14:30",
-        "temperature_c": 27.9,
-        "relative_humidity_pct": 65,
+        "time": "2026-12-14T16:45",
+        "temperature_c": 27.5,
+        "relative_humidity_pct": 70,
         "precipitation_mm": 0.0,
-        "weather_code": 1,
-        "wind_speed_ms": 4.88,
-        "wind_direction_deg": 186,
-        "pressure_msl_hpa": 1008.0
+        "weather_code": 0,
+        "wind_speed_ms": 4.05,
+        "wind_direction_deg": 179,
+        "pressure_msl_hpa": 1007.0
       },
       "current_raw": {
-        "time": "2026-12-13T14:30",
+        "time": "2026-12-14T16:45",
         "interval": 900,
-        "temperature_2m": 27.9,
-        "relative_humidity_2m": 65,
+        "temperature_2m": 27.5,
+        "relative_humidity_2m": 70,
         "precipitation": 0.0,
-        "weather_code": 1,
-        "wind_speed_10m": 4.88,
-        "wind_direction_10m": 186,
-        "pressure_msl": 1008.0
+        "weather_code": 0,
+        "wind_speed_10m": 4.05,
+        "wind_direction_10m": 179,
+        "pressure_msl": 1007.0
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "london_uk",
@@ -558,27 +572,27 @@
       "lon": -0.1278,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T19:30",
-        "temperature_c": 7.5,
-        "relative_humidity_pct": 82,
+        "time": "2026-12-14T21:45",
+        "temperature_c": 11.4,
+        "relative_humidity_pct": 87,
         "precipitation_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_ms": 2.3,
-        "wind_direction_deg": 255,
-        "pressure_msl_hpa": 1020.9
+        "weather_code": 3,
+        "wind_speed_ms": 4.1,
+        "wind_direction_deg": 229,
+        "pressure_msl_hpa": 1021.2
       },
       "current_raw": {
-        "time": "2026-12-13T19:30",
+        "time": "2026-12-14T21:45",
         "interval": 900,
-        "temperature_2m": 7.5,
-        "relative_humidity_2m": 82,
+        "temperature_2m": 11.4,
+        "relative_humidity_2m": 87,
         "precipitation": 0.0,
-        "weather_code": 0,
-        "wind_speed_10m": 2.3,
-        "wind_direction_10m": 255,
-        "pressure_msl": 1020.9
+        "weather_code": 3,
+        "wind_speed_10m": 4.1,
+        "wind_direction_10m": 229,
+        "pressure_msl": 1021.2
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "paris_fr",
@@ -588,27 +602,27 @@
       "lon": 2.3522,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T20:30",
-        "temperature_c": 9.3,
-        "relative_humidity_pct": 77,
+        "time": "2026-12-14T22:45",
+        "temperature_c": 10.8,
+        "relative_humidity_pct": 88,
         "precipitation_mm": 0.0,
         "weather_code": 3,
-        "wind_speed_ms": 2.31,
-        "wind_direction_deg": 265,
-        "pressure_msl_hpa": 1022.7
+        "wind_speed_ms": 2.33,
+        "wind_direction_deg": 223,
+        "pressure_msl_hpa": 1027.4
       },
       "current_raw": {
-        "time": "2026-12-13T20:30",
+        "time": "2026-12-14T22:45",
         "interval": 900,
-        "temperature_2m": 9.3,
-        "relative_humidity_2m": 77,
+        "temperature_2m": 10.8,
+        "relative_humidity_2m": 88,
         "precipitation": 0.0,
         "weather_code": 3,
-        "wind_speed_10m": 2.31,
-        "wind_direction_10m": 265,
-        "pressure_msl": 1022.7
+        "wind_speed_10m": 2.33,
+        "wind_direction_10m": 223,
+        "pressure_msl": 1027.4
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "berlin_de",
@@ -618,27 +632,27 @@
       "lon": 13.405,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T20:30",
-        "temperature_c": 0.4,
-        "relative_humidity_pct": 95,
-        "precipitation_mm": 0.0,
-        "weather_code": 71,
+        "time": "2026-12-14T22:45",
+        "temperature_c": 1.6,
+        "relative_humidity_pct": 96,
+        "precipitation_mm": 0.1,
+        "weather_code": 61,
         "wind_speed_ms": 1.94,
-        "wind_direction_deg": 55,
-        "pressure_msl_hpa": 1008.0
+        "wind_direction_deg": 145,
+        "pressure_msl_hpa": 1021.4
       },
       "current_raw": {
-        "time": "2026-12-13T20:30",
+        "time": "2026-12-14T22:45",
         "interval": 900,
-        "temperature_2m": 0.4,
-        "relative_humidity_2m": 95,
-        "precipitation": 0.0,
-        "weather_code": 71,
+        "temperature_2m": 1.6,
+        "relative_humidity_2m": 96,
+        "precipitation": 0.1,
+        "weather_code": 61,
         "wind_speed_10m": 1.94,
-        "wind_direction_10m": 55,
-        "pressure_msl": 1008.0
+        "wind_direction_10m": 145,
+        "pressure_msl": 1021.4
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "madrid_es",
@@ -648,27 +662,27 @@
       "lon": -3.7038,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T20:30",
-        "temperature_c": 7.4,
-        "relative_humidity_pct": 78,
+        "time": "2026-12-14T22:45",
+        "temperature_c": 3.1,
+        "relative_humidity_pct": 90,
         "precipitation_mm": 0.0,
         "weather_code": 0,
-        "wind_speed_ms": 0.92,
-        "wind_direction_deg": 283,
-        "pressure_msl_hpa": 1028.6
+        "wind_speed_ms": 0.85,
+        "wind_direction_deg": 339,
+        "pressure_msl_hpa": 1031.3
       },
       "current_raw": {
-        "time": "2026-12-13T20:30",
+        "time": "2026-12-14T22:45",
         "interval": 900,
-        "temperature_2m": 7.4,
-        "relative_humidity_2m": 78,
+        "temperature_2m": 3.1,
+        "relative_humidity_2m": 90,
         "precipitation": 0.0,
         "weather_code": 0,
-        "wind_speed_10m": 0.92,
-        "wind_direction_10m": 283,
-        "pressure_msl": 1028.6
+        "wind_speed_10m": 0.85,
+        "wind_direction_10m": 339,
+        "pressure_msl": 1031.3
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "rome_it",
@@ -678,27 +692,27 @@
       "lon": 12.4964,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T20:30",
-        "temperature_c": 9.8,
-        "relative_humidity_pct": 77,
-        "precipitation_mm": 0.03,
-        "weather_code": 3,
-        "wind_speed_ms": 1.02,
-        "wind_direction_deg": 169,
-        "pressure_msl_hpa": 1020.4
+        "time": "2026-12-14T22:45",
+        "temperature_c": 5.3,
+        "relative_humidity_pct": 100,
+        "precipitation_mm": 0.0,
+        "weather_code": 45,
+        "wind_speed_ms": 0.76,
+        "wind_direction_deg": 23,
+        "pressure_msl_hpa": 1023.7
       },
       "current_raw": {
-        "time": "2026-12-13T20:30",
+        "time": "2026-12-14T22:45",
         "interval": 900,
-        "temperature_2m": 9.8,
-        "relative_humidity_2m": 77,
-        "precipitation": 0.03,
-        "weather_code": 3,
-        "wind_speed_10m": 1.02,
-        "wind_direction_10m": 169,
-        "pressure_msl": 1020.4
+        "temperature_2m": 5.3,
+        "relative_humidity_2m": 100,
+        "precipitation": 0.0,
+        "weather_code": 45,
+        "wind_speed_10m": 0.76,
+        "wind_direction_10m": 23,
+        "pressure_msl": 1023.7
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "oslo_no",
@@ -708,27 +722,27 @@
       "lon": 10.7522,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T20:30",
-        "temperature_c": -6.3,
-        "relative_humidity_pct": 77,
-        "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_ms": 0.4,
-        "wind_direction_deg": 177,
-        "pressure_msl_hpa": 1013.9
+        "time": "2026-12-14T22:45",
+        "temperature_c": -1.0,
+        "relative_humidity_pct": 91,
+        "precipitation_mm": 0.08,
+        "weather_code": 73,
+        "wind_speed_ms": 0.9,
+        "wind_direction_deg": 42,
+        "pressure_msl_hpa": 1015.4
       },
       "current_raw": {
-        "time": "2026-12-13T20:30",
+        "time": "2026-12-14T22:45",
         "interval": 900,
-        "temperature_2m": -6.3,
-        "relative_humidity_2m": 77,
-        "precipitation": 0.0,
-        "weather_code": 3,
-        "wind_speed_10m": 0.4,
-        "wind_direction_10m": 177,
-        "pressure_msl": 1013.9
+        "temperature_2m": -1.0,
+        "relative_humidity_2m": 91,
+        "precipitation": 0.08,
+        "weather_code": 73,
+        "wind_speed_10m": 0.9,
+        "wind_direction_10m": 42,
+        "pressure_msl": 1015.4
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "stockholm_se",
@@ -738,27 +752,27 @@
       "lon": 18.0686,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T20:30",
-        "temperature_c": -1.3,
-        "relative_humidity_pct": 87,
+        "time": "2026-12-14T22:45",
+        "temperature_c": -2.2,
+        "relative_humidity_pct": 88,
         "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_ms": 3.4,
-        "wind_direction_deg": 349,
-        "pressure_msl_hpa": 1009.2
+        "weather_code": 2,
+        "wind_speed_ms": 2.3,
+        "wind_direction_deg": 312,
+        "pressure_msl_hpa": 1018.3
       },
       "current_raw": {
-        "time": "2026-12-13T20:30",
+        "time": "2026-12-14T22:45",
         "interval": 900,
-        "temperature_2m": -1.3,
-        "relative_humidity_2m": 87,
+        "temperature_2m": -2.2,
+        "relative_humidity_2m": 88,
         "precipitation": 0.0,
-        "weather_code": 3,
-        "wind_speed_10m": 3.4,
-        "wind_direction_10m": 349,
-        "pressure_msl": 1009.2
+        "weather_code": 2,
+        "wind_speed_10m": 2.3,
+        "wind_direction_10m": 312,
+        "pressure_msl": 1018.3
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "reykjavik_is",
@@ -768,27 +782,27 @@
       "lon": -21.9426,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T19:30",
-        "temperature_c": 2.5,
+        "time": "2026-12-14T21:45",
+        "temperature_c": 3.8,
         "relative_humidity_pct": 86,
-        "precipitation_mm": 0.33,
-        "weather_code": 61,
-        "wind_speed_ms": 14.7,
-        "wind_direction_deg": 94,
-        "pressure_msl_hpa": 976.0
+        "precipitation_mm": 0.0,
+        "weather_code": 3,
+        "wind_speed_ms": 1.6,
+        "wind_direction_deg": 140,
+        "pressure_msl_hpa": 966.1
       },
       "current_raw": {
-        "time": "2026-12-13T19:30",
+        "time": "2026-12-14T21:45",
         "interval": 900,
-        "temperature_2m": 2.5,
+        "temperature_2m": 3.8,
         "relative_humidity_2m": 86,
-        "precipitation": 0.33,
-        "weather_code": 61,
-        "wind_speed_10m": 14.7,
-        "wind_direction_10m": 94,
-        "pressure_msl": 976.0
+        "precipitation": 0.0,
+        "weather_code": 3,
+        "wind_speed_10m": 1.6,
+        "wind_direction_10m": 140,
+        "pressure_msl": 966.1
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "moscow_ru",
@@ -798,27 +812,27 @@
       "lon": 37.6173,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T22:30",
-        "temperature_c": -6.0,
-        "relative_humidity_pct": 94,
+        "time": "2026-12-15T00:45",
+        "temperature_c": -4.4,
+        "relative_humidity_pct": 91,
         "precipitation_mm": 0.0,
         "weather_code": 3,
-        "wind_speed_ms": 1.42,
-        "wind_direction_deg": 219,
-        "pressure_msl_hpa": 1010.2
+        "wind_speed_ms": 2.16,
+        "wind_direction_deg": 146,
+        "pressure_msl_hpa": 1018.8
       },
       "current_raw": {
-        "time": "2026-12-13T22:30",
+        "time": "2026-12-15T00:45",
         "interval": 900,
-        "temperature_2m": -6.0,
-        "relative_humidity_2m": 94,
+        "temperature_2m": -4.4,
+        "relative_humidity_2m": 91,
         "precipitation": 0.0,
         "weather_code": 3,
-        "wind_speed_10m": 1.42,
-        "wind_direction_10m": 219,
-        "pressure_msl": 1010.2
+        "wind_speed_10m": 2.16,
+        "wind_direction_10m": 146,
+        "pressure_msl": 1018.8
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "istanbul_tr",
@@ -828,27 +842,27 @@
       "lon": 28.9784,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T22:30",
-        "temperature_c": 3.1,
-        "relative_humidity_pct": 85,
+        "time": "2026-12-15T00:45",
+        "temperature_c": 3.7,
+        "relative_humidity_pct": 88,
         "precipitation_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_ms": 0.61,
-        "wind_direction_deg": 81,
-        "pressure_msl_hpa": 1021.8
+        "weather_code": 3,
+        "wind_speed_ms": 1.14,
+        "wind_direction_deg": 15,
+        "pressure_msl_hpa": 1019.2
       },
       "current_raw": {
-        "time": "2026-12-13T22:30",
+        "time": "2026-12-15T00:45",
         "interval": 900,
-        "temperature_2m": 3.1,
-        "relative_humidity_2m": 85,
+        "temperature_2m": 3.7,
+        "relative_humidity_2m": 88,
         "precipitation": 0.0,
-        "weather_code": 0,
-        "wind_speed_10m": 0.61,
-        "wind_direction_10m": 81,
-        "pressure_msl": 1021.8
+        "weather_code": 3,
+        "wind_speed_10m": 1.14,
+        "wind_direction_10m": 15,
+        "pressure_msl": 1019.2
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "cairo_eg",
@@ -858,27 +872,27 @@
       "lon": 31.2357,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T21:30",
-        "temperature_c": 14.6,
-        "relative_humidity_pct": 47,
+        "time": "2026-12-14T23:45",
+        "temperature_c": 13.1,
+        "relative_humidity_pct": 71,
         "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_ms": 1.71,
-        "wind_direction_deg": 187,
-        "pressure_msl_hpa": 1017.5
+        "weather_code": 2,
+        "wind_speed_ms": 0.54,
+        "wind_direction_deg": 338,
+        "pressure_msl_hpa": 1020.0
       },
       "current_raw": {
-        "time": "2026-12-13T21:30",
+        "time": "2026-12-14T23:45",
         "interval": 900,
-        "temperature_2m": 14.6,
-        "relative_humidity_2m": 47,
+        "temperature_2m": 13.1,
+        "relative_humidity_2m": 71,
         "precipitation": 0.0,
-        "weather_code": 3,
-        "wind_speed_10m": 1.71,
-        "wind_direction_10m": 187,
-        "pressure_msl": 1017.5
+        "weather_code": 2,
+        "wind_speed_10m": 0.54,
+        "wind_direction_10m": 338,
+        "pressure_msl": 1020.0
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "nairobi_ke",
@@ -888,27 +902,27 @@
       "lon": 36.8219,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T22:30",
-        "temperature_c": 17.1,
+        "time": "2026-12-15T00:45",
+        "temperature_c": 17.3,
         "relative_humidity_pct": 84,
-        "precipitation_mm": 0.0,
-        "weather_code": 2,
-        "wind_speed_ms": 2.13,
-        "wind_direction_deg": 351,
-        "pressure_msl_hpa": 1018.5
+        "precipitation_mm": 0.03,
+        "weather_code": 51,
+        "wind_speed_ms": 1.71,
+        "wind_direction_deg": 345,
+        "pressure_msl_hpa": 1017.7
       },
       "current_raw": {
-        "time": "2026-12-13T22:30",
+        "time": "2026-12-15T00:45",
         "interval": 900,
-        "temperature_2m": 17.1,
+        "temperature_2m": 17.3,
         "relative_humidity_2m": 84,
-        "precipitation": 0.0,
-        "weather_code": 2,
-        "wind_speed_10m": 2.13,
-        "wind_direction_10m": 351,
-        "pressure_msl": 1018.5
+        "precipitation": 0.03,
+        "weather_code": 51,
+        "wind_speed_10m": 1.71,
+        "wind_direction_10m": 345,
+        "pressure_msl": 1017.7
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "johannesburg_za",
@@ -918,27 +932,27 @@
       "lon": 28.0473,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T21:30",
-        "temperature_c": 19.1,
-        "relative_humidity_pct": 73,
+        "time": "2026-12-14T23:45",
+        "temperature_c": 14.7,
+        "relative_humidity_pct": 92,
         "precipitation_mm": 0.0,
-        "weather_code": 1,
-        "wind_speed_ms": 1.81,
-        "wind_direction_deg": 309,
-        "pressure_msl_hpa": 1013.7
+        "weather_code": 3,
+        "wind_speed_ms": 2.58,
+        "wind_direction_deg": 47,
+        "pressure_msl_hpa": 1019.9
       },
       "current_raw": {
-        "time": "2026-12-13T21:30",
+        "time": "2026-12-14T23:45",
         "interval": 900,
-        "temperature_2m": 19.1,
-        "relative_humidity_2m": 73,
+        "temperature_2m": 14.7,
+        "relative_humidity_2m": 92,
         "precipitation": 0.0,
-        "weather_code": 1,
-        "wind_speed_10m": 1.81,
-        "wind_direction_10m": 309,
-        "pressure_msl": 1013.7
+        "weather_code": 3,
+        "wind_speed_10m": 2.58,
+        "wind_direction_10m": 47,
+        "pressure_msl": 1019.9
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "lagos_ng",
@@ -948,27 +962,27 @@
       "lon": 3.3792,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T20:30",
-        "temperature_c": 28.7,
-        "relative_humidity_pct": 83,
+        "time": "2026-12-14T22:45",
+        "temperature_c": 28.3,
+        "relative_humidity_pct": 92,
         "precipitation_mm": 0.0,
         "weather_code": 0,
-        "wind_speed_ms": 2.0,
-        "wind_direction_deg": 212,
-        "pressure_msl_hpa": 1011.4
+        "wind_speed_ms": 1.66,
+        "wind_direction_deg": 224,
+        "pressure_msl_hpa": 1012.4
       },
       "current_raw": {
-        "time": "2026-12-13T20:30",
+        "time": "2026-12-14T22:45",
         "interval": 900,
-        "temperature_2m": 28.7,
-        "relative_humidity_2m": 83,
+        "temperature_2m": 28.3,
+        "relative_humidity_2m": 92,
         "precipitation": 0.0,
         "weather_code": 0,
-        "wind_speed_10m": 2.0,
-        "wind_direction_10m": 212,
-        "pressure_msl": 1011.4
+        "wind_speed_10m": 1.66,
+        "wind_direction_10m": 224,
+        "pressure_msl": 1012.4
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "dubai_ae",
@@ -978,27 +992,27 @@
       "lon": 55.2708,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T23:30",
-        "temperature_c": 21.8,
-        "relative_humidity_pct": 64,
+        "time": "2026-12-15T01:45",
+        "temperature_c": 20.4,
+        "relative_humidity_pct": 85,
         "precipitation_mm": 0.0,
         "weather_code": 0,
-        "wind_speed_ms": 1.14,
-        "wind_direction_deg": 75,
+        "wind_speed_ms": 1.58,
+        "wind_direction_deg": 162,
         "pressure_msl_hpa": 1016.4
       },
       "current_raw": {
-        "time": "2026-12-13T23:30",
+        "time": "2026-12-15T01:45",
         "interval": 900,
-        "temperature_2m": 21.8,
-        "relative_humidity_2m": 64,
+        "temperature_2m": 20.4,
+        "relative_humidity_2m": 85,
         "precipitation": 0.0,
         "weather_code": 0,
-        "wind_speed_10m": 1.14,
-        "wind_direction_10m": 75,
+        "wind_speed_10m": 1.58,
+        "wind_direction_10m": 162,
         "pressure_msl": 1016.4
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "mumbai_in",
@@ -1008,27 +1022,27 @@
       "lon": 72.8777,
       "ok": true,
       "observation": {
-        "time": "2026-12-14T01:00",
-        "temperature_c": 22.7,
-        "relative_humidity_pct": 67,
+        "time": "2026-12-15T03:15",
+        "temperature_c": 21.2,
+        "relative_humidity_pct": 65,
         "precipitation_mm": 0.0,
         "weather_code": 0,
-        "wind_speed_ms": 2.55,
-        "wind_direction_deg": 360,
-        "pressure_msl_hpa": 1011.8
+        "wind_speed_ms": 0.95,
+        "wind_direction_deg": 18,
+        "pressure_msl_hpa": 1011.7
       },
       "current_raw": {
-        "time": "2026-12-14T01:00",
+        "time": "2026-12-15T03:15",
         "interval": 900,
-        "temperature_2m": 22.7,
-        "relative_humidity_2m": 67,
+        "temperature_2m": 21.2,
+        "relative_humidity_2m": 65,
         "precipitation": 0.0,
         "weather_code": 0,
-        "wind_speed_10m": 2.55,
-        "wind_direction_10m": 360,
-        "pressure_msl": 1011.8
+        "wind_speed_10m": 0.95,
+        "wind_direction_10m": 18,
+        "pressure_msl": 1011.7
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "beijing_cn",
@@ -1038,27 +1052,27 @@
       "lon": 116.4074,
       "ok": true,
       "observation": {
-        "time": "2026-12-14T03:30",
-        "temperature_c": -7.8,
-        "relative_humidity_pct": 50,
+        "time": "2026-12-15T05:45",
+        "temperature_c": -11.2,
+        "relative_humidity_pct": 49,
         "precipitation_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_ms": 2.93,
-        "wind_direction_deg": 14,
-        "pressure_msl_hpa": 1042.4
+        "weather_code": 2,
+        "wind_speed_ms": 1.49,
+        "wind_direction_deg": 20,
+        "pressure_msl_hpa": 1040.3
       },
       "current_raw": {
-        "time": "2026-12-14T03:30",
+        "time": "2026-12-15T05:45",
         "interval": 900,
-        "temperature_2m": -7.8,
-        "relative_humidity_2m": 50,
+        "temperature_2m": -11.2,
+        "relative_humidity_2m": 49,
         "precipitation": 0.0,
-        "weather_code": 0,
-        "wind_speed_10m": 2.93,
-        "wind_direction_10m": 14,
-        "pressure_msl": 1042.4
+        "weather_code": 2,
+        "wind_speed_10m": 1.49,
+        "wind_direction_10m": 20,
+        "pressure_msl": 1040.3
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "tokyo_jp",
@@ -1068,27 +1082,27 @@
       "lon": 139.6503,
       "ok": true,
       "observation": {
-        "time": "2026-12-14T04:30",
-        "temperature_c": 6.3,
-        "relative_humidity_pct": 96,
-        "precipitation_mm": 0.35,
-        "weather_code": 61,
-        "wind_speed_ms": 1.25,
-        "wind_direction_deg": 331,
-        "pressure_msl_hpa": 1018.6
+        "time": "2026-12-15T06:45",
+        "temperature_c": 5.5,
+        "relative_humidity_pct": 68,
+        "precipitation_mm": 0.0,
+        "weather_code": 1,
+        "wind_speed_ms": 1.49,
+        "wind_direction_deg": 42,
+        "pressure_msl_hpa": 1025.4
       },
       "current_raw": {
-        "time": "2026-12-14T04:30",
+        "time": "2026-12-15T06:45",
         "interval": 900,
-        "temperature_2m": 6.3,
-        "relative_humidity_2m": 96,
-        "precipitation": 0.35,
-        "weather_code": 61,
-        "wind_speed_10m": 1.25,
-        "wind_direction_10m": 331,
-        "pressure_msl": 1018.6
+        "temperature_2m": 5.5,
+        "relative_humidity_2m": 68,
+        "precipitation": 0.0,
+        "weather_code": 1,
+        "wind_speed_10m": 1.49,
+        "wind_direction_10m": 42,
+        "pressure_msl": 1025.4
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "seoul_kr",
@@ -1098,27 +1112,27 @@
       "lon": 126.978,
       "ok": true,
       "observation": {
-        "time": "2026-12-14T04:30",
-        "temperature_c": 4.8,
-        "relative_humidity_pct": 78,
+        "time": "2026-12-15T06:45",
+        "temperature_c": 3.4,
+        "relative_humidity_pct": 70,
         "precipitation_mm": 0.0,
-        "weather_code": 2,
-        "wind_speed_ms": 2.06,
-        "wind_direction_deg": 51,
-        "pressure_msl_hpa": 1023.8
+        "weather_code": 3,
+        "wind_speed_ms": 2.45,
+        "wind_direction_deg": 78,
+        "pressure_msl_hpa": 1030.1
       },
       "current_raw": {
-        "time": "2026-12-14T04:30",
+        "time": "2026-12-15T06:45",
         "interval": 900,
-        "temperature_2m": 4.8,
-        "relative_humidity_2m": 78,
+        "temperature_2m": 3.4,
+        "relative_humidity_2m": 70,
         "precipitation": 0.0,
-        "weather_code": 2,
-        "wind_speed_10m": 2.06,
-        "wind_direction_10m": 51,
-        "pressure_msl": 1023.8
+        "weather_code": 3,
+        "wind_speed_10m": 2.45,
+        "wind_direction_10m": 78,
+        "pressure_msl": 1030.1
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "singapore_sg",
@@ -1128,27 +1142,27 @@
       "lon": 103.8198,
       "ok": true,
       "observation": {
-        "time": "2026-12-14T03:30",
-        "temperature_c": 25.3,
-        "relative_humidity_pct": 98,
+        "time": "2026-12-15T05:45",
+        "temperature_c": 24.9,
+        "relative_humidity_pct": 96,
         "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_ms": 1.22,
-        "wind_direction_deg": 35,
-        "pressure_msl_hpa": 1008.0
+        "weather_code": 2,
+        "wind_speed_ms": 1.05,
+        "wind_direction_deg": 5,
+        "pressure_msl_hpa": 1008.7
       },
       "current_raw": {
-        "time": "2026-12-14T03:30",
+        "time": "2026-12-15T05:45",
         "interval": 900,
-        "temperature_2m": 25.3,
-        "relative_humidity_2m": 98,
+        "temperature_2m": 24.9,
+        "relative_humidity_2m": 96,
         "precipitation": 0.0,
-        "weather_code": 3,
-        "wind_speed_10m": 1.22,
-        "wind_direction_10m": 35,
-        "pressure_msl": 1008.0
+        "weather_code": 2,
+        "wind_speed_10m": 1.05,
+        "wind_direction_10m": 5,
+        "pressure_msl": 1008.7
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "bangkok_th",
@@ -1158,27 +1172,27 @@
       "lon": 100.5018,
       "ok": true,
       "observation": {
-        "time": "2026-12-14T02:30",
-        "temperature_c": 28.1,
-        "relative_humidity_pct": 84,
+        "time": "2026-12-15T04:45",
+        "temperature_c": 27.7,
+        "relative_humidity_pct": 86,
         "precipitation_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_ms": 0.73,
-        "wind_direction_deg": 344,
-        "pressure_msl_hpa": 1009.5
+        "weather_code": 1,
+        "wind_speed_ms": 0.25,
+        "wind_direction_deg": 323,
+        "pressure_msl_hpa": 1010.3
       },
       "current_raw": {
-        "time": "2026-12-14T02:30",
+        "time": "2026-12-15T04:45",
         "interval": 900,
-        "temperature_2m": 28.1,
-        "relative_humidity_2m": 84,
+        "temperature_2m": 27.7,
+        "relative_humidity_2m": 86,
         "precipitation": 0.0,
-        "weather_code": 0,
-        "wind_speed_10m": 0.73,
-        "wind_direction_10m": 344,
-        "pressure_msl": 1009.5
+        "weather_code": 1,
+        "wind_speed_10m": 0.25,
+        "wind_direction_10m": 323,
+        "pressure_msl": 1010.3
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "jakarta_id",
@@ -1188,27 +1202,27 @@
       "lon": 106.8456,
       "ok": true,
       "observation": {
-        "time": "2026-12-14T02:30",
-        "temperature_c": 25.7,
+        "time": "2026-12-15T04:45",
+        "temperature_c": 25.9,
         "relative_humidity_pct": 95,
         "precipitation_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_ms": 1.12,
-        "wind_direction_deg": 243,
-        "pressure_msl_hpa": 1008.0
+        "weather_code": 3,
+        "wind_speed_ms": 0.59,
+        "wind_direction_deg": 250,
+        "pressure_msl_hpa": 1008.5
       },
       "current_raw": {
-        "time": "2026-12-14T02:30",
+        "time": "2026-12-15T04:45",
         "interval": 900,
-        "temperature_2m": 25.7,
+        "temperature_2m": 25.9,
         "relative_humidity_2m": 95,
         "precipitation": 0.0,
-        "weather_code": 0,
-        "wind_speed_10m": 1.12,
-        "wind_direction_10m": 243,
-        "pressure_msl": 1008.0
+        "weather_code": 3,
+        "wind_speed_10m": 0.59,
+        "wind_direction_10m": 250,
+        "pressure_msl": 1008.5
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "sydney_au",
@@ -1218,27 +1232,27 @@
       "lon": 151.2093,
       "ok": true,
       "observation": {
-        "time": "2026-12-14T06:30",
-        "temperature_c": 21.4,
-        "relative_humidity_pct": 89,
+        "time": "2026-12-15T08:45",
+        "temperature_c": 24.2,
+        "relative_humidity_pct": 76,
         "precipitation_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_ms": 1.41,
-        "wind_direction_deg": 174,
-        "pressure_msl_hpa": 1009.3
+        "weather_code": 2,
+        "wind_speed_ms": 0.22,
+        "wind_direction_deg": 207,
+        "pressure_msl_hpa": 1014.5
       },
       "current_raw": {
-        "time": "2026-12-14T06:30",
+        "time": "2026-12-15T08:45",
         "interval": 900,
-        "temperature_2m": 21.4,
-        "relative_humidity_2m": 89,
+        "temperature_2m": 24.2,
+        "relative_humidity_2m": 76,
         "precipitation": 0.0,
-        "weather_code": 0,
-        "wind_speed_10m": 1.41,
-        "wind_direction_10m": 174,
-        "pressure_msl": 1009.3
+        "weather_code": 2,
+        "wind_speed_10m": 0.22,
+        "wind_direction_10m": 207,
+        "pressure_msl": 1014.5
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "auckland_nz",
@@ -1248,27 +1262,27 @@
       "lon": 174.7645,
       "ok": true,
       "observation": {
-        "time": "2026-12-14T08:30",
-        "temperature_c": 17.4,
-        "relative_humidity_pct": 60,
+        "time": "2026-12-15T10:45",
+        "temperature_c": 22.5,
+        "relative_humidity_pct": 56,
         "precipitation_mm": 0.0,
-        "weather_code": 1,
-        "wind_speed_ms": 1.83,
-        "wind_direction_deg": 197,
-        "pressure_msl_hpa": 1023.1
+        "weather_code": 3,
+        "wind_speed_ms": 4.57,
+        "wind_direction_deg": 283,
+        "pressure_msl_hpa": 1019.5
       },
       "current_raw": {
-        "time": "2026-12-14T08:30",
+        "time": "2026-12-15T10:45",
         "interval": 900,
-        "temperature_2m": 17.4,
-        "relative_humidity_2m": 60,
+        "temperature_2m": 22.5,
+        "relative_humidity_2m": 56,
         "precipitation": 0.0,
-        "weather_code": 1,
-        "wind_speed_10m": 1.83,
-        "wind_direction_10m": 197,
-        "pressure_msl": 1023.1
+        "weather_code": 3,
+        "wind_speed_10m": 4.57,
+        "wind_direction_10m": 283,
+        "pressure_msl": 1019.5
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "honolulu_us",
@@ -1278,27 +1292,27 @@
       "lon": -157.8583,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T09:30",
-        "temperature_c": 25.0,
-        "relative_humidity_pct": 64,
+        "time": "2026-12-14T11:45",
+        "temperature_c": 25.8,
+        "relative_humidity_pct": 52,
         "precipitation_mm": 0.0,
         "weather_code": 1,
-        "wind_speed_ms": 5.37,
-        "wind_direction_deg": 61,
-        "pressure_msl_hpa": 1020.2
+        "wind_speed_ms": 6.04,
+        "wind_direction_deg": 72,
+        "pressure_msl_hpa": 1019.6
       },
       "current_raw": {
-        "time": "2026-12-13T09:30",
+        "time": "2026-12-14T11:45",
         "interval": 900,
-        "temperature_2m": 25.0,
-        "relative_humidity_2m": 64,
+        "temperature_2m": 25.8,
+        "relative_humidity_2m": 52,
         "precipitation": 0.0,
         "weather_code": 1,
-        "wind_speed_10m": 5.37,
-        "wind_direction_10m": 61,
-        "pressure_msl": 1020.2
+        "wind_speed_10m": 6.04,
+        "wind_direction_10m": 72,
+        "pressure_msl": 1019.6
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     },
     {
       "id": "anchorage_us",
@@ -1308,84 +1322,84 @@
       "lon": -149.9003,
       "ok": true,
       "observation": {
-        "time": "2026-12-13T10:30",
-        "temperature_c": -0.4,
-        "relative_humidity_pct": 99,
-        "precipitation_mm": 0.25,
-        "weather_code": 85,
-        "wind_speed_ms": 0.96,
-        "wind_direction_deg": 231,
-        "pressure_msl_hpa": 990.6
+        "time": "2026-12-14T12:45",
+        "temperature_c": -9.4,
+        "relative_humidity_pct": 64,
+        "precipitation_mm": 0.05,
+        "weather_code": 71,
+        "wind_speed_ms": 3.03,
+        "wind_direction_deg": 31,
+        "pressure_msl_hpa": 986.2
       },
       "current_raw": {
-        "time": "2026-12-13T10:30",
+        "time": "2026-12-14T12:45",
         "interval": 900,
-        "temperature_2m": -0.4,
-        "relative_humidity_2m": 99,
-        "precipitation": 0.25,
-        "weather_code": 85,
-        "wind_speed_10m": 0.96,
-        "wind_direction_10m": 231,
-        "pressure_msl": 990.6
+        "temperature_2m": -9.4,
+        "relative_humidity_2m": 64,
+        "precipitation": 0.05,
+        "weather_code": 71,
+        "wind_speed_10m": 3.03,
+        "wind_direction_10m": 31,
+        "pressure_msl": 986.2
       },
-      "fetched_at_utc": "2026-12-13T19:37:10Z"
+      "fetched_at_utc": "2026-12-14T21:50:13Z"
     }
   ],
   "ndbc_latest_observations": {
     "46026": {
       "station_id": "46026",
-      "time_utc": "2026-10-29T00:00Z",
+      "time_utc": "2026-10-31T00:00Z",
       "wind_dir_deg": 320.0,
       "wind_speed_ms": 7.0,
-      "gust_ms": 9.0,
+      "gust_ms": 8.0,
       "wave_height_m": null,
       "dom_wave_period_s": null,
-      "pressure_hpa": 1014.9,
+      "pressure_hpa": 1010.8,
       "air_temp_c": null,
-      "water_temp_c": 18.3
+      "water_temp_c": 17.5
     },
     "44025": {
       "station_id": "44025",
-      "time_utc": "2026-10-29T01:10Z",
+      "time_utc": "2026-10-31T00:10Z",
       "wind_dir_deg": null,
       "wind_speed_ms": null,
       "gust_ms": null,
-      "wave_height_m": 0.7,
-      "dom_wave_period_s": 9.0,
+      "wave_height_m": 1.7,
+      "dom_wave_period_s": 5.0,
       "pressure_hpa": null,
       "air_temp_c": null,
-      "water_temp_c": 16.1
+      "water_temp_c": 16.2
     },
     "46013": {
       "station_id": "46013",
-      "time_utc": "2026-10-29T00:00Z",
+      "time_utc": "2026-10-31T00:00Z",
       "wind_dir_deg": 320.0,
       "wind_speed_ms": 10.0,
-      "gust_ms": 12.0,
+      "gust_ms": 13.0,
       "wave_height_m": null,
       "dom_wave_period_s": null,
-      "pressure_hpa": 1015.1,
-      "air_temp_c": 15.4,
+      "pressure_hpa": 1010.6,
+      "air_temp_c": 15.3,
       "water_temp_c": null
     },
     "46042": {
       "station_id": "46042",
-      "time_utc": "2026-10-29T00:00Z",
+      "time_utc": "2026-10-31T00:00Z",
       "wind_dir_deg": 320.0,
-      "wind_speed_ms": 10.0,
-      "gust_ms": 12.0,
+      "wind_speed_ms": 6.0,
+      "gust_ms": 8.0,
       "wave_height_m": null,
       "dom_wave_period_s": null,
-      "pressure_hpa": 1014.1,
-      "air_temp_c": 17.4,
-      "water_temp_c": 19.4
+      "pressure_hpa": 1011.1,
+      "air_temp_c": 16.7,
+      "water_temp_c": 19.2
     },
     "41008": {
       "station_id": "41008",
-      "time_utc": "2026-10-29T00:00Z",
-      "wind_dir_deg": 30.0,
-      "wind_speed_ms": 10.0,
-      "gust_ms": 12.0,
+      "time_utc": "2026-10-31T00:00Z",
+      "wind_dir_deg": 40.0,
+      "wind_speed_ms": 8.0,
+      "gust_ms": 9.0,
       "wave_height_m": null,
       "dom_wave_period_s": null,
       "pressure_hpa": 1020.5,
@@ -1394,15 +1408,15 @@
     },
     "46029": {
       "station_id": "46029",
-      "time_utc": "2026-10-29T00:00Z",
-      "wind_dir_deg": 260.0,
-      "wind_speed_ms": 7.0,
-      "gust_ms": 8.0,
+      "time_utc": "2026-10-31T00:00Z",
+      "wind_dir_deg": 190.0,
+      "wind_speed_ms": 6.0,
+      "gust_ms": 7.0,
       "wave_height_m": null,
       "dom_wave_period_s": null,
-      "pressure_hpa": 1015.5,
-      "air_temp_c": 12.2,
-      "water_temp_c": 13.1
+      "pressure_hpa": 1010.8,
+      "air_temp_c": 10.0,
+      "water_temp_c": 13.0
     }
   },
   "casey_site": {
@@ -1414,22 +1428,22 @@
   },
   "casey_daily": {
     "time": [
-      "2026-12-12"
+      "2026-12-14"
     ],
     "temperature_2m_max": [
-      13.3
+      3.5
     ],
     "temperature_2m_min": [
-      3.2
+      -3.8
     ],
     "temperature_2m_mean": [
-      8.0
+      0.7
     ],
     "precipitation_sum": [
-      1.1
+      18.8
     ],
     "windspeed_10m_max": [
-      11.11
+      8.41
     ]
   },
   "casey_observation_count": 24,
