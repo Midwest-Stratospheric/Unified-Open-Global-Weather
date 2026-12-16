@@ -1,0 +1,309 @@
+{
+  "schema": "uogw.science_analytics.v1",
+  "date_utc": "2026-12-16",
+  "generated_at_utc": "2026-12-16T21:06:22Z",
+  "curator": "Aerostratospheric",
+  "display_preference": {
+    "hub_temperature_unit": "fahrenheit",
+    "science_storage_unit": "celsius"
+  },
+  "coverage": {
+    "global_cities_ok": 34,
+    "global_cities_total": 34,
+    "casey_hourly_count": 24,
+    "ndbc_stations_sampled": 6,
+    "research_climate_cities": 10,
+    "anomaly_events": 3,
+    "baseline_present": true,
+    "research_summary_present": true
+  },
+  "surface": {
+    "global_city_temperature": {
+      "celsius": {
+        "n": 34,
+        "min": -13.4,
+        "max": 30.2,
+        "mean": 12.738,
+        "median": 12.2,
+        "pstdev": 12.243
+      },
+      "fahrenheit": {
+        "n": 34,
+        "min": 7.9,
+        "max": 86.4,
+        "mean": 54.932,
+        "median": 53.95,
+        "pstdev": 22.042
+      }
+    },
+    "global_city_humidity_pct": {
+      "n": 34,
+      "min": 43.0,
+      "max": 99.0,
+      "mean": 74.353,
+      "median": 73.0,
+      "pstdev": 14.208
+    },
+    "global_city_pressure_hpa": {
+      "n": 34,
+      "min": 983.5,
+      "max": 1030.6,
+      "mean": 1014.735,
+      "median": 1015.75,
+      "pstdev": 9.648
+    },
+    "global_city_wind_ms": {
+      "n": 34,
+      "min": 0.22,
+      "max": 9.4,
+      "mean": 2.539,
+      "median": 2.31,
+      "pstdev": 1.908
+    },
+    "casey_temperature": {
+      "celsius": {
+        "n": 24,
+        "min": -7.1,
+        "max": -0.6,
+        "mean": -3.371,
+        "median": -3.25,
+        "pstdev": 2.05
+      },
+      "fahrenheit": {
+        "n": 24,
+        "min": 19.2,
+        "max": 30.9,
+        "mean": 25.933,
+        "median": 26.15,
+        "pstdev": 3.688
+      }
+    },
+    "casey_humidity_pct": {
+      "n": 24,
+      "min": 78.0,
+      "max": 98.0,
+      "mean": 91.167,
+      "median": 92.5,
+      "pstdev": 4.278
+    }
+  },
+  "marine": {
+    "wave_height_m": {
+      "n": 1,
+      "min": 0.4,
+      "max": 0.4,
+      "mean": 0.4,
+      "median": 0.4
+    },
+    "water_temperature": {
+      "celsius": {
+        "n": 3,
+        "min": 13.1,
+        "max": 19.8,
+        "mean": 16.867,
+        "median": 17.7,
+        "pstdev": 2.798
+      },
+      "fahrenheit": {
+        "n": 3,
+        "min": 55.6,
+        "max": 67.6,
+        "mean": 62.367,
+        "median": 63.9,
+        "pstdev": 5.018
+      }
+    },
+    "air_temperature": {
+      "celsius": {
+        "n": 4,
+        "min": 11.5,
+        "max": 21.8,
+        "mean": 16.15,
+        "median": 15.65,
+        "pstdev": 3.737
+      },
+      "fahrenheit": {
+        "n": 4,
+        "min": 52.7,
+        "max": 71.2,
+        "mean": 61.075,
+        "median": 60.2,
+        "pstdev": 6.708
+      }
+    }
+  },
+  "extremes": {
+    "hottest": {
+      "name": "Lagos, NG",
+      "id": "lagos_ng",
+      "temperature_c": 30.2,
+      "temperature_f": 86.4,
+      "lat": 6.5244,
+      "lon": 3.3792,
+      "country": "NG"
+    },
+    "coldest": {
+      "name": "Anchorage, AK, US",
+      "id": "anchorage_us",
+      "temperature_c": -13.4,
+      "temperature_f": 7.9,
+      "lat": 61.2181,
+      "lon": -149.9003,
+      "country": "US"
+    }
+  },
+  "heat_index_flags": [
+    {
+      "name": "Lagos, NG",
+      "temperature_f": 86.4,
+      "relative_humidity_pct": 70,
+      "heat_index_f": 96.1,
+      "level": "extreme_caution"
+    },
+    {
+      "name": "Bangkok, TH",
+      "temperature_f": 84.6,
+      "relative_humidity_pct": 74,
+      "heat_index_f": 93.3,
+      "level": "extreme_caution"
+    },
+    {
+      "name": "Jakarta, ID",
+      "temperature_f": 81.7,
+      "relative_humidity_pct": 90,
+      "heat_index_f": 90.6,
+      "level": "extreme_caution"
+    }
+  ],
+  "anomalies": {
+    "counts": {
+      "total": 3,
+      "alert": 3,
+      "watch": 0,
+      "info": 0
+    },
+    "top": [
+      {
+        "kind": "temp_zscore_mad",
+        "severity": "alert",
+        "subject": "Mexico City, MX",
+        "metric": "z_mad",
+        "value": -9.443,
+        "threshold": 5.0,
+        "detail": "Robust MAD z-score |z|>=5 (outlier-resistant)",
+        "extra": {
+          "methods": {
+            "n": 7,
+            "x": 13.9,
+            "z_pop": -1.6488,
+            "z_sample": -1.5265,
+            "z_mad": -9.443,
+            "s_range": -0.6632,
+            "percentile": 12.5,
+            "mean": 20.2,
+            "median": 22.3,
+            "pstdev": 3.821,
+            "sample_stdev": 4.1271,
+            "mad": 0.6
+          }
+        }
+      },
+      {
+        "kind": "temp_zscore_mad",
+        "severity": "alert",
+        "subject": "Stockholm, SE",
+        "metric": "z_mad",
+        "value": 10.792,
+        "threshold": 5.0,
+        "detail": "Robust MAD z-score |z|>=5 (outlier-resistant)",
+        "extra": {
+          "methods": {
+            "n": 7,
+            "x": 7.0,
+            "z_pop": 2.2078,
+            "z_sample": 2.044,
+            "z_mad": 10.792,
+            "s_range": 0.7189,
+            "percentile": 87.5,
+            "mean": 0.3857,
+            "median": -1.0,
+            "pstdev": 2.9959,
+            "sample_stdev": 3.236,
+            "mad": 0.5
+          }
+        }
+      },
+      {
+        "kind": "temp_zscore_mad",
+        "severity": "alert",
+        "subject": "Nairobi, KE",
+        "metric": "z_mad",
+        "value": 6.6326,
+        "threshold": 5.0,
+        "detail": "Robust MAD z-score |z|>=5 (outlier-resistant)",
+        "extra": {
+          "methods": {
+            "n": 7,
+            "x": 23.2,
+            "z_pop": 2.178,
+            "z_sample": 2.0164,
+            "z_mad": 6.6326,
+            "s_range": 0.6957,
+            "percentile": 87.5,
+            "mean": 18.4,
+            "median": 17.3,
+            "pstdev": 2.2039,
+            "sample_stdev": 2.3805,
+            "mad": 0.6
+          }
+        }
+      }
+    ],
+    "disclaimer": "Research screening only \u2014 not an official weather warning service."
+  },
+  "highlights": [
+    {
+      "id": "hottest_city",
+      "label": "Hottest sample city",
+      "value": "86.4 \u00b0F",
+      "detail": "Lagos, NG"
+    },
+    {
+      "id": "coldest_city",
+      "label": "Coldest sample city",
+      "value": "7.9 \u00b0F",
+      "detail": "Anchorage, AK, US"
+    },
+    {
+      "id": "casey_range",
+      "label": "Casey daily range",
+      "value": "19.2\u201330.9 \u00b0F",
+      "detail": "2026-12-15"
+    },
+    {
+      "id": "anomalies",
+      "label": "Anomaly flags",
+      "value": "3",
+      "detail": "alert 3 \u00b7 watch 0 \u00b7 info 0"
+    },
+    {
+      "id": "heat_index",
+      "label": "Elevated heat index",
+      "value": "96.1 \u00b0F",
+      "detail": "Lagos, NG"
+    }
+  ],
+  "inputs": {
+    "global_cities": true,
+    "casey": true,
+    "ndbc": true,
+    "anomaly": true,
+    "baseline": true,
+    "climate": true
+  },
+  "hub": {
+    "data_hub_url": "https://midwestsds.com/msds-data-hub.html",
+    "charts_url": "https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather/blob/main/visuals/latest/CHARTS.md",
+    "science_package": "data/latest/science-package.json"
+  }
+}
