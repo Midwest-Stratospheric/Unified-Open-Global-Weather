@@ -1,0 +1,302 @@
+{
+  "schema": "uogw.science_analytics.v1",
+  "date_utc": "2026-12-16",
+  "generated_at_utc": "2026-12-16T05:57:57Z",
+  "curator": "Aerostratospheric",
+  "display_preference": {
+    "hub_temperature_unit": "fahrenheit",
+    "science_storage_unit": "celsius"
+  },
+  "coverage": {
+    "global_cities_ok": 34,
+    "global_cities_total": 34,
+    "casey_hourly_count": 24,
+    "ndbc_stations_sampled": 6,
+    "research_climate_cities": 9,
+    "anomaly_events": 3,
+    "baseline_present": true,
+    "research_summary_present": true
+  },
+  "surface": {
+    "global_city_temperature": {
+      "celsius": {
+        "n": 34,
+        "min": -15.8,
+        "max": 28.3,
+        "mean": 11.35,
+        "median": 10.6,
+        "pstdev": 12.028
+      },
+      "fahrenheit": {
+        "n": 34,
+        "min": 3.6,
+        "max": 82.9,
+        "mean": 52.421,
+        "median": 51.05,
+        "pstdev": 21.643
+      }
+    },
+    "global_city_humidity_pct": {
+      "n": 34,
+      "min": 41.0,
+      "max": 100.0,
+      "mean": 77.941,
+      "median": 83.5,
+      "pstdev": 15.928
+    },
+    "global_city_pressure_hpa": {
+      "n": 34,
+      "min": 980.6,
+      "max": 1032.6,
+      "mean": 1016.474,
+      "median": 1015.15,
+      "pstdev": 9.709
+    },
+    "global_city_wind_ms": {
+      "n": 34,
+      "min": 0.39,
+      "max": 7.89,
+      "mean": 2.485,
+      "median": 2.11,
+      "pstdev": 1.745
+    },
+    "casey_temperature": {
+      "celsius": {
+        "n": 24,
+        "min": -7.1,
+        "max": -0.6,
+        "mean": -3.325,
+        "median": -3.25,
+        "pstdev": 1.96
+      },
+      "fahrenheit": {
+        "n": 24,
+        "min": 19.2,
+        "max": 30.9,
+        "mean": 26.012,
+        "median": 26.15,
+        "pstdev": 3.532
+      }
+    },
+    "casey_humidity_pct": {
+      "n": 24,
+      "min": 78.0,
+      "max": 98.0,
+      "mean": 90.417,
+      "median": 92.0,
+      "pstdev": 4.966
+    }
+  },
+  "marine": {
+    "wave_height_m": {
+      "n": 1,
+      "min": 0.4,
+      "max": 0.4,
+      "mean": 0.4,
+      "median": 0.4
+    },
+    "water_temperature": {
+      "celsius": {
+        "n": 3,
+        "min": 13.1,
+        "max": 19.8,
+        "mean": 16.867,
+        "median": 17.7,
+        "pstdev": 2.798
+      },
+      "fahrenheit": {
+        "n": 3,
+        "min": 55.6,
+        "max": 67.6,
+        "mean": 62.367,
+        "median": 63.9,
+        "pstdev": 5.018
+      }
+    },
+    "air_temperature": {
+      "celsius": {
+        "n": 4,
+        "min": 11.5,
+        "max": 21.8,
+        "mean": 16.15,
+        "median": 15.65,
+        "pstdev": 3.737
+      },
+      "fahrenheit": {
+        "n": 4,
+        "min": 52.7,
+        "max": 71.2,
+        "mean": 61.075,
+        "median": 60.2,
+        "pstdev": 6.708
+      }
+    }
+  },
+  "extremes": {
+    "hottest": {
+      "name": "Jakarta, ID",
+      "id": "jakarta_id",
+      "temperature_c": 28.3,
+      "temperature_f": 82.9,
+      "lat": -6.2088,
+      "lon": 106.8456,
+      "country": "ID"
+    },
+    "coldest": {
+      "name": "Anchorage, AK, US",
+      "id": "anchorage_us",
+      "temperature_c": -15.8,
+      "temperature_f": 3.6,
+      "lat": 61.2181,
+      "lon": -149.9003,
+      "country": "US"
+    }
+  },
+  "heat_index_flags": [
+    {
+      "name": "Jakarta, ID",
+      "temperature_f": 82.9,
+      "relative_humidity_pct": 85,
+      "heat_index_f": 92.6,
+      "level": "extreme_caution"
+    },
+    {
+      "name": "Lagos, NG",
+      "temperature_f": 82.2,
+      "relative_humidity_pct": 89,
+      "heat_index_f": 91.8,
+      "level": "extreme_caution"
+    }
+  ],
+  "anomalies": {
+    "counts": {
+      "total": 3,
+      "alert": 1,
+      "watch": 2,
+      "info": 0
+    },
+    "top": [
+      {
+        "kind": "temp_zscore_mad",
+        "severity": "alert",
+        "subject": "Lima, PE",
+        "metric": "z_mad",
+        "value": -11.4665,
+        "threshold": 5.0,
+        "detail": "Robust MAD z-score |z|>=5 (outlier-resistant)",
+        "extra": {
+          "methods": {
+            "n": 7,
+            "x": 25.6,
+            "z_pop": -2.3113,
+            "z_sample": -2.1399,
+            "z_mad": -11.4665,
+            "s_range": -0.677,
+            "percentile": 12.5,
+            "mean": 27.1571,
+            "median": 27.3,
+            "pstdev": 0.6737,
+            "sample_stdev": 0.7277,
+            "mad": 0.1
+          }
+        }
+      },
+      {
+        "kind": "temp_zscore_mad",
+        "severity": "watch",
+        "subject": "Stockholm, SE",
+        "metric": "z_mad",
+        "value": 3.9121,
+        "threshold": 3.5,
+        "detail": "Robust MAD z-score |z|>=3.5",
+        "extra": {
+          "methods": {
+            "n": 7,
+            "x": 1.9,
+            "z_pop": 1.4122,
+            "z_sample": 1.3074,
+            "z_mad": 3.9121,
+            "s_range": 0.5097,
+            "percentile": 75.0,
+            "mean": -0.3429,
+            "median": -1.0,
+            "pstdev": 1.5882,
+            "sample_stdev": 1.7155,
+            "mad": 0.5
+          }
+        }
+      },
+      {
+        "kind": "temp_zscore_mad",
+        "severity": "watch",
+        "subject": "Jakarta, ID",
+        "metric": "z_mad",
+        "value": 3.7097,
+        "threshold": 3.5,
+        "detail": "Robust MAD z-score |z|>=3.5",
+        "extra": {
+          "methods": {
+            "n": 7,
+            "x": 28.3,
+            "z_pop": 2.0323,
+            "z_sample": 1.8816,
+            "z_mad": 3.7097,
+            "s_range": 0.5796,
+            "percentile": 87.5,
+            "mean": 26.2714,
+            "median": 26.1,
+            "pstdev": 0.9982,
+            "sample_stdev": 1.0781,
+            "mad": 0.4
+          }
+        }
+      }
+    ],
+    "disclaimer": "Research screening only \u2014 not an official weather warning service."
+  },
+  "highlights": [
+    {
+      "id": "hottest_city",
+      "label": "Hottest sample city",
+      "value": "82.9 \u00b0F",
+      "detail": "Jakarta, ID"
+    },
+    {
+      "id": "coldest_city",
+      "label": "Coldest sample city",
+      "value": "3.6 \u00b0F",
+      "detail": "Anchorage, AK, US"
+    },
+    {
+      "id": "casey_range",
+      "label": "Casey daily range",
+      "value": "19.2\u201330.9 \u00b0F",
+      "detail": "2026-12-15"
+    },
+    {
+      "id": "anomalies",
+      "label": "Anomaly flags",
+      "value": "3",
+      "detail": "alert 1 \u00b7 watch 2 \u00b7 info 0"
+    },
+    {
+      "id": "heat_index",
+      "label": "Elevated heat index",
+      "value": "92.6 \u00b0F",
+      "detail": "Jakarta, ID"
+    }
+  ],
+  "inputs": {
+    "global_cities": true,
+    "casey": true,
+    "ndbc": true,
+    "anomaly": true,
+    "baseline": true,
+    "climate": true
+  },
+  "hub": {
+    "data_hub_url": "https://midwestsds.com/msds-data-hub.html",
+    "charts_url": "https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather/blob/main/visuals/latest/CHARTS.md",
+    "science_package": "data/latest/science-package.json"
+  }
+}
