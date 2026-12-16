@@ -1,8 +1,8 @@
-# UOGW Charts — 2026-12-15
+# UOGW Charts — 2026-12-16
 
 Temperatures shown in **Fahrenheit (°F)**. Generated automatically from repository data.
 
-_Generated at 2026-12-15T10:54:13Z UTC · Aerostratospheric_
+_Generated at 2026-12-16T00:51:02Z UTC · Aerostratospheric_
 
 ## PNG charts
 
@@ -72,7 +72,7 @@ Full methods: [docs/ANOMALY_METHODS.md](../../docs/ANOMALY_METHODS.md) · [ANOMA
 
 ```mermaid
 pie showData
-  title Anomaly flags 2026-12-15
+  title Anomaly flags 2026-12-16
   "alert" : 0
   "watch" : 1
   "info" : 1
@@ -82,8 +82,8 @@ pie showData
 
 | Metric | Value |
 |--------|-------|
-| Date UTC | 2026-12-15 |
+| Date UTC | 2026-12-16 |
 | Cities OK | 34 |
-| City T min/max °F | 11.8 / 82.9 |
+| City T min/max °F | 3.6 / 82.9 |
 | Anomaly total | 2 |
 
