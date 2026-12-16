@@ -2,64 +2,71 @@
   "schema": "uogw.hub_visual_snapshots.v1",
   "ok": true,
   "date_utc": "2026-12-16",
-  "generated_at_utc": "2026-12-16T18:24:41Z",
+  "generated_at_utc": "2026-12-16T19:40:46Z",
   "heat": {
     "title": "Heat & humidity snapshot",
     "global_temp_f": {
       "n": 34,
-      "min": 3.6,
-      "max": 82.9,
-      "mean": 52.421,
-      "median": 51.05,
-      "pstdev": 21.643
+      "min": 7.9,
+      "max": 86.4,
+      "mean": 54.932,
+      "median": 53.95,
+      "pstdev": 22.042
     },
     "global_rh": {
       "n": 34,
-      "min": 41.0,
-      "max": 100.0,
-      "mean": 77.941,
-      "median": 83.5,
-      "pstdev": 15.928
+      "min": 43.0,
+      "max": 99.0,
+      "mean": 74.353,
+      "median": 73.0,
+      "pstdev": 14.208
     },
     "casey_temp_f": {
       "n": 24,
       "min": 19.2,
       "max": 30.9,
-      "mean": 26.012,
+      "mean": 25.933,
       "median": 26.15,
-      "pstdev": 3.532
+      "pstdev": 3.688
     },
     "heat_index_flags": [
       {
-        "name": "Jakarta, ID",
-        "temperature_f": 82.9,
-        "relative_humidity_pct": 85,
-        "heat_index_f": 92.6,
+        "name": "Lagos, NG",
+        "temperature_f": 86.4,
+        "relative_humidity_pct": 70,
+        "heat_index_f": 96.1,
         "level": "extreme_caution"
       },
       {
-        "name": "Lagos, NG",
-        "temperature_f": 82.2,
-        "relative_humidity_pct": 89,
-        "heat_index_f": 91.8,
+        "name": "Bangkok, TH",
+        "temperature_f": 84.6,
+        "relative_humidity_pct": 74,
+        "heat_index_f": 93.3,
+        "level": "extreme_caution"
+      },
+      {
+        "name": "Jakarta, ID",
+        "temperature_f": 81.7,
+        "relative_humidity_pct": 90,
+        "heat_index_f": 90.6,
         "level": "extreme_caution"
       }
     ],
     "extremes": {
       "hottest": {
-        "name": "Jakarta, ID",
-        "id": "jakarta_id",
-        "temperature_c": 28.3,
-        "temperature_f": 82.9,
-        "lat": -6.2088,
-        "lon": 106.8456,
-        "country": "ID"
+        "name": "Lagos, NG",
+        "id": "lagos_ng",
+        "temperature_c": 30.2,
+        "temperature_f": 86.4,
+        "lat": 6.5244,
+        "lon": 3.3792,
+        "country": "NG"
       },
       "coldest": {
         "name": "Anchorage, AK, US",
         "id": "anchorage_us",
-        "temperature_c": -15.8,
-        "temperature_f": 3.6,
+        "temperature_c": -13.4,
+        "temperature_f": 7.9,
         "lat": 61.2181,
         "lon": -149.9003,
         "country": "US"
