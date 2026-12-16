@@ -1,0 +1,938 @@
+{
+  "schema": "uogw.rolling_baseline.v1",
+  "date_utc": "2026-12-16",
+  "generated_at_utc": "2026-12-16T19:25:32Z",
+  "window_days": 7,
+  "source_files": [
+    "layers/ground/samples/cities-2026-12-09.json",
+    "layers/ground/samples/cities-2026-12-10.json",
+    "layers/ground/samples/cities-2026-12-11.json",
+    "layers/ground/samples/cities-2026-12-12.json",
+    "layers/ground/samples/cities-2026-12-13.json",
+    "layers/ground/samples/cities-2026-12-14.json",
+    "layers/ground/samples/cities-2026-12-16.json"
+  ],
+  "city_count": 34,
+  "cities": {
+    "casey_il": {
+      "name": "Casey, IL, US",
+      "country": "US",
+      "temperature_c_mean": 4.433,
+      "temperature_c_std": 5.785,
+      "temperature_c": {
+        "n": 6,
+        "mean": 4.433,
+        "std": 5.785,
+        "min": -5.7,
+        "max": 11.9
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1013.883,
+        "std": 5.2,
+        "min": 1006.6,
+        "max": 1020.4
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 4.937,
+        "std": 2.597,
+        "min": 1.43,
+        "max": 9.65
+      }
+    },
+    "chicago_il": {
+      "name": "Chicago, IL, US",
+      "country": "US",
+      "temperature_c_mean": 4.35,
+      "temperature_c_std": 5.736,
+      "temperature_c": {
+        "n": 6,
+        "mean": 4.35,
+        "std": 5.736,
+        "min": -4.6,
+        "max": 13.9
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1012.817,
+        "std": 5.354,
+        "min": 1006.0,
+        "max": 1019.4
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 4.353,
+        "std": 1.534,
+        "min": 2.06,
+        "max": 6.86
+      }
+    },
+    "houston_tx": {
+      "name": "Houston, TX, US",
+      "country": "US",
+      "temperature_c_mean": 15.4,
+      "temperature_c_std": 4.629,
+      "temperature_c": {
+        "n": 6,
+        "mean": 15.4,
+        "std": 4.629,
+        "min": 9.5,
+        "max": 21.9
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1016.283,
+        "std": 6.292,
+        "min": 1007.1,
+        "max": 1023.9
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 3.302,
+        "std": 1.301,
+        "min": 2.21,
+        "max": 6.09
+      }
+    },
+    "toronto_ca": {
+      "name": "Toronto, CA",
+      "country": "CA",
+      "temperature_c_mean": 5.833,
+      "temperature_c_std": 2.351,
+      "temperature_c": {
+        "n": 6,
+        "mean": 5.833,
+        "std": 2.351,
+        "min": 1.3,
+        "max": 8.9
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1013.267,
+        "std": 6.281,
+        "min": 1003.2,
+        "max": 1020.0
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 3.515,
+        "std": 0.919,
+        "min": 1.77,
+        "max": 4.84
+      }
+    },
+    "mexico_city_mx": {
+      "name": "Mexico City, MX",
+      "country": "MX",
+      "temperature_c_mean": 21.15,
+      "temperature_c_std": 3.274,
+      "temperature_c": {
+        "n": 6,
+        "mean": 21.15,
+        "std": 3.274,
+        "min": 13.9,
+        "max": 23.4
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1013.767,
+        "std": 4.506,
+        "min": 1006.9,
+        "max": 1020.0
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 1.377,
+        "std": 1.043,
+        "min": 0.4,
+        "max": 3.56
+      }
+    },
+    "sao_paulo_br": {
+      "name": "Sao Paulo, BR",
+      "country": "BR",
+      "temperature_c_mean": 25.567,
+      "temperature_c_std": 1.648,
+      "temperature_c": {
+        "n": 6,
+        "mean": 25.567,
+        "std": 1.648,
+        "min": 23.3,
+        "max": 27.2
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1011.75,
+        "std": 1.118,
+        "min": 1009.8,
+        "max": 1013.2
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 2.213,
+        "std": 1.456,
+        "min": 0.56,
+        "max": 4.34
+      }
+    },
+    "buenos_aires_ar": {
+      "name": "Buenos Aires, AR",
+      "country": "AR",
+      "temperature_c_mean": 27.567,
+      "temperature_c_std": 0.66,
+      "temperature_c": {
+        "n": 6,
+        "mean": 27.567,
+        "std": 0.66,
+        "min": 26.4,
+        "max": 28.4
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1005.75,
+        "std": 2.793,
+        "min": 1003.5,
+        "max": 1011.6
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 3.777,
+        "std": 1.364,
+        "min": 2.09,
+        "max": 5.66
+      }
+    },
+    "lima_pe": {
+      "name": "Lima, PE",
+      "country": "PE",
+      "temperature_c_mean": 27.367,
+      "temperature_c_std": 0.287,
+      "temperature_c": {
+        "n": 6,
+        "mean": 27.367,
+        "std": 0.287,
+        "min": 27.0,
+        "max": 27.9
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1008.0,
+        "std": 0.663,
+        "min": 1007.0,
+        "max": 1009.1
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 4.148,
+        "std": 0.486,
+        "min": 3.32,
+        "max": 4.88
+      }
+    },
+    "london_uk": {
+      "name": "London, UK",
+      "country": "GB",
+      "temperature_c_mean": 10.583,
+      "temperature_c_std": 1.549,
+      "temperature_c": {
+        "n": 6,
+        "mean": 10.583,
+        "std": 1.549,
+        "min": 7.5,
+        "max": 12.2
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1016.867,
+        "std": 4.982,
+        "min": 1010.1,
+        "max": 1022.8
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 3.7,
+        "std": 1.005,
+        "min": 2.3,
+        "max": 5.3
+      }
+    },
+    "paris_fr": {
+      "name": "Paris, FR",
+      "country": "FR",
+      "temperature_c_mean": 9.7,
+      "temperature_c_std": 1.361,
+      "temperature_c": {
+        "n": 6,
+        "mean": 9.7,
+        "std": 1.361,
+        "min": 7.4,
+        "max": 11.2
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1021.033,
+        "std": 4.809,
+        "min": 1012.1,
+        "max": 1027.4
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 2.857,
+        "std": 0.717,
+        "min": 2.2,
+        "max": 4.27
+      }
+    },
+    "berlin_de": {
+      "name": "Berlin, DE",
+      "country": "DE",
+      "temperature_c_mean": 4.683,
+      "temperature_c_std": 4.057,
+      "temperature_c": {
+        "n": 6,
+        "mean": 4.683,
+        "std": 4.057,
+        "min": 0.2,
+        "max": 9.5
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1010.067,
+        "std": 10.446,
+        "min": 990.0,
+        "max": 1021.4
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 3.168,
+        "std": 1.416,
+        "min": 1.94,
+        "max": 5.98
+      }
+    },
+    "madrid_es": {
+      "name": "Madrid, ES",
+      "country": "ES",
+      "temperature_c_mean": 6.667,
+      "temperature_c_std": 2.466,
+      "temperature_c": {
+        "n": 6,
+        "mean": 6.667,
+        "std": 2.466,
+        "min": 3.1,
+        "max": 11.0
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1027.7,
+        "std": 2.188,
+        "min": 1024.8,
+        "max": 1031.3
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 0.997,
+        "std": 0.295,
+        "min": 0.71,
+        "max": 1.63
+      }
+    },
+    "rome_it": {
+      "name": "Rome, IT",
+      "country": "IT",
+      "temperature_c_mean": 7.417,
+      "temperature_c_std": 3.043,
+      "temperature_c": {
+        "n": 6,
+        "mean": 7.417,
+        "std": 3.043,
+        "min": 3.6,
+        "max": 12.8
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1021.717,
+        "std": 4.44,
+        "min": 1015.0,
+        "max": 1029.8
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 0.818,
+        "std": 0.297,
+        "min": 0.22,
+        "max": 1.1
+      }
+    },
+    "oslo_no": {
+      "name": "Oslo, NO",
+      "country": "NO",
+      "temperature_c_mean": -1.85,
+      "temperature_c_std": 3.391,
+      "temperature_c": {
+        "n": 6,
+        "mean": -1.85,
+        "std": 3.391,
+        "min": -6.3,
+        "max": 3.0
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1007.233,
+        "std": 8.386,
+        "min": 992.7,
+        "max": 1015.4
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 1.1,
+        "std": 0.566,
+        "min": 0.4,
+        "max": 2.2
+      }
+    },
+    "stockholm_se": {
+      "name": "Stockholm, SE",
+      "country": "SE",
+      "temperature_c_mean": 0.083,
+      "temperature_c_std": 3.136,
+      "temperature_c": {
+        "n": 6,
+        "mean": 0.083,
+        "std": 3.136,
+        "min": -2.2,
+        "max": 7.0
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1005.017,
+        "std": 9.74,
+        "min": 985.9,
+        "max": 1018.3
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 4.133,
+        "std": 1.417,
+        "min": 2.3,
+        "max": 6.5
+      }
+    },
+    "reykjavik_is": {
+      "name": "Reykjavik, IS",
+      "country": "IS",
+      "temperature_c_mean": 1.95,
+      "temperature_c_std": 1.187,
+      "temperature_c": {
+        "n": 6,
+        "mean": 1.95,
+        "std": 1.187,
+        "min": 0.0,
+        "max": 3.8
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 992.167,
+        "std": 18.76,
+        "min": 966.1,
+        "max": 1016.7
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 7.033,
+        "std": 4.618,
+        "min": 1.4,
+        "max": 14.7
+      }
+    },
+    "moscow_ru": {
+      "name": "Moscow, RU",
+      "country": "RU",
+      "temperature_c_mean": -6.05,
+      "temperature_c_std": 1.639,
+      "temperature_c": {
+        "n": 6,
+        "mean": -6.05,
+        "std": 1.639,
+        "min": -8.8,
+        "max": -4.1
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1012.733,
+        "std": 6.667,
+        "min": 1003.2,
+        "max": 1023.7
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 1.783,
+        "std": 0.648,
+        "min": 1.08,
+        "max": 3.04
+      }
+    },
+    "istanbul_tr": {
+      "name": "Istanbul, TR",
+      "country": "TR",
+      "temperature_c_mean": 4.917,
+      "temperature_c_std": 1.933,
+      "temperature_c": {
+        "n": 6,
+        "mean": 4.917,
+        "std": 1.933,
+        "min": 3.1,
+        "max": 8.9
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1020.017,
+        "std": 5.574,
+        "min": 1013.6,
+        "max": 1030.6
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 2.417,
+        "std": 1.818,
+        "min": 0.61,
+        "max": 5.2
+      }
+    },
+    "cairo_eg": {
+      "name": "Cairo, EG",
+      "country": "EG",
+      "temperature_c_mean": 13.583,
+      "temperature_c_std": 1.101,
+      "temperature_c": {
+        "n": 6,
+        "mean": 13.583,
+        "std": 1.101,
+        "min": 11.5,
+        "max": 14.7
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1020.083,
+        "std": 2.701,
+        "min": 1017.2,
+        "max": 1024.3
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 0.727,
+        "std": 0.471,
+        "min": 0.28,
+        "max": 1.71
+      }
+    },
+    "nairobi_ke": {
+      "name": "Nairobi, KE",
+      "country": "KE",
+      "temperature_c_mean": 18.167,
+      "temperature_c_std": 2.299,
+      "temperature_c": {
+        "n": 6,
+        "mean": 18.167,
+        "std": 2.299,
+        "min": 16.3,
+        "max": 23.2
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1017.117,
+        "std": 2.062,
+        "min": 1012.8,
+        "max": 1019.2
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 2.418,
+        "std": 0.921,
+        "min": 1.71,
+        "max": 4.32
+      }
+    },
+    "johannesburg_za": {
+      "name": "Johannesburg, ZA",
+      "country": "ZA",
+      "temperature_c_mean": 19.867,
+      "temperature_c_std": 2.791,
+      "temperature_c": {
+        "n": 6,
+        "mean": 19.867,
+        "std": 2.791,
+        "min": 14.7,
+        "max": 23.8
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1016.817,
+        "std": 2.473,
+        "min": 1013.7,
+        "max": 1019.9
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 2.015,
+        "std": 1.014,
+        "min": 0.61,
+        "max": 3.75
+      }
+    },
+    "lagos_ng": {
+      "name": "Lagos, NG",
+      "country": "NG",
+      "temperature_c_mean": 28.75,
+      "temperature_c_std": 0.673,
+      "temperature_c": {
+        "n": 6,
+        "mean": 28.75,
+        "std": 0.673,
+        "min": 28.3,
+        "max": 30.2
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1011.233,
+        "std": 1.347,
+        "min": 1009.1,
+        "max": 1012.8
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 2.23,
+        "std": 0.526,
+        "min": 1.66,
+        "max": 3.27
+      }
+    },
+    "dubai_ae": {
+      "name": "Dubai, AE",
+      "country": "AE",
+      "temperature_c_mean": 22.583,
+      "temperature_c_std": 1.625,
+      "temperature_c": {
+        "n": 6,
+        "mean": 22.583,
+        "std": 1.625,
+        "min": 20.4,
+        "max": 25.0
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1016.583,
+        "std": 1.652,
+        "min": 1014.0,
+        "max": 1019.0
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 3.08,
+        "std": 2.249,
+        "min": 0.81,
+        "max": 6.36
+      }
+    },
+    "mumbai_in": {
+      "name": "Mumbai, IN",
+      "country": "IN",
+      "temperature_c_mean": 23.85,
+      "temperature_c_std": 1.566,
+      "temperature_c": {
+        "n": 6,
+        "mean": 23.85,
+        "std": 1.566,
+        "min": 21.2,
+        "max": 25.9
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1013.033,
+        "std": 1.059,
+        "min": 1011.7,
+        "max": 1014.4
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 1.832,
+        "std": 0.715,
+        "min": 0.95,
+        "max": 2.87
+      }
+    },
+    "beijing_cn": {
+      "name": "Beijing, CN",
+      "country": "CN",
+      "temperature_c_mean": -7.733,
+      "temperature_c_std": 1.745,
+      "temperature_c": {
+        "n": 6,
+        "mean": -7.733,
+        "std": 1.745,
+        "min": -11.2,
+        "max": -5.9
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1033.983,
+        "std": 6.181,
+        "min": 1025.1,
+        "max": 1042.4
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 1.383,
+        "std": 0.88,
+        "min": 0.29,
+        "max": 2.93
+      }
+    },
+    "tokyo_jp": {
+      "name": "Tokyo, JP",
+      "country": "JP",
+      "temperature_c_mean": 6.167,
+      "temperature_c_std": 0.824,
+      "temperature_c": {
+        "n": 6,
+        "mean": 6.167,
+        "std": 0.824,
+        "min": 5.5,
+        "max": 7.8
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1022.983,
+        "std": 4.862,
+        "min": 1016.4,
+        "max": 1030.9
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 1.275,
+        "std": 0.25,
+        "min": 0.76,
+        "max": 1.49
+      }
+    },
+    "seoul_kr": {
+      "name": "Seoul, KR",
+      "country": "KR",
+      "temperature_c_mean": 3.083,
+      "temperature_c_std": 1.497,
+      "temperature_c": {
+        "n": 6,
+        "mean": 3.083,
+        "std": 1.497,
+        "min": 0.2,
+        "max": 4.8
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1025.217,
+        "std": 3.407,
+        "min": 1021.0,
+        "max": 1030.1
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 1.568,
+        "std": 0.67,
+        "min": 0.76,
+        "max": 2.45
+      }
+    },
+    "singapore_sg": {
+      "name": "Singapore, SG",
+      "country": "SG",
+      "temperature_c_mean": 24.883,
+      "temperature_c_std": 0.385,
+      "temperature_c": {
+        "n": 6,
+        "mean": 24.883,
+        "std": 0.385,
+        "min": 24.1,
+        "max": 25.3
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1009.333,
+        "std": 0.955,
+        "min": 1008.0,
+        "max": 1010.7
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 1.075,
+        "std": 0.273,
+        "min": 0.7,
+        "max": 1.47
+      }
+    },
+    "bangkok_th": {
+      "name": "Bangkok, TH",
+      "country": "TH",
+      "temperature_c_mean": 28.3,
+      "temperature_c_std": 0.744,
+      "temperature_c": {
+        "n": 6,
+        "mean": 28.3,
+        "std": 0.744,
+        "min": 27.4,
+        "max": 29.4
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1010.45,
+        "std": 0.702,
+        "min": 1009.5,
+        "max": 1011.8
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 0.798,
+        "std": 0.341,
+        "min": 0.25,
+        "max": 1.36
+      }
+    },
+    "jakarta_id": {
+      "name": "Jakarta, ID",
+      "country": "ID",
+      "temperature_c_mean": 26.133,
+      "temperature_c_std": 0.865,
+      "temperature_c": {
+        "n": 6,
+        "mean": 26.133,
+        "std": 0.865,
+        "min": 24.8,
+        "max": 27.6
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1008.967,
+        "std": 0.665,
+        "min": 1008.0,
+        "max": 1010.0
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 0.848,
+        "std": 0.38,
+        "min": 0.27,
+        "max": 1.26
+      }
+    },
+    "sydney_au": {
+      "name": "Sydney, AU",
+      "country": "AU",
+      "temperature_c_mean": 21.133,
+      "temperature_c_std": 2.442,
+      "temperature_c": {
+        "n": 6,
+        "mean": 21.133,
+        "std": 2.442,
+        "min": 16.7,
+        "max": 24.2
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1012.917,
+        "std": 2.818,
+        "min": 1008.9,
+        "max": 1016.5
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 1.457,
+        "std": 0.672,
+        "min": 0.22,
+        "max": 2.3
+      }
+    },
+    "auckland_nz": {
+      "name": "Auckland, NZ",
+      "country": "NZ",
+      "temperature_c_mean": 19.433,
+      "temperature_c_std": 2.06,
+      "temperature_c": {
+        "n": 6,
+        "mean": 19.433,
+        "std": 2.06,
+        "min": 17.0,
+        "max": 22.5
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1017.583,
+        "std": 4.048,
+        "min": 1012.3,
+        "max": 1023.1
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 3.768,
+        "std": 1.269,
+        "min": 1.83,
+        "max": 5.24
+      }
+    },
+    "honolulu_us": {
+      "name": "Honolulu, HI, US",
+      "country": "US",
+      "temperature_c_mean": 24.45,
+      "temperature_c_std": 1.134,
+      "temperature_c": {
+        "n": 6,
+        "mean": 24.45,
+        "std": 1.134,
+        "min": 22.5,
+        "max": 25.8
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 1020.0,
+        "std": 0.94,
+        "min": 1018.7,
+        "max": 1021.4
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 5.967,
+        "std": 0.757,
+        "min": 4.96,
+        "max": 7.21
+      }
+    },
+    "anchorage_us": {
+      "name": "Anchorage, AK, US",
+      "country": "US",
+      "temperature_c_mean": -7.65,
+      "temperature_c_std": 4.878,
+      "temperature_c": {
+        "n": 6,
+        "mean": -7.65,
+        "std": 4.878,
+        "min": -13.4,
+        "max": -0.4
+      },
+      "pressure_msl_hpa": {
+        "n": 6,
+        "mean": 989.967,
+        "std": 8.685,
+        "min": 976.7,
+        "max": 1006.0
+      },
+      "wind_speed_ms": {
+        "n": 6,
+        "mean": 2.467,
+        "std": 1.183,
+        "min": 0.96,
+        "max": 4.1
+      }
+    }
+  },
+  "curator": "Aerostratospheric",
+  "note": "Rolling observational baseline for research context and anomaly z-scores. Not a formal climate normal."
+}
