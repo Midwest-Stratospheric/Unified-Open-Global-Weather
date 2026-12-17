@@ -2,7 +2,7 @@
   "schema": "uogw.illinois_radiosonde_count.v1",
   "ok": true,
   "date_utc": "2026-12-17",
-  "generated_at_utc": "2026-12-17T05:56:11Z",
+  "generated_at_utc": "2026-12-17T10:35:41Z",
   "region": {
     "name": "Illinois",
     "focus": "NWS radiosonde / rawinsonde launches",
@@ -11,32 +11,136 @@
   },
   "window": {
     "hours": 72,
-    "start_utc": "2026-12-14T05:56:11Z",
-    "end_utc": "2026-12-17T05:56:11Z"
+    "start_utc": "2026-12-14T10:35:41Z",
+    "end_utc": "2026-12-17T10:35:41Z"
   },
   "counts": {
-    "launches_3_days": 0,
+    "launches_3_days": 6,
     "devices_likely_aloft": 0,
     "aloft_window_hours": 2.0,
     "stations_reporting": 1
   },
   "devices_likely_aloft": [],
-  "launches_3_days": [],
-  "stations": [
+  "launches_3_days": [
     {
       "station": "KILX",
       "name": "Lincoln, IL (ILX)",
-      "ok": false,
-      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "valid_utc": "2026-12-14T12:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 0.0,
+      "pwater_mm": 13.331009,
+      "shear_sfc_6km_smps": 31.509457
     },
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-15T00:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 2.9970708,
+      "pwater_mm": 11.781727,
+      "shear_sfc_6km_smps": 27.801273
+    },
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-15T12:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 0.0,
+      "pwater_mm": 5.3687987,
+      "shear_sfc_6km_smps": 24.466728
+    },
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-16T00:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 32.796642,
+      "pwater_mm": 5.032742,
+      "shear_sfc_6km_smps": 12.571976
+    },
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-16T12:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 0.0,
+      "pwater_mm": 3.4259825,
+      "shear_sfc_6km_smps": 26.838203
+    },
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-17T00:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 0.0,
+      "pwater_mm": 9.736666,
+      "shear_sfc_6km_smps": 26.336105
+    }
+  ],
+  "stations": [
     {
       "station": "KILX",
       "name": "Lincoln, IL (ILX)",
       "state": "IL",
       "role": "primary",
       "ok": true,
-      "launches_3_days": 0,
-      "launches": []
+      "launches_3_days": 6,
+      "launches": [
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-14T12:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 0.0,
+          "pwater_mm": 13.331009,
+          "shear_sfc_6km_smps": 31.509457
+        },
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-15T00:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 2.9970708,
+          "pwater_mm": 11.781727,
+          "shear_sfc_6km_smps": 27.801273
+        },
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-15T12:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 0.0,
+          "pwater_mm": 5.3687987,
+          "shear_sfc_6km_smps": 24.466728
+        },
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-16T00:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 32.796642,
+          "pwater_mm": 5.032742,
+          "shear_sfc_6km_smps": 12.571976
+        },
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-16T12:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 0.0,
+          "pwater_mm": 3.4259825,
+          "shear_sfc_6km_smps": 26.838203
+        },
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-17T00:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 0.0,
+          "pwater_mm": 9.736666,
+          "shear_sfc_6km_smps": 26.336105
+        }
+      ]
     }
   ],
   "source": {
