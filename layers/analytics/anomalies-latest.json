@@ -1,7 +1,7 @@
 {
   "schema": "uogw.anomaly_report.v2",
-  "date_utc": "2026-12-18",
-  "generated_at_utc": "2026-12-18T15:53:23Z",
+  "date_utc": "2026-12-19",
+  "generated_at_utc": "2026-12-19T15:05:51Z",
   "curator": "Aerostratospheric",
   "disclaimer": "Research screening only \u2014 not an official weather warning service.",
   "methods": {
@@ -37,170 +37,20 @@
     "examples_doc": "docs/ANOMALY_METHODS.md"
   },
   "counts": {
-    "total": 7,
-    "alert": 4,
-    "watch": 3,
+    "total": 1,
+    "alert": 0,
+    "watch": 1,
     "info": 0
   },
   "anomalies": [
     {
       "kind": "low_pressure",
       "severity": "watch",
-      "subject": "Anchorage, AK, US",
+      "subject": "London, UK",
       "metric": "pressure_msl_hpa",
-      "value": 977.6,
+      "value": 978.5,
       "threshold": 980,
       "detail": "Very low MSLP <= 980 hPa (example: 972 hPa deep low)"
-    },
-    {
-      "kind": "temp_zscore_mad",
-      "severity": "alert",
-      "subject": "Mexico City, MX",
-      "metric": "z_mad",
-      "value": -7.7874,
-      "threshold": 5.0,
-      "detail": "Robust MAD z-score |z|>=5 (outlier-resistant)",
-      "extra": {
-        "methods": {
-          "n": 7,
-          "x": 9.6,
-          "z_pop": -1.517,
-          "z_sample": -1.4045,
-          "z_mad": -7.7874,
-          "s_range": -0.6118,
-          "percentile": 12.5,
-          "mean": 18.0429,
-          "median": 22.3,
-          "pstdev": 5.5654,
-          "sample_stdev": 6.0113,
-          "mad": 1.1
-        }
-      }
-    },
-    {
-      "kind": "temp_zscore_mad",
-      "severity": "alert",
-      "subject": "Buenos Aires, AR",
-      "metric": "z_mad",
-      "value": -5.396,
-      "threshold": 5.0,
-      "detail": "Robust MAD z-score |z|>=5 (outlier-resistant)",
-      "extra": {
-        "methods": {
-          "n": 7,
-          "x": 21.5,
-          "z_pop": -2.323,
-          "z_sample": -2.1506,
-          "z_mad": -5.396,
-          "s_range": -0.7184,
-          "percentile": 12.5,
-          "mean": 26.4571,
-          "median": 27.1,
-          "pstdev": 2.134,
-          "sample_stdev": 2.305,
-          "mad": 0.7
-        }
-      }
-    },
-    {
-      "kind": "temp_zscore_mad",
-      "severity": "watch",
-      "subject": "Lima, PE",
-      "metric": "z_mad",
-      "value": -4.2718,
-      "threshold": 3.5,
-      "detail": "Robust MAD z-score |z|>=3.5",
-      "extra": {
-        "methods": {
-          "n": 7,
-          "x": 25.3,
-          "z_pop": -1.2984,
-          "z_sample": -1.2021,
-          "z_mad": -4.2718,
-          "s_range": -0.4608,
-          "percentile": 25.0,
-          "mean": 26.7286,
-          "median": 27.2,
-          "pstdev": 1.1003,
-          "sample_stdev": 1.1884,
-          "mad": 0.3
-        }
-      }
-    },
-    {
-      "kind": "temp_zscore_mad",
-      "severity": "alert",
-      "subject": "Nairobi, KE",
-      "metric": "z_mad",
-      "value": 5.9356,
-      "threshold": 5.0,
-      "detail": "Robust MAD z-score |z|>=5 (outlier-resistant)",
-      "extra": {
-        "methods": {
-          "n": 7,
-          "x": 26.1,
-          "z_pop": 1.387,
-          "z_sample": 1.2841,
-          "z_mad": 5.9356,
-          "s_range": 0.5787,
-          "percentile": 87.5,
-          "mean": 20.4286,
-          "median": 17.3,
-          "pstdev": 4.0889,
-          "sample_stdev": 4.4165,
-          "mad": 1.0
-        }
-      }
-    },
-    {
-      "kind": "temp_zscore_mad",
-      "severity": "watch",
-      "subject": "Lagos, NG",
-      "metric": "z_mad",
-      "value": 4.2156,
-      "threshold": 3.5,
-      "detail": "Robust MAD z-score |z|>=3.5",
-      "extra": {
-        "methods": {
-          "n": 7,
-          "x": 31.2,
-          "z_pop": 1.4096,
-          "z_sample": 1.305,
-          "z_mad": 4.2156,
-          "s_range": 0.6059,
-          "percentile": 87.5,
-          "mean": 29.4429,
-          "median": 28.7,
-          "pstdev": 1.2465,
-          "sample_stdev": 1.3464,
-          "mad": 0.4
-        }
-      }
-    },
-    {
-      "kind": "temp_zscore_mad",
-      "severity": "alert",
-      "subject": "Tokyo, JP",
-      "metric": "z_mad",
-      "value": 5.0106,
-      "threshold": 5.0,
-      "detail": "Robust MAD z-score |z|>=5 (outlier-resistant)",
-      "extra": {
-        "methods": {
-          "n": 7,
-          "x": 10.7,
-          "z_pop": 2.3552,
-          "z_sample": 2.1805,
-          "z_mad": 5.0106,
-          "s_range": 0.7312,
-          "percentile": 87.5,
-          "mean": 6.3857,
-          "median": 5.5,
-          "pstdev": 1.8318,
-          "sample_stdev": 1.9786,
-          "mad": 0.7
-        }
-      }
     }
   ],
   "zscore_by_city": [
@@ -209,17 +59,17 @@
       "name": "Casey, IL, US",
       "methods": {
         "n": 7,
-        "x": -0.3,
-        "z_pop": -0.5712,
-        "z_sample": -0.5288,
-        "z_mad": -0.3083,
-        "s_range": -0.1713,
+        "x": -3.3,
+        "z_pop": -0.8715,
+        "z_sample": -0.8069,
+        "z_mad": -0.6745,
+        "s_range": -0.276,
         "percentile": 25.0,
-        "mean": 2.7143,
-        "median": 1.3,
-        "pstdev": 5.2776,
-        "sample_stdev": 5.7004,
-        "mad": 3.5
+        "mean": 1.5571,
+        "median": 0.1,
+        "pstdev": 5.5731,
+        "sample_stdev": 6.0197,
+        "mad": 3.4
       }
     },
     {
@@ -227,17 +77,17 @@
       "name": "Chicago, IL, US",
       "methods": {
         "n": 7,
-        "x": -0.8,
-        "z_pop": -0.5752,
-        "z_sample": -0.5325,
-        "z_mad": -0.1049,
-        "s_range": -0.1784,
-        "percentile": 37.5,
-        "mean": 2.5,
-        "median": -0.1,
-        "pstdev": 5.7373,
-        "sample_stdev": 6.197,
-        "mad": 4.5
+        "x": -6.6,
+        "z_pop": -1.1578,
+        "z_sample": -1.0719,
+        "z_mad": -1.0295,
+        "s_range": -0.3568,
+        "percentile": 12.5,
+        "mean": 0.7143,
+        "median": -0.8,
+        "pstdev": 6.3172,
+        "sample_stdev": 6.8233,
+        "mad": 3.8
       }
     },
     {
@@ -245,17 +95,17 @@
       "name": "Houston, TX, US",
       "methods": {
         "n": 7,
-        "x": 5.3,
-        "z_pop": -1.3247,
-        "z_sample": -1.2264,
-        "z_mad": -0.6995,
-        "s_range": -0.475,
-        "percentile": 12.5,
-        "mean": 13.1857,
-        "median": 10.9,
-        "pstdev": 5.953,
-        "sample_stdev": 6.43,
-        "mad": 5.4
+        "x": 7.6,
+        "z_pop": -0.7143,
+        "z_sample": -0.6613,
+        "z_mad": -0.6745,
+        "s_range": -0.2616,
+        "percentile": 25.0,
+        "mean": 11.9429,
+        "median": 9.5,
+        "pstdev": 6.0799,
+        "sample_stdev": 6.5671,
+        "mad": 1.9
       }
     },
     {
@@ -263,16 +113,16 @@
       "name": "Toronto, CA",
       "methods": {
         "n": 7,
-        "x": 1.9,
-        "z_pop": -0.753,
-        "z_sample": -0.6971,
-        "z_mad": -0.6745,
-        "s_range": -0.2565,
-        "percentile": 37.5,
-        "mean": 4.2857,
-        "median": 4.8,
-        "pstdev": 3.1683,
-        "sample_stdev": 3.4222,
+        "x": -2.8,
+        "z_pop": -1.5025,
+        "z_sample": -1.3911,
+        "z_mad": -1.0932,
+        "s_range": -0.4896,
+        "percentile": 12.5,
+        "mean": 2.9286,
+        "median": 1.9,
+        "pstdev": 3.8127,
+        "sample_stdev": 4.1181,
         "mad": 2.9
       }
     },
@@ -281,17 +131,17 @@
       "name": "Mexico City, MX",
       "methods": {
         "n": 7,
-        "x": 9.6,
-        "z_pop": -1.517,
-        "z_sample": -1.4045,
-        "z_mad": -7.7874,
-        "s_range": -0.6118,
-        "percentile": 12.5,
-        "mean": 18.0429,
-        "median": 22.3,
-        "pstdev": 5.5654,
-        "sample_stdev": 6.0113,
-        "mad": 1.1
+        "x": 12.7,
+        "z_pop": -0.7181,
+        "z_sample": -0.6649,
+        "z_mad": -0.1882,
+        "s_range": -0.2878,
+        "percentile": 37.5,
+        "mean": 16.6714,
+        "median": 13.9,
+        "pstdev": 5.5301,
+        "sample_stdev": 5.9732,
+        "mad": 4.3
       }
     },
     {
@@ -299,17 +149,17 @@
       "name": "Sao Paulo, BR",
       "methods": {
         "n": 7,
-        "x": 22.7,
-        "z_pop": -0.7416,
-        "z_sample": -0.6866,
-        "z_mad": -1.0117,
-        "s_range": -0.2606,
+        "x": 21.9,
+        "z_pop": -0.8143,
+        "z_sample": -0.7539,
+        "z_mad": -0.2698,
+        "s_range": -0.3012,
         "percentile": 25.0,
-        "mean": 24.6286,
-        "median": 25.4,
-        "pstdev": 2.6004,
-        "sample_stdev": 2.8087,
-        "mad": 1.8
+        "mean": 24.1286,
+        "median": 23.3,
+        "pstdev": 2.7369,
+        "sample_stdev": 2.9562,
+        "mad": 3.5
       }
     },
     {
@@ -318,16 +168,16 @@
       "methods": {
         "n": 7,
         "x": 21.5,
-        "z_pop": -2.323,
-        "z_sample": -2.1506,
-        "z_mad": -5.396,
-        "s_range": -0.7184,
-        "percentile": 12.5,
-        "mean": 26.4571,
-        "median": 27.1,
-        "pstdev": 2.134,
-        "sample_stdev": 2.305,
-        "mad": 0.7
+        "z_pop": -1.5318,
+        "z_sample": -1.4182,
+        "z_mad": -2.3607,
+        "s_range": -0.6025,
+        "percentile": 18.75,
+        "mean": 25.6571,
+        "median": 26.4,
+        "pstdev": 2.7139,
+        "sample_stdev": 2.9314,
+        "mad": 1.4
       }
     },
     {
@@ -335,17 +185,17 @@
       "name": "Lima, PE",
       "methods": {
         "n": 7,
-        "x": 25.3,
-        "z_pop": -1.2984,
-        "z_sample": -1.2021,
-        "z_mad": -4.2718,
-        "s_range": -0.4608,
+        "x": 25.0,
+        "z_pop": -1.1521,
+        "z_sample": -1.0666,
+        "z_mad": -1.4989,
+        "s_range": -0.4562,
         "percentile": 25.0,
-        "mean": 26.7286,
-        "median": 27.2,
-        "pstdev": 1.1003,
-        "sample_stdev": 1.1884,
-        "mad": 0.3
+        "mean": 26.4143,
+        "median": 27.0,
+        "pstdev": 1.2276,
+        "sample_stdev": 1.3259,
+        "mad": 0.9
       }
     },
     {
@@ -353,17 +203,17 @@
       "name": "London, UK",
       "methods": {
         "n": 7,
-        "x": 9.8,
-        "z_pop": -0.0583,
-        "z_sample": -0.0539,
-        "z_mad": -0.045,
-        "s_range": -0.0209,
+        "x": 9.3,
+        "z_pop": -0.2517,
+        "z_sample": -0.233,
+        "z_mad": -0.2108,
+        "s_range": -0.0871,
         "percentile": 37.5,
-        "mean": 9.8857,
-        "median": 9.9,
-        "pstdev": 1.4711,
-        "sample_stdev": 1.5889,
-        "mad": 1.5
+        "mean": 9.6571,
+        "median": 9.8,
+        "pstdev": 1.4191,
+        "sample_stdev": 1.5328,
+        "mad": 1.6
       }
     },
     {
@@ -371,17 +221,17 @@
       "name": "Paris, FR",
       "methods": {
         "n": 7,
-        "x": 10.2,
-        "z_pop": 0.3999,
-        "z_sample": 0.3702,
-        "z_mad": 0.0,
-        "s_range": 0.1429,
-        "percentile": 50.0,
-        "mean": 9.7143,
+        "x": 11.5,
+        "z_pop": 1.2733,
+        "z_sample": 1.1789,
+        "z_mad": 0.9743,
+        "s_range": 0.4111,
+        "percentile": 87.5,
+        "mean": 9.8143,
         "median": 10.2,
-        "pstdev": 1.2147,
-        "sample_stdev": 1.312,
-        "mad": 0.6
+        "pstdev": 1.3239,
+        "sample_stdev": 1.43,
+        "mad": 0.9
       }
     },
     {
@@ -389,17 +239,17 @@
       "name": "Berlin, DE",
       "methods": {
         "n": 7,
-        "x": 5.0,
-        "z_pop": 0.0526,
-        "z_sample": 0.0487,
-        "z_mad": 0.0,
-        "s_range": 0.0215,
-        "percentile": 50.0,
-        "mean": 4.8,
+        "x": 5.5,
+        "z_pop": 0.3754,
+        "z_sample": 0.3476,
+        "z_mad": 0.0992,
+        "s_range": 0.1352,
+        "percentile": 62.5,
+        "mean": 4.2429,
         "median": 5.0,
-        "pstdev": 3.8049,
-        "sample_stdev": 4.1097,
-        "mad": 4.4
+        "pstdev": 3.3487,
+        "sample_stdev": 3.617,
+        "mad": 3.4
       }
     },
     {
@@ -407,16 +257,16 @@
       "name": "Madrid, ES",
       "methods": {
         "n": 7,
-        "x": 8.5,
-        "z_pop": 0.5208,
-        "z_sample": 0.4821,
-        "z_mad": 0.4946,
-        "s_range": 0.1627,
-        "percentile": 62.5,
-        "mean": 7.2143,
-        "median": 7.4,
-        "pstdev": 2.4689,
-        "sample_stdev": 2.6667,
+        "x": 11.9,
+        "z_pop": 1.3606,
+        "z_sample": 1.2597,
+        "z_mad": 1.5289,
+        "s_range": 0.414,
+        "percentile": 87.5,
+        "mean": 8.2571,
+        "median": 8.5,
+        "pstdev": 2.6773,
+        "sample_stdev": 2.8919,
         "mad": 1.5
       }
     },
@@ -425,17 +275,17 @@
       "name": "Rome, IT",
       "methods": {
         "n": 7,
-        "x": 16.0,
-        "z_pop": 1.5659,
-        "z_sample": 1.4498,
-        "z_mad": 1.1616,
-        "s_range": 0.5311,
-        "percentile": 87.5,
-        "mean": 9.4143,
-        "median": 9.8,
-        "pstdev": 4.2056,
-        "sample_stdev": 4.5426,
-        "mad": 3.6
+        "x": 14.9,
+        "z_pop": 0.9743,
+        "z_sample": 0.902,
+        "z_mad": 0.6745,
+        "s_range": 0.3422,
+        "percentile": 75.0,
+        "mean": 10.6571,
+        "median": 12.2,
+        "pstdev": 4.3549,
+        "sample_stdev": 4.7038,
+        "mad": 2.7
       }
     },
     {
@@ -443,17 +293,17 @@
       "name": "Oslo, NO",
       "methods": {
         "n": 7,
-        "x": 2.3,
-        "z_pop": 1.0659,
-        "z_sample": 0.9869,
-        "z_mad": 0.6745,
-        "s_range": 0.3902,
-        "percentile": 75.0,
-        "mean": -1.3286,
-        "median": -1.0,
-        "pstdev": 3.4041,
-        "sample_stdev": 3.6768,
-        "mad": 3.3
+        "x": 5.2,
+        "z_pop": 1.3433,
+        "z_sample": 1.2436,
+        "z_mad": 1.3169,
+        "s_range": 0.4634,
+        "percentile": 87.5,
+        "mean": -0.1286,
+        "median": 1.1,
+        "pstdev": 3.9669,
+        "sample_stdev": 4.2847,
+        "mad": 2.1
       }
     },
     {
@@ -461,17 +311,17 @@
       "name": "Stockholm, SE",
       "methods": {
         "n": 7,
-        "x": 4.6,
-        "z_pop": 0.9317,
-        "z_sample": 0.8626,
-        "z_mad": 3.1477,
-        "s_range": 0.3494,
+        "x": 5.0,
+        "z_pop": 0.7887,
+        "z_sample": 0.7302,
+        "z_mad": 0.2093,
+        "s_range": 0.2997,
         "percentile": 75.0,
-        "mean": 1.3857,
-        "median": -1.0,
-        "pstdev": 3.4498,
-        "sample_stdev": 3.7262,
-        "mad": 1.2
+        "mean": 2.2429,
+        "median": 4.1,
+        "pstdev": 3.4957,
+        "sample_stdev": 3.7757,
+        "mad": 2.9
       }
     },
     {
@@ -479,17 +329,17 @@
       "name": "Reykjavik, IS",
       "methods": {
         "n": 7,
-        "x": 0.0,
-        "z_pop": -1.6547,
-        "z_sample": -1.532,
-        "z_mad": -2.1359,
-        "s_range": -0.4887,
+        "x": -1.0,
+        "z_pop": -1.6181,
+        "z_sample": -1.4981,
+        "z_mad": -1.2928,
+        "s_range": -0.494,
         "percentile": 12.5,
-        "mean": 1.8571,
-        "median": 1.9,
-        "pstdev": 1.1223,
-        "sample_stdev": 1.2122,
-        "mad": 0.6
+        "mean": 1.3714,
+        "median": 1.3,
+        "pstdev": 1.4655,
+        "sample_stdev": 1.5829,
+        "mad": 1.2
       }
     },
     {
@@ -497,17 +347,17 @@
       "name": "Moscow, RU",
       "methods": {
         "n": 7,
-        "x": 0.6,
-        "z_pop": 1.7883,
-        "z_sample": 1.6556,
-        "z_mad": 2.3233,
-        "s_range": 0.5714,
-        "percentile": 87.5,
-        "mean": -4.7714,
-        "median": -5.6,
-        "pstdev": 3.0037,
-        "sample_stdev": 3.2443,
-        "mad": 1.8
+        "x": 0.3,
+        "z_pop": 1.2257,
+        "z_sample": 1.1347,
+        "z_mad": 1.2193,
+        "s_range": 0.4225,
+        "percentile": 75.0,
+        "mean": -3.6714,
+        "median": -4.4,
+        "pstdev": 3.2402,
+        "sample_stdev": 3.4999,
+        "mad": 2.6
       }
     },
     {
@@ -515,16 +365,16 @@
       "name": "Istanbul, TR",
       "methods": {
         "n": 7,
-        "x": 10.0,
-        "z_pop": 1.5817,
-        "z_sample": 1.4644,
-        "z_mad": 1.6863,
-        "s_range": 0.5611,
+        "x": 12.5,
+        "z_pop": 1.8138,
+        "z_sample": 1.6792,
+        "z_mad": 2.6231,
+        "s_range": 0.6231,
         "percentile": 87.5,
-        "mean": 6.1286,
+        "mean": 6.6429,
         "median": 5.5,
-        "pstdev": 2.4476,
-        "sample_stdev": 2.6437,
+        "pstdev": 3.2293,
+        "sample_stdev": 3.488,
         "mad": 1.8
       }
     },
@@ -533,17 +383,17 @@
       "name": "Cairo, EG",
       "methods": {
         "n": 7,
-        "x": 19.4,
-        "z_pop": 1.484,
-        "z_sample": 1.374,
-        "z_mad": 2.1584,
-        "s_range": 0.5371,
-        "percentile": 81.25,
-        "mean": 15.1571,
-        "median": 14.6,
-        "pstdev": 2.859,
-        "sample_stdev": 3.0881,
-        "mad": 1.5
+        "x": 19.8,
+        "z_pop": 1.1805,
+        "z_sample": 1.0929,
+        "z_mad": 1.075,
+        "s_range": 0.4492,
+        "percentile": 87.5,
+        "mean": 16.0714,
+        "median": 14.7,
+        "pstdev": 3.1585,
+        "sample_stdev": 3.4116,
+        "mad": 3.2
       }
     },
     {
@@ -551,17 +401,17 @@
       "name": "Nairobi, KE",
       "methods": {
         "n": 7,
-        "x": 26.1,
-        "z_pop": 1.387,
-        "z_sample": 1.2841,
-        "z_mad": 5.9356,
-        "s_range": 0.5787,
-        "percentile": 87.5,
-        "mean": 20.4286,
-        "median": 17.3,
-        "pstdev": 4.0889,
-        "sample_stdev": 4.4165,
-        "mad": 1.0
+        "x": 25.4,
+        "z_pop": 0.9113,
+        "z_sample": 0.8437,
+        "z_mad": 0.5117,
+        "s_range": 0.3878,
+        "percentile": 62.5,
+        "mean": 21.6,
+        "median": 23.2,
+        "pstdev": 4.17,
+        "sample_stdev": 4.5041,
+        "mad": 2.9
       }
     },
     {
@@ -569,17 +419,17 @@
       "name": "Johannesburg, ZA",
       "methods": {
         "n": 7,
-        "x": 29.2,
-        "z_pop": 1.4322,
-        "z_sample": 1.326,
-        "z_mad": 2.0754,
-        "s_range": 0.4808,
+        "x": 30.4,
+        "z_pop": 1.2127,
+        "z_sample": 1.1228,
+        "z_mad": 0.9472,
+        "s_range": 0.4186,
         "percentile": 87.5,
-        "mean": 22.2286,
-        "median": 21.2,
-        "pstdev": 4.8676,
-        "sample_stdev": 5.2576,
-        "mad": 2.6
+        "mean": 23.8286,
+        "median": 23.8,
+        "pstdev": 5.4187,
+        "sample_stdev": 5.8528,
+        "mad": 4.7
       }
     },
     {
@@ -587,17 +437,17 @@
       "name": "Lagos, NG",
       "methods": {
         "n": 7,
-        "x": 31.2,
-        "z_pop": 1.4096,
-        "z_sample": 1.305,
-        "z_mad": 4.2156,
-        "s_range": 0.6059,
-        "percentile": 87.5,
-        "mean": 29.4429,
-        "median": 28.7,
-        "pstdev": 1.2465,
-        "sample_stdev": 1.3464,
-        "mad": 0.4
+        "x": 30.5,
+        "z_pop": 0.6216,
+        "z_sample": 0.5755,
+        "z_mad": 0.2024,
+        "s_range": 0.2562,
+        "percentile": 62.5,
+        "mean": 29.7571,
+        "median": 30.2,
+        "pstdev": 1.1951,
+        "sample_stdev": 1.2908,
+        "mad": 1.0
       }
     },
     {
@@ -605,17 +455,17 @@
       "name": "Dubai, AE",
       "methods": {
         "n": 7,
-        "x": 25.6,
-        "z_pop": 0.7055,
-        "z_sample": 0.6532,
-        "z_mad": 1.5176,
-        "s_range": 0.2256,
-        "percentile": 75.0,
-        "mean": 23.6143,
-        "median": 22.0,
-        "pstdev": 2.8145,
-        "sample_stdev": 3.04,
-        "mad": 1.6
+        "x": 23.2,
+        "z_pop": -0.2132,
+        "z_sample": -0.1974,
+        "z_mad": 0.0,
+        "s_range": -0.0666,
+        "percentile": 50.0,
+        "mean": 23.7857,
+        "median": 23.2,
+        "pstdev": 2.7466,
+        "sample_stdev": 2.9667,
+        "mad": 1.4
       }
     },
     {
@@ -623,17 +473,17 @@
       "name": "Mumbai, IN",
       "methods": {
         "n": 7,
-        "x": 29.9,
-        "z_pop": 1.7745,
-        "z_sample": 1.6428,
-        "z_mad": 2.7944,
-        "s_range": 0.5649,
+        "x": 31.4,
+        "z_pop": 1.5277,
+        "z_sample": 1.4144,
+        "z_mad": 1.5825,
+        "s_range": 0.5238,
         "percentile": 87.5,
-        "mean": 24.9857,
-        "median": 24.1,
-        "pstdev": 2.7694,
-        "sample_stdev": 2.9913,
-        "mad": 1.4
+        "mean": 26.0571,
+        "median": 25.3,
+        "pstdev": 3.4973,
+        "sample_stdev": 3.7775,
+        "mad": 2.6
       }
     },
     {
@@ -641,17 +491,17 @@
       "name": "Beijing, CN",
       "methods": {
         "n": 7,
-        "x": -3.3,
-        "z_pop": 1.1201,
-        "z_sample": 1.037,
-        "z_mad": 1.3093,
-        "s_range": 0.3524,
+        "x": -2.7,
+        "z_pop": 0.9943,
+        "z_sample": 0.9206,
+        "z_mad": 0.8302,
+        "s_range": 0.3302,
         "percentile": 75.0,
-        "mean": -6.4714,
-        "median": -6.6,
-        "pstdev": 2.8313,
-        "sample_stdev": 3.0582,
-        "mad": 1.7
+        "mean": -5.6714,
+        "median": -5.9,
+        "pstdev": 2.9884,
+        "sample_stdev": 3.2279,
+        "mad": 2.6
       }
     },
     {
@@ -659,17 +509,17 @@
       "name": "Tokyo, JP",
       "methods": {
         "n": 7,
-        "x": 10.7,
-        "z_pop": 2.3552,
-        "z_sample": 2.1805,
-        "z_mad": 5.0106,
-        "s_range": 0.7312,
-        "percentile": 87.5,
-        "mean": 6.3857,
-        "median": 5.5,
-        "pstdev": 1.8318,
-        "sample_stdev": 1.9786,
-        "mad": 0.7
+        "x": 8.9,
+        "z_pop": 1.0258,
+        "z_sample": 0.9497,
+        "z_mad": 2.1921,
+        "s_range": 0.3438,
+        "percentile": 75.0,
+        "mean": 6.8714,
+        "median": 6.3,
+        "pstdev": 1.9775,
+        "sample_stdev": 2.136,
+        "mad": 0.8
       }
     },
     {
@@ -677,17 +527,17 @@
       "name": "Seoul, KR",
       "methods": {
         "n": 7,
-        "x": -0.8,
-        "z_pop": -1.7044,
-        "z_sample": -1.578,
-        "z_mad": -1.9271,
-        "s_range": -0.5995,
+        "x": -1.8,
+        "z_pop": -1.5015,
+        "z_sample": -1.3901,
+        "z_mad": -2.1078,
+        "s_range": -0.5671,
         "percentile": 12.5,
-        "mean": 2.5571,
+        "mean": 1.9429,
         "median": 3.2,
-        "pstdev": 1.9697,
-        "sample_stdev": 2.1275,
-        "mad": 1.4
+        "pstdev": 2.4928,
+        "sample_stdev": 2.6925,
+        "mad": 1.6
       }
     },
     {
@@ -696,16 +546,16 @@
       "methods": {
         "n": 7,
         "x": 26.2,
-        "z_pop": 1.8397,
-        "z_sample": 1.7032,
-        "z_mad": 2.2483,
-        "s_range": 0.5102,
-        "percentile": 87.5,
-        "mean": 25.1286,
-        "median": 25.2,
-        "pstdev": 0.5824,
-        "sample_stdev": 0.6291,
-        "mad": 0.3
+        "z_pop": 1.507,
+        "z_sample": 1.3952,
+        "z_mad": 1.5176,
+        "s_range": 0.5934,
+        "percentile": 81.25,
+        "mean": 25.4286,
+        "median": 25.3,
+        "pstdev": 0.5119,
+        "sample_stdev": 0.5529,
+        "mad": 0.4
       }
     },
     {
@@ -713,17 +563,17 @@
       "name": "Bangkok, TH",
       "methods": {
         "n": 7,
-        "x": 28.1,
-        "z_pop": -0.3433,
-        "z_sample": -0.3178,
-        "z_mad": 0.0,
-        "s_range": -0.1092,
-        "percentile": 56.25,
-        "mean": 28.4714,
+        "x": 31.3,
+        "z_pop": 1.6425,
+        "z_sample": 1.5206,
+        "z_mad": 3.0834,
+        "s_range": 0.6044,
+        "percentile": 87.5,
+        "mean": 28.9429,
         "median": 28.1,
-        "pstdev": 1.0819,
-        "sample_stdev": 1.1686,
-        "mad": 0.4
+        "pstdev": 1.4351,
+        "sample_stdev": 1.5501,
+        "mad": 0.7
       }
     },
     {
@@ -731,17 +581,17 @@
       "name": "Jakarta, ID",
       "methods": {
         "n": 7,
-        "x": 28.7,
-        "z_pop": 1.7751,
-        "z_sample": 1.6434,
-        "z_mad": 1.9486,
-        "s_range": 0.5531,
-        "percentile": 87.5,
-        "mean": 26.5429,
-        "median": 26.1,
-        "pstdev": 1.2152,
-        "sample_stdev": 1.3126,
-        "mad": 0.9
+        "x": 28.5,
+        "z_pop": 1.1779,
+        "z_sample": 1.0905,
+        "z_mad": 0.7783,
+        "s_range": 0.4139,
+        "percentile": 75.0,
+        "mean": 26.8857,
+        "median": 27.0,
+        "pstdev": 1.3705,
+        "sample_stdev": 1.4803,
+        "mad": 1.3
       }
     },
     {
@@ -749,17 +599,17 @@
       "name": "Sydney, AU",
       "methods": {
         "n": 7,
-        "x": 20.2,
-        "z_pop": -1.114,
-        "z_sample": -1.0314,
-        "z_mad": -0.5396,
-        "s_range": -0.402,
-        "percentile": 25.0,
-        "mean": 21.9286,
+        "x": 19.7,
+        "z_pop": -1.3835,
+        "z_sample": -1.2809,
+        "z_mad": -0.6745,
+        "s_range": -0.4889,
+        "percentile": 12.5,
+        "mean": 21.9,
         "median": 21.4,
-        "pstdev": 1.5517,
-        "sample_stdev": 1.676,
-        "mad": 1.5
+        "pstdev": 1.5901,
+        "sample_stdev": 1.7176,
+        "mad": 1.7
       }
     },
     {
@@ -767,17 +617,17 @@
       "name": "Auckland, NZ",
       "methods": {
         "n": 7,
-        "x": 20.0,
-        "z_pop": 0.427,
-        "z_sample": 0.3953,
-        "z_mad": 0.6745,
-        "s_range": 0.1519,
-        "percentile": 62.5,
-        "mean": 19.0429,
-        "median": 18.5,
-        "pstdev": 2.2417,
-        "sample_stdev": 2.4213,
-        "mad": 1.5
+        "x": 16.7,
+        "z_pop": -0.7862,
+        "z_sample": -0.7279,
+        "z_mad": -0.4292,
+        "s_range": -0.2585,
+        "percentile": 25.0,
+        "mean": 18.3286,
+        "median": 17.4,
+        "pstdev": 2.0714,
+        "sample_stdev": 2.2373,
+        "mad": 1.1
       }
     },
     {
@@ -785,17 +635,17 @@
       "name": "Honolulu, HI, US",
       "methods": {
         "n": 7,
-        "x": 23.3,
-        "z_pop": -0.8332,
-        "z_sample": -0.7714,
-        "z_mad": -1.0117,
-        "s_range": -0.29,
-        "percentile": 37.5,
-        "mean": 24.2571,
-        "median": 24.8,
-        "pstdev": 1.1487,
-        "sample_stdev": 1.2408,
-        "mad": 1.0
+        "x": 23.4,
+        "z_pop": -0.5407,
+        "z_sample": -0.5006,
+        "z_mad": 0.0,
+        "s_range": -0.1818,
+        "percentile": 50.0,
+        "mean": 24.0,
+        "median": 23.4,
+        "pstdev": 1.1097,
+        "sample_stdev": 1.1986,
+        "mad": 0.9
       }
     },
     {
@@ -803,17 +653,17 @@
       "name": "Anchorage, AK, US",
       "methods": {
         "n": 7,
-        "x": -7.8,
-        "z_pop": -0.0691,
-        "z_sample": -0.064,
+        "x": -7.5,
+        "z_pop": -0.1925,
+        "z_sample": -0.1782,
         "z_mad": 0.0,
-        "s_range": -0.0242,
+        "s_range": -0.0593,
         "percentile": 50.0,
-        "mean": -7.4857,
-        "median": -7.8,
-        "pstdev": 4.5467,
-        "sample_stdev": 4.911,
-        "mad": 5.0
+        "mean": -6.7286,
+        "median": -7.5,
+        "pstdev": 4.0081,
+        "sample_stdev": 4.3292,
+        "mad": 1.9
       }
     }
   ],
