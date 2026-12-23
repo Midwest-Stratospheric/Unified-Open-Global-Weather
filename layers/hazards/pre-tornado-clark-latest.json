@@ -2,7 +2,7 @@
   "schema": "uogw.pre_tornado_clark.v1",
   "ok": true,
   "date_utc": "2026-12-23",
-  "generated_at_utc": "2026-12-23T02:51:35Z",
+  "generated_at_utc": "2026-12-23T09:49:39Z",
   "site": {
     "name": "Clark County, Illinois (Casey area)",
     "county": "Clark",
@@ -13,7 +13,7 @@
   },
   "disclaimer": "RESEARCH SCREENING ONLY. This is NOT a National Weather Service watch, warning, or forecast. Tornadoes can occur with little notice. Always follow NWS, local emergency management, and NOAA Weather Radio.",
   "probability_research": {
-    "score_0_to_100": 31,
+    "score_0_to_100": 34,
     "level": "elevated",
     "level_label": "Elevated",
     "meaning": "Some instability/moisture/wind factors are rising. Stay weather-aware; this is not an official watch.",
@@ -27,7 +27,7 @@
     },
     "lifted_index": {
       "points": 1,
-      "value": 6.1,
+      "value": 8.6,
       "note": "Stable LI"
     },
     "cin": {
@@ -37,273 +37,81 @@
     },
     "moisture": {
       "points": 2,
-      "value": 5.7,
+      "value": 9.0,
       "note": "Dry"
     },
     "wind": {
       "points": 15,
-      "value": 52.2,
+      "value": 56.2,
       "note": "Very strong gusts"
     },
     "pressure_tendency": {
-      "points": 1,
-      "value": 0.8,
-      "note": "Rising pressure"
+      "points": 4,
+      "value": -1.2,
+      "note": "Slight fall/steady"
     }
   },
   "observations": {
     "cape_jkg": 0.0,
     "cin_jkg": 0.0,
-    "lifted_index": 6.1,
-    "dewpoint_c": 5.7,
-    "dewpoint_f": 42.3,
-    "relative_humidity_pct": 56.0,
-    "wind_speed_kmh": 30.0,
-    "wind_gusts_kmh": 52.2,
-    "pressure_msl_hpa": 1007.1,
-    "pressure_tendency_3h_hpa": 0.8,
-    "temperature_c": 14.4,
-    "temperature_f": 57.9
+    "lifted_index": 8.6,
+    "dewpoint_c": 9.0,
+    "dewpoint_f": 48.2,
+    "relative_humidity_pct": 92.0,
+    "wind_speed_kmh": 25.8,
+    "wind_gusts_kmh": 56.2,
+    "pressure_msl_hpa": 1001.4,
+    "pressure_tendency_3h_hpa": -1.2,
+    "temperature_c": 10.2,
+    "temperature_f": 50.4
   },
   "trend_hourly": [
     {
-      "time": "2026-12-22T00:00",
-      "score": 28,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 40.3,
-      "pressure_msl_hpa": 1009.9
-    },
-    {
-      "time": "2026-12-22T01:00",
-      "score": 28,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 43.9,
-      "pressure_msl_hpa": 1010.0
-    },
-    {
-      "time": "2026-12-22T02:00",
-      "score": 28,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 43.5,
-      "pressure_msl_hpa": 1010.4
-    },
-    {
-      "time": "2026-12-22T03:00",
-      "score": 27,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 43.2,
-      "pressure_msl_hpa": 1010.6
-    },
-    {
-      "time": "2026-12-22T04:00",
-      "score": 31,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 44.8,
-      "pressure_msl_hpa": 1010.3
-    },
-    {
-      "time": "2026-12-22T05:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 44.6,
-      "pressure_msl_hpa": 1010.4
-    },
-    {
-      "time": "2026-12-22T06:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 44.8,
-      "pressure_msl_hpa": 1010.3
-    },
-    {
-      "time": "2026-12-22T07:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 43.9,
-      "pressure_msl_hpa": 1010.1
-    },
-    {
-      "time": "2026-12-22T08:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 43.7,
-      "pressure_msl_hpa": 1009.5
-    },
-    {
-      "time": "2026-12-22T09:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 46.2,
-      "pressure_msl_hpa": 1009.6
-    },
-    {
-      "time": "2026-12-22T10:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 47.3,
-      "pressure_msl_hpa": 1009.6
-    },
-    {
-      "time": "2026-12-22T11:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 49.8,
-      "pressure_msl_hpa": 1009.2
-    },
-    {
-      "time": "2026-12-22T12:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 49.1,
-      "pressure_msl_hpa": 1008.4
-    },
-    {
-      "time": "2026-12-22T13:00",
-      "score": 40,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 50.0,
-      "pressure_msl_hpa": 1007.7
-    },
-    {
-      "time": "2026-12-22T14:00",
-      "score": 40,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 51.1,
-      "pressure_msl_hpa": 1007.4
-    },
-    {
-      "time": "2026-12-22T15:00",
-      "score": 37,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 50.5,
-      "pressure_msl_hpa": 1007.1
-    },
-    {
-      "time": "2026-12-22T16:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 49.5,
-      "pressure_msl_hpa": 1006.7
-    },
-    {
-      "time": "2026-12-22T17:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 49.6,
-      "pressure_msl_hpa": 1006.6
-    },
-    {
-      "time": "2026-12-22T18:00",
-      "score": 37,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 50.5,
-      "pressure_msl_hpa": 1006.7
-    },
-    {
-      "time": "2026-12-22T19:00",
-      "score": 37,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 51.8,
-      "pressure_msl_hpa": 1006.4
-    },
-    {
-      "time": "2026-12-22T20:00",
-      "score": 31,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 45.1,
-      "pressure_msl_hpa": 1007.4
-    },
-    {
-      "time": "2026-12-22T21:00",
-      "score": 31,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 41.5,
-      "pressure_msl_hpa": 1006.9
-    },
-    {
-      "time": "2026-12-22T22:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 38.8,
-      "pressure_msl_hpa": 1006.0
-    },
-    {
-      "time": "2026-12-22T23:00",
-      "score": 34,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 34.2,
-      "pressure_msl_hpa": 1006.3
-    },
-    {
       "time": "2026-12-23T00:00",
-      "score": 30,
+      "score": 32,
       "level": "elevated",
       "cape_jkg": 0.0,
-      "dewpoint_f": 36.5,
-      "pressure_msl_hpa": 1006.2
+      "dewpoint_f": 36.0,
+      "pressure_msl_hpa": 1004.4
     },
     {
       "time": "2026-12-23T01:00",
-      "score": 30,
-      "level": "elevated",
+      "score": 20,
+      "level": "quiet",
       "cape_jkg": 0.0,
-      "dewpoint_f": 40.3,
-      "pressure_msl_hpa": 1004.7
+      "dewpoint_f": 46.0,
+      "pressure_msl_hpa": 1003.3
     },
     {
       "time": "2026-12-23T02:00",
-      "score": 37,
-      "level": "elevated",
-      "cape_jkg": 0.0,
-      "dewpoint_f": 46.0,
-      "pressure_msl_hpa": 1003.5
-    },
-    {
-      "time": "2026-12-23T03:00",
-      "score": 36,
+      "score": 32,
       "level": "elevated",
       "cape_jkg": 0.0,
       "dewpoint_f": 49.3,
-      "pressure_msl_hpa": 1002.7
+      "pressure_msl_hpa": 1002.5
+    },
+    {
+      "time": "2026-12-23T03:00",
+      "score": 34,
+      "level": "elevated",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 46.9,
+      "pressure_msl_hpa": 1003.2
     },
     {
       "time": "2026-12-23T04:00",
-      "score": 43,
+      "score": 37,
       "level": "elevated",
       "cape_jkg": 0.0,
-      "dewpoint_f": 50.2,
-      "pressure_msl_hpa": 1001.3
+      "dewpoint_f": 48.7,
+      "pressure_msl_hpa": 1000.9
     },
     {
       "time": "2026-12-23T05:00",
-      "score": 36,
+      "score": 40,
       "level": "elevated",
       "cape_jkg": 0.0,
-      "dewpoint_f": 50.4,
+      "dewpoint_f": 50.2,
       "pressure_msl_hpa": 1000.7
     },
     {
@@ -312,47 +120,239 @@
       "level": "elevated",
       "cape_jkg": 0.0,
       "dewpoint_f": 52.0,
-      "pressure_msl_hpa": 1000.3
+      "pressure_msl_hpa": 1000.8
     },
     {
       "time": "2026-12-23T07:00",
-      "score": 40,
+      "score": 37,
       "level": "elevated",
       "cape_jkg": 0.0,
-      "dewpoint_f": 53.2,
-      "pressure_msl_hpa": 999.7
+      "dewpoint_f": 52.9,
+      "pressure_msl_hpa": 999.8
     },
     {
       "time": "2026-12-23T08:00",
-      "score": 37,
+      "score": 33,
       "level": "elevated",
       "cape_jkg": 0.0,
-      "dewpoint_f": 54.7,
-      "pressure_msl_hpa": 999.4
+      "dewpoint_f": 54.3,
+      "pressure_msl_hpa": 998.5
     },
     {
       "time": "2026-12-23T09:00",
-      "score": 37,
+      "score": 40,
       "level": "elevated",
-      "cape_jkg": 60.0,
-      "dewpoint_f": 55.9,
-      "pressure_msl_hpa": 999.0
+      "cape_jkg": 30.0,
+      "dewpoint_f": 55.4,
+      "pressure_msl_hpa": 998.1
     },
     {
       "time": "2026-12-23T10:00",
-      "score": 43,
+      "score": 36,
       "level": "elevated",
-      "cape_jkg": 90.0,
-      "dewpoint_f": 56.7,
-      "pressure_msl_hpa": 997.2
+      "cape_jkg": 10.0,
+      "dewpoint_f": 53.1,
+      "pressure_msl_hpa": 996.5
     },
     {
       "time": "2026-12-23T11:00",
+      "score": 33,
+      "level": "elevated",
+      "cape_jkg": 10.0,
+      "dewpoint_f": 56.8,
+      "pressure_msl_hpa": 996.7
+    },
+    {
+      "time": "2026-12-23T12:00",
+      "score": 39,
+      "level": "elevated",
+      "cape_jkg": 70.0,
+      "dewpoint_f": 58.5,
+      "pressure_msl_hpa": 994.7
+    },
+    {
+      "time": "2026-12-23T13:00",
+      "score": 42,
+      "level": "elevated",
+      "cape_jkg": 50.0,
+      "dewpoint_f": 57.9,
+      "pressure_msl_hpa": 992.8
+    },
+    {
+      "time": "2026-12-23T14:00",
       "score": 46,
       "level": "watch",
-      "cape_jkg": 210.0,
-      "dewpoint_f": 57.4,
-      "pressure_msl_hpa": 995.7
+      "cape_jkg": 320.0,
+      "dewpoint_f": 57.9,
+      "pressure_msl_hpa": 992.1
+    },
+    {
+      "time": "2026-12-23T15:00",
+      "score": 50,
+      "level": "watch",
+      "cape_jkg": 450.0,
+      "dewpoint_f": 58.1,
+      "pressure_msl_hpa": 991.3
+    },
+    {
+      "time": "2026-12-23T16:00",
+      "score": 40,
+      "level": "elevated",
+      "cape_jkg": 30.0,
+      "dewpoint_f": 52.9,
+      "pressure_msl_hpa": 991.0
+    },
+    {
+      "time": "2026-12-23T17:00",
+      "score": 40,
+      "level": "elevated",
+      "cape_jkg": 90.0,
+      "dewpoint_f": 50.4,
+      "pressure_msl_hpa": 990.2
+    },
+    {
+      "time": "2026-12-23T18:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 20.0,
+      "dewpoint_f": 49.8,
+      "pressure_msl_hpa": 991.6
+    },
+    {
+      "time": "2026-12-23T19:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 10.0,
+      "dewpoint_f": 42.4,
+      "pressure_msl_hpa": 993.7
+    },
+    {
+      "time": "2026-12-23T20:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 10.0,
+      "dewpoint_f": 37.8,
+      "pressure_msl_hpa": 995.3
+    },
+    {
+      "time": "2026-12-23T21:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 20.0,
+      "dewpoint_f": 33.3,
+      "pressure_msl_hpa": 996.6
+    },
+    {
+      "time": "2026-12-23T22:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 20.0,
+      "dewpoint_f": 29.1,
+      "pressure_msl_hpa": 999.1
+    },
+    {
+      "time": "2026-12-23T23:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 20.0,
+      "dewpoint_f": 26.6,
+      "pressure_msl_hpa": 1000.8
+    },
+    {
+      "time": "2026-12-24T00:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 40.0,
+      "dewpoint_f": 25.5,
+      "pressure_msl_hpa": 1001.9
+    },
+    {
+      "time": "2026-12-24T01:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 40.0,
+      "dewpoint_f": 24.6,
+      "pressure_msl_hpa": 1002.8
+    },
+    {
+      "time": "2026-12-24T02:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 40.0,
+      "dewpoint_f": 23.4,
+      "pressure_msl_hpa": 1003.7
+    },
+    {
+      "time": "2026-12-24T03:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 40.0,
+      "dewpoint_f": 22.8,
+      "pressure_msl_hpa": 1004.4
+    },
+    {
+      "time": "2026-12-24T04:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 40.0,
+      "dewpoint_f": 22.6,
+      "pressure_msl_hpa": 1005.0
+    },
+    {
+      "time": "2026-12-24T05:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 50.0,
+      "dewpoint_f": 22.6,
+      "pressure_msl_hpa": 1006.1
+    },
+    {
+      "time": "2026-12-24T06:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 80.0,
+      "dewpoint_f": 25.3,
+      "pressure_msl_hpa": 1007.5
+    },
+    {
+      "time": "2026-12-24T07:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 40.0,
+      "dewpoint_f": 22.1,
+      "pressure_msl_hpa": 1008.3
+    },
+    {
+      "time": "2026-12-24T08:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 30.0,
+      "dewpoint_f": 18.9,
+      "pressure_msl_hpa": 1008.9
+    },
+    {
+      "time": "2026-12-24T09:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 60.0,
+      "dewpoint_f": 21.6,
+      "pressure_msl_hpa": 1009.6
+    },
+    {
+      "time": "2026-12-24T10:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 80.0,
+      "dewpoint_f": 23.2,
+      "pressure_msl_hpa": 1010.5
+    },
+    {
+      "time": "2026-12-24T11:00",
+      "score": 31,
+      "level": "elevated",
+      "cape_jkg": 80.0,
+      "dewpoint_f": 24.4,
+      "pressure_msl_hpa": 1010.7
     }
   ],
   "chart": "visuals/latest/pre-tornado-clark-trend.png",
