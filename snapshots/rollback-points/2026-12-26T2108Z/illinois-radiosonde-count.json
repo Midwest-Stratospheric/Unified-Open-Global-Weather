@@ -1,0 +1,154 @@
+{
+  "schema": "uogw.illinois_radiosonde_count.v1",
+  "ok": true,
+  "date_utc": "2026-12-26",
+  "generated_at_utc": "2026-12-26T20:29:12Z",
+  "region": {
+    "name": "Illinois",
+    "focus": "NWS radiosonde / rawinsonde launches",
+    "primary_station": "KILX (Lincoln, IL)",
+    "note": "Illinois' operational NWS upper-air site is Lincoln (ILX). Synoptic launches are typically 00Z and 12Z daily."
+  },
+  "window": {
+    "hours": 72,
+    "start_utc": "2026-12-23T20:29:12Z",
+    "end_utc": "2026-12-26T20:29:12Z"
+  },
+  "counts": {
+    "launches_3_days": 6,
+    "devices_likely_aloft": 0,
+    "aloft_window_hours": 2.0,
+    "stations_reporting": 1
+  },
+  "devices_likely_aloft": [],
+  "launches_3_days": [
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-24T00:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 8.670612,
+      "pwater_mm": 11.998472,
+      "shear_sfc_6km_smps": 52.28309
+    },
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-24T12:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 10.680805,
+      "pwater_mm": 4.797792,
+      "shear_sfc_6km_smps": 15.487527
+    },
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-25T00:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 7.464263,
+      "pwater_mm": 4.553416,
+      "shear_sfc_6km_smps": 7.162865
+    },
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-25T12:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 0.0,
+      "pwater_mm": 3.12216,
+      "shear_sfc_6km_smps": 43.43406
+    },
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-26T00:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 0.0,
+      "pwater_mm": 11.716485,
+      "shear_sfc_6km_smps": 27.927517
+    },
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "valid_utc": "2026-12-26T12:00:00Z",
+      "release_time": null,
+      "sbcape_jkg": 0.0,
+      "pwater_mm": 9.247711,
+      "shear_sfc_6km_smps": 25.698826
+    }
+  ],
+  "stations": [
+    {
+      "station": "KILX",
+      "name": "Lincoln, IL (ILX)",
+      "state": "IL",
+      "role": "primary",
+      "ok": true,
+      "launches_3_days": 6,
+      "launches": [
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-24T00:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 8.670612,
+          "pwater_mm": 11.998472,
+          "shear_sfc_6km_smps": 52.28309
+        },
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-24T12:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 10.680805,
+          "pwater_mm": 4.797792,
+          "shear_sfc_6km_smps": 15.487527
+        },
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-25T00:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 7.464263,
+          "pwater_mm": 4.553416,
+          "shear_sfc_6km_smps": 7.162865
+        },
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-25T12:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 0.0,
+          "pwater_mm": 3.12216,
+          "shear_sfc_6km_smps": 43.43406
+        },
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-26T00:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 0.0,
+          "pwater_mm": 11.716485,
+          "shear_sfc_6km_smps": 27.927517
+        },
+        {
+          "station": "KILX",
+          "name": "Lincoln, IL (ILX)",
+          "valid_utc": "2026-12-26T12:00:00Z",
+          "release_time": null,
+          "sbcape_jkg": 0.0,
+          "pwater_mm": 9.247711,
+          "shear_sfc_6km_smps": 25.698826
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Iowa Environmental Mesonet RAOB by year",
+    "url": "https://mesonet.agron.iastate.edu/api/1/raobs_by_year.json",
+    "attribution": "Iowa State University IEM"
+  },
+  "disclaimer": "Launch times are synoptic schedule timestamps from public RAOB archives. 'Devices likely aloft' is an estimate (flight within last 2 hours), not radar tracking of each balloon.",
+  "curator": "Aerostratospheric",
+  "hub": "https://midwestsds.com/msds-data-hub.html#il-radiosondes"
+}
