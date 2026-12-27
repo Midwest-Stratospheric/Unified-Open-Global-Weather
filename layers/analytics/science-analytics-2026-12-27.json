@@ -1,0 +1,261 @@
+{
+  "schema": "uogw.science_analytics.v1",
+  "date_utc": "2026-12-27",
+  "generated_at_utc": "2026-12-27T16:39:38Z",
+  "curator": "Aerostratospheric",
+  "display_preference": {
+    "hub_temperature_unit": "fahrenheit",
+    "science_storage_unit": "celsius"
+  },
+  "coverage": {
+    "global_cities_ok": 34,
+    "global_cities_total": 34,
+    "casey_hourly_count": 24,
+    "ndbc_stations_sampled": 6,
+    "research_climate_cities": 10,
+    "anomaly_events": 2,
+    "baseline_present": true,
+    "research_summary_present": true
+  },
+  "surface": {
+    "global_city_temperature": {
+      "celsius": {
+        "n": 34,
+        "min": -13.7,
+        "max": 31.3,
+        "mean": 13.1,
+        "median": 9.9,
+        "pstdev": 11.436
+      },
+      "fahrenheit": {
+        "n": 34,
+        "min": 7.3,
+        "max": 88.3,
+        "mean": 55.582,
+        "median": 49.85,
+        "pstdev": 20.583
+      }
+    },
+    "global_city_humidity_pct": {
+      "n": 34,
+      "min": 28.0,
+      "max": 99.0,
+      "mean": 68.882,
+      "median": 76.5,
+      "pstdev": 20.951
+    },
+    "global_city_pressure_hpa": {
+      "n": 34,
+      "min": 979.4,
+      "max": 1032.1,
+      "mean": 1015.491,
+      "median": 1016.8,
+      "pstdev": 10.643
+    },
+    "global_city_wind_ms": {
+      "n": 34,
+      "min": 0.35,
+      "max": 11.0,
+      "mean": 2.809,
+      "median": 2.32,
+      "pstdev": 2.167
+    },
+    "casey_temperature": {
+      "celsius": {
+        "n": 24,
+        "min": 2.2,
+        "max": 9.1,
+        "mean": 5.287,
+        "median": 5.0,
+        "pstdev": 2.249
+      },
+      "fahrenheit": {
+        "n": 24,
+        "min": 36.0,
+        "max": 48.4,
+        "mean": 41.517,
+        "median": 41.0,
+        "pstdev": 4.053
+      }
+    },
+    "casey_humidity_pct": {
+      "n": 24,
+      "min": 45.0,
+      "max": 73.0,
+      "mean": 54.708,
+      "median": 54.0,
+      "pstdev": 7.754
+    }
+  },
+  "marine": {
+    "wave_height_m": {
+      "n": 1,
+      "min": 0.4,
+      "max": 0.4,
+      "mean": 0.4,
+      "median": 0.4
+    },
+    "water_temperature": {
+      "celsius": {
+        "n": 4,
+        "min": 12.7,
+        "max": 19.4,
+        "mean": 16.65,
+        "median": 17.25,
+        "pstdev": 2.739
+      },
+      "fahrenheit": {
+        "n": 4,
+        "min": 54.9,
+        "max": 66.9,
+        "mean": 61.975,
+        "median": 63.05,
+        "pstdev": 4.911
+      }
+    },
+    "air_temperature": {
+      "celsius": {
+        "n": 4,
+        "min": 13.6,
+        "max": 21.1,
+        "mean": 18.025,
+        "median": 18.7,
+        "pstdev": 2.74
+      },
+      "fahrenheit": {
+        "n": 4,
+        "min": 56.5,
+        "max": 70.0,
+        "mean": 64.45,
+        "median": 65.65,
+        "pstdev": 4.928
+      }
+    }
+  },
+  "extremes": {
+    "hottest": {
+      "name": "Sao Paulo, BR",
+      "id": "sao_paulo_br",
+      "temperature_c": 31.3,
+      "temperature_f": 88.3,
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "country": "BR"
+    },
+    "coldest": {
+      "name": "Anchorage, AK, US",
+      "id": "anchorage_us",
+      "temperature_c": -13.7,
+      "temperature_f": 7.3,
+      "lat": 61.2181,
+      "lon": -149.9003,
+      "country": "US"
+    }
+  },
+  "heat_index_flags": [
+    {
+      "name": "Lagos, NG",
+      "temperature_f": 88.0,
+      "relative_humidity_pct": 67,
+      "heat_index_f": 98.6,
+      "level": "extreme_caution"
+    },
+    {
+      "name": "Sao Paulo, BR",
+      "temperature_f": 88.3,
+      "relative_humidity_pct": 46,
+      "heat_index_f": 90.1,
+      "level": "extreme_caution"
+    }
+  ],
+  "anomalies": {
+    "counts": {
+      "total": 2,
+      "alert": 0,
+      "watch": 2,
+      "info": 0
+    },
+    "top": [
+      {
+        "kind": "low_pressure",
+        "severity": "watch",
+        "subject": "Reykjavik, IS",
+        "metric": "pressure_msl_hpa",
+        "value": 979.4,
+        "threshold": 980,
+        "detail": "Very low MSLP <= 980 hPa (example: 972 hPa deep low)"
+      },
+      {
+        "kind": "temp_zscore_mad",
+        "severity": "watch",
+        "subject": "Istanbul, TR",
+        "metric": "z_mad",
+        "value": -3.8784,
+        "threshold": 3.5,
+        "detail": "Robust MAD z-score |z|>=3.5",
+        "extra": {
+          "methods": {
+            "n": 7,
+            "x": 7.5,
+            "z_pop": -1.4403,
+            "z_sample": -1.3335,
+            "z_mad": -3.8784,
+            "s_range": -0.5961,
+            "percentile": 12.5,
+            "mean": 12.3286,
+            "median": 14.4,
+            "pstdev": 3.3525,
+            "sample_stdev": 3.6211,
+            "mad": 1.2
+          }
+        }
+      }
+    ],
+    "disclaimer": "Research screening only \u2014 not an official weather warning service."
+  },
+  "highlights": [
+    {
+      "id": "hottest_city",
+      "label": "Hottest sample city",
+      "value": "88.3 \u00b0F",
+      "detail": "Sao Paulo, BR"
+    },
+    {
+      "id": "coldest_city",
+      "label": "Coldest sample city",
+      "value": "7.3 \u00b0F",
+      "detail": "Anchorage, AK, US"
+    },
+    {
+      "id": "casey_range",
+      "label": "Casey daily range",
+      "value": "36.0\u201348.4 \u00b0F",
+      "detail": "2026-12-26"
+    },
+    {
+      "id": "anomalies",
+      "label": "Anomaly flags",
+      "value": "2",
+      "detail": "alert 0 \u00b7 watch 2 \u00b7 info 0"
+    },
+    {
+      "id": "heat_index",
+      "label": "Elevated heat index",
+      "value": "98.6 \u00b0F",
+      "detail": "Lagos, NG"
+    }
+  ],
+  "inputs": {
+    "global_cities": true,
+    "casey": true,
+    "ndbc": true,
+    "anomaly": true,
+    "baseline": true,
+    "climate": true
+  },
+  "hub": {
+    "data_hub_url": "https://midwestsds.com/msds-data-hub.html",
+    "charts_url": "https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather/blob/main/visuals/latest/CHARTS.md",
+    "science_package": "data/latest/science-package.json"
+  }
+}
