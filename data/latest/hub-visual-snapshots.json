@@ -2,57 +2,64 @@
   "schema": "uogw.hub_visual_snapshots.v1",
   "ok": true,
   "date_utc": "2026-12-27",
-  "generated_at_utc": "2026-12-27T14:49:51Z",
+  "generated_at_utc": "2026-12-27T16:40:14Z",
   "heat": {
     "title": "Heat & humidity snapshot",
     "global_temp_f": {
       "n": 34,
-      "min": 15.1,
-      "max": 86.5,
-      "mean": 55.356,
-      "median": 52.9,
-      "pstdev": 20.946
+      "min": 7.3,
+      "max": 88.3,
+      "mean": 55.582,
+      "median": 49.85,
+      "pstdev": 20.583
     },
     "global_rh": {
       "n": 34,
-      "min": 26.0,
+      "min": 28.0,
       "max": 99.0,
-      "mean": 69.618,
-      "median": 75.5,
-      "pstdev": 19.903
+      "mean": 68.882,
+      "median": 76.5,
+      "pstdev": 20.951
     },
     "casey_temp_f": {
       "n": 24,
-      "min": 22.6,
-      "max": 41.0,
-      "mean": 31.725,
-      "median": 35.35,
-      "pstdev": 6.784
+      "min": 36.0,
+      "max": 48.4,
+      "mean": 41.517,
+      "median": 41.0,
+      "pstdev": 4.053
     },
     "heat_index_flags": [
       {
         "name": "Lagos, NG",
-        "temperature_f": 86.5,
-        "relative_humidity_pct": 75,
-        "heat_index_f": 98.7,
+        "temperature_f": 88.0,
+        "relative_humidity_pct": 67,
+        "heat_index_f": 98.6,
+        "level": "extreme_caution"
+      },
+      {
+        "name": "Sao Paulo, BR",
+        "temperature_f": 88.3,
+        "relative_humidity_pct": 46,
+        "heat_index_f": 90.1,
         "level": "extreme_caution"
       }
     ],
     "extremes": {
       "hottest": {
-        "name": "Lagos, NG",
-        "id": "lagos_ng",
-        "temperature_c": 30.3,
-        "temperature_f": 86.5,
-        "lat": 6.5244,
-        "lon": 3.3792,
-        "country": "NG"
+        "name": "Sao Paulo, BR",
+        "id": "sao_paulo_br",
+        "temperature_c": 31.3,
+        "temperature_f": 88.3,
+        "lat": -23.5505,
+        "lon": -46.6333,
+        "country": "BR"
       },
       "coldest": {
         "name": "Anchorage, AK, US",
         "id": "anchorage_us",
-        "temperature_c": -9.4,
-        "temperature_f": 15.1,
+        "temperature_c": -13.7,
+        "temperature_f": 7.3,
         "lat": 61.2181,
         "lon": -149.9003,
         "country": "US"
