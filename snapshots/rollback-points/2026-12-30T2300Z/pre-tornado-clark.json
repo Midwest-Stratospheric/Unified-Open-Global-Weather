@@ -1,0 +1,366 @@
+{
+  "schema": "uogw.pre_tornado_clark.v1",
+  "ok": true,
+  "date_utc": "2026-12-30",
+  "generated_at_utc": "2026-12-30T19:25:36Z",
+  "site": {
+    "name": "Clark County, Illinois (Casey area)",
+    "county": "Clark",
+    "state": "IL",
+    "lat": 39.299,
+    "lon": -87.992,
+    "timezone": "America/Chicago"
+  },
+  "disclaimer": "RESEARCH SCREENING ONLY. This is NOT a National Weather Service watch, warning, or forecast. Tornadoes can occur with little notice. Always follow NWS, local emergency management, and NOAA Weather Radio.",
+  "probability_research": {
+    "score_0_to_100": 25,
+    "level": "elevated",
+    "level_label": "Elevated",
+    "meaning": "Some instability/moisture/wind factors are rising. Stay weather-aware; this is not an official watch.",
+    "method": "Weighted composite of CAPE, lifted index, CIN, dewpoint moisture, wind gust proxy, and 3-hour pressure tendency from Open-Meteo near Casey, IL. Not calibrated storm probability."
+  },
+  "components": {
+    "cape": {
+      "points": 2,
+      "value": 0.0,
+      "note": "Very low CAPE"
+    },
+    "lifted_index": {
+      "points": 1,
+      "value": 18.1,
+      "note": "Stable LI"
+    },
+    "cin": {
+      "points": 10,
+      "value": 0.0,
+      "note": "Little inhibition"
+    },
+    "moisture": {
+      "points": 2,
+      "value": 0.8,
+      "note": "Dry"
+    },
+    "wind": {
+      "points": 3,
+      "value": 2.2,
+      "note": "Light wind/gusts"
+    },
+    "pressure_tendency": {
+      "points": 7,
+      "value": -2.1,
+      "note": "Falling pressure"
+    }
+  },
+  "observations": {
+    "cape_jkg": 0.0,
+    "cin_jkg": 0.0,
+    "lifted_index": 18.1,
+    "dewpoint_c": 0.8,
+    "dewpoint_f": 33.4,
+    "relative_humidity_pct": 94.0,
+    "wind_speed_kmh": 2.0,
+    "wind_gusts_kmh": 2.2,
+    "pressure_msl_hpa": 1026.4,
+    "pressure_tendency_3h_hpa": -2.1,
+    "temperature_c": 1.6,
+    "temperature_f": 34.9
+  },
+  "trend_hourly": [
+    {
+      "time": "2026-12-30T00:00",
+      "score": 20,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 21.7,
+      "pressure_msl_hpa": 1024.1
+    },
+    {
+      "time": "2026-12-30T01:00",
+      "score": 20,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 21.4,
+      "pressure_msl_hpa": 1024.2
+    },
+    {
+      "time": "2026-12-30T02:00",
+      "score": 20,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 20.3,
+      "pressure_msl_hpa": 1024.8
+    },
+    {
+      "time": "2026-12-30T03:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 19.9,
+      "pressure_msl_hpa": 1025.0
+    },
+    {
+      "time": "2026-12-30T04:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 20.8,
+      "pressure_msl_hpa": 1025.2
+    },
+    {
+      "time": "2026-12-30T05:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 21.6,
+      "pressure_msl_hpa": 1025.3
+    },
+    {
+      "time": "2026-12-30T06:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 21.4,
+      "pressure_msl_hpa": 1026.0
+    },
+    {
+      "time": "2026-12-30T07:00",
+      "score": 23,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 20.8,
+      "pressure_msl_hpa": 1026.9
+    },
+    {
+      "time": "2026-12-30T08:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 20.3,
+      "pressure_msl_hpa": 1027.3
+    },
+    {
+      "time": "2026-12-30T09:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 24.1,
+      "pressure_msl_hpa": 1027.6
+    },
+    {
+      "time": "2026-12-30T10:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 10.0,
+      "dewpoint_f": 27.9,
+      "pressure_msl_hpa": 1028.4
+    },
+    {
+      "time": "2026-12-30T11:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 10.0,
+      "dewpoint_f": 30.9,
+      "pressure_msl_hpa": 1028.1
+    },
+    {
+      "time": "2026-12-30T12:00",
+      "score": 22,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 32.4,
+      "pressure_msl_hpa": 1027.6
+    },
+    {
+      "time": "2026-12-30T13:00",
+      "score": 25,
+      "level": "elevated",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 33.3,
+      "pressure_msl_hpa": 1026.3
+    },
+    {
+      "time": "2026-12-30T14:00",
+      "score": 22,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 34.3,
+      "pressure_msl_hpa": 1027.0
+    },
+    {
+      "time": "2026-12-30T15:00",
+      "score": 22,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 35.1,
+      "pressure_msl_hpa": 1027.0
+    },
+    {
+      "time": "2026-12-30T16:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 34.0,
+      "pressure_msl_hpa": 1026.9
+    },
+    {
+      "time": "2026-12-30T17:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 31.3,
+      "pressure_msl_hpa": 1027.3
+    },
+    {
+      "time": "2026-12-30T18:00",
+      "score": 22,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 29.8,
+      "pressure_msl_hpa": 1027.0
+    },
+    {
+      "time": "2026-12-30T19:00",
+      "score": 22,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 28.9,
+      "pressure_msl_hpa": 1026.8
+    },
+    {
+      "time": "2026-12-30T20:00",
+      "score": 22,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 28.2,
+      "pressure_msl_hpa": 1026.7
+    },
+    {
+      "time": "2026-12-30T21:00",
+      "score": 22,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 29.1,
+      "pressure_msl_hpa": 1026.6
+    },
+    {
+      "time": "2026-12-30T22:00",
+      "score": 22,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 27.9,
+      "pressure_msl_hpa": 1025.6
+    },
+    {
+      "time": "2026-12-30T23:00",
+      "score": 25,
+      "level": "elevated",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 26.8,
+      "pressure_msl_hpa": 1025.2
+    },
+    {
+      "time": "2026-12-31T00:00",
+      "score": 22,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 27.0,
+      "pressure_msl_hpa": 1025.3
+    },
+    {
+      "time": "2026-12-31T01:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 25.9,
+      "pressure_msl_hpa": 1026.0
+    },
+    {
+      "time": "2026-12-31T02:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 26.1,
+      "pressure_msl_hpa": 1026.2
+    },
+    {
+      "time": "2026-12-31T03:00",
+      "score": 19,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 27.3,
+      "pressure_msl_hpa": 1026.1
+    },
+    {
+      "time": "2026-12-31T04:00",
+      "score": 23,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 27.1,
+      "pressure_msl_hpa": 1026.2
+    },
+    {
+      "time": "2026-12-31T05:00",
+      "score": 23,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 27.0,
+      "pressure_msl_hpa": 1026.3
+    },
+    {
+      "time": "2026-12-31T06:00",
+      "score": 23,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 25.5,
+      "pressure_msl_hpa": 1027.9
+    },
+    {
+      "time": "2026-12-31T07:00",
+      "score": 23,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 25.7,
+      "pressure_msl_hpa": 1027.2
+    },
+    {
+      "time": "2026-12-31T08:00",
+      "score": 23,
+      "level": "quiet",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 26.2,
+      "pressure_msl_hpa": 1026.6
+    },
+    {
+      "time": "2026-12-31T09:00",
+      "score": 30,
+      "level": "elevated",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 27.1,
+      "pressure_msl_hpa": 1026.8
+    },
+    {
+      "time": "2026-12-31T10:00",
+      "score": 30,
+      "level": "elevated",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 28.8,
+      "pressure_msl_hpa": 1026.7
+    },
+    {
+      "time": "2026-12-31T11:00",
+      "score": 30,
+      "level": "elevated",
+      "cape_jkg": 0.0,
+      "dewpoint_f": 29.8,
+      "pressure_msl_hpa": 1025.8
+    }
+  ],
+  "chart": "visuals/latest/pre-tornado-clark-trend.png",
+  "hub": "https://midwestsds.com/msds-data-hub.html#pre-tornado",
+  "official_sources": [
+    "https://www.weather.gov/",
+    "https://www.spc.noaa.gov/",
+    "https://alerts.weather.gov/"
+  ],
+  "curator": "Aerostratospheric"
+}
