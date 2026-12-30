@@ -80,9 +80,19 @@ jobs:
                       if i < len(cols):
                           row[h] = cols[i]
                   rows.append(row)
-              # keep last 48 rows (~2 days of hourly-ish)
-              recent = rows[-48:] if len(rows) > 48 else rows
-              latest = recent[-1] if recent else {}
+              # NDBC realtime2 files list the newest observation first, so the
+              # first rows are the latest. Sort by timestamp (newest first) so the
+              # result is correct regardless of file order, then keep ~2 days.
+              def _row_time(r):
+                  try:
+                      y = r.get("#YY") or r.get("YY")
+                      return (int(y), int(r.get("MM")), int(r.get("DD")), int(r.get("hh")), int(r.get("mm") or 0))
+                  except Exception:
+                      return None
+              timed = [r for r in rows if _row_time(r) is not None]
+              timed.sort(key=_row_time, reverse=True)
+              recent = timed[:48]
+              latest = recent[0] if recent else {}
               # Map common fields into clean observation
               obs = {
                   "station_id": sid,
