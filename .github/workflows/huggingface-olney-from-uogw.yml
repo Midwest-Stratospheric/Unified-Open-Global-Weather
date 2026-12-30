@@ -1,0 +1,104 @@
+name: Hourly Hugging Face sync (Olney Illinois dataset via UOGW secrets)
+
+# The olney-il-data repo has no HF_TOKEN secret; this repo does.
+# Copies data files only. No code from the other repo is run, and nothing is
+# written to the uogw dataset or to this repository.
+on:
+  schedule:
+    # Hourly at :41 UTC, after the :17 collector run in olney-il-data.
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: olney-il-data-huggingface-from-uogw
+  cancel-in-progress: false
+
+jobs:
+  sync-olney:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out Olney dataset files only
+        uses: actions/checkout@v4
+        with:
+          repository: Midwest-Stratospheric/olney-il-data
+          path: olney-source
+          fetch-depth: 1
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Hugging Face client
+        run: pip install --quiet "huggingface_hub>=0.24"
+
+      - name: Stage data files to publish
+        run: |
+          set -euo pipefail
+          SRC=olney-source
+          OUT="$RUNNER_TEMP/olney-publish"
+          mkdir -p "$OUT/data" "$OUT/docs"
+          # Copy data files only, from an allowlist. Scripts and workflows are never copied or run.
+          for base in air_quality_hourly.csv air_quality_hourly.parquet airport_daily.csv airport_daily.parquet alerts_active.json alerts_history.csv alerts_history.parquet climate_daily_olney_2s.csv climate_daily_olney_2s.parquet climate_normals_daily.csv climate_normals_daily.parquet current_observation.json drought_weekly_richland.csv drought_weekly_richland.parquet forecast_hourly.json forecast_periods.json frost_dates.csv frost_dates.parquet frost_outlook.json frost_summary.json growing_degree_days.csv growing_degree_days.parquet latest.json observations_hourly.parquet observations_hourly_recent.csv observations_hourly_recent.parquet precipitation_cocorahs.csv precipitation_cocorahs.parquet rainfall_totals.json rivers_daily.csv rivers_daily.parquet rivers_latest.csv rivers_latest.parquet soil_et_daily.csv soil_et_daily.parquet spray_fieldwork_screening.csv spray_fieldwork_screening.parquet stations.csv stations.parquet status.json storm_reports_near_olney.csv storm_reports_near_olney.parquet storm_reports_today.json sun_moon.csv sun_moon.parquet upper_air_soundings.csv upper_air_soundings.parquet usda_crop_estimates_richland.csv usda_crop_estimates_richland.parquet uv_hourly_forecast.csv uv_hourly_forecast.parquet uv_latest.json observations_hourly_archive.json; do
+            if [ -f "$SRC/data/$base" ] && [ ! -L "$SRC/data/$base" ]; then cp "$SRC/data/$base" "$OUT/data/$base"; fi
+          done
+          for required in latest.json airport_daily.csv soil_et_daily.csv stations.csv; do
+            test -s "$OUT/data/$required"
+          done
+          for f in DATA_DICTIONARY.md SOURCES_AND_LICENSES.md CITATION.md; do
+            test -f "$SRC/docs/$f" && cp "$SRC/docs/$f" "$OUT/docs/$f"
+          done
+          cp "$SRC/LICENSE-DATA" "$OUT/LICENSE-DATA"
+          cp "$SRC/README.md" "$OUT/GITHUB_README.md"
+          cp "$SRC/huggingface/README.md" "$OUT/README.md"
+          test -s "$OUT/data/latest.json"
+          test -s "$OUT/README.md"
+          git -C "$SRC" rev-parse HEAD > "$RUNNER_TEMP/olney-commit"
+          find "$OUT" -type f | sort
+
+      - name: Publish to Hugging Face dataset aerostratospheric/olney-il-data
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: aerostratospheric/olney-il-data
+          OLNEY_COMMIT_FILE: ${{ runner.temp }}/olney-commit
+          PUBLISH_DIR: ${{ runner.temp }}/olney-publish
+        run: |
+          set -euo pipefail
+          test -n "${HF_TOKEN}" || { echo "HF_TOKEN missing on UOGW repo"; exit 1; }
+          test "${HF_REPO}" = "aerostratospheric/olney-il-data"
+          python - << 'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from huggingface_hub import HfApi
+
+          repo = os.environ["HF_REPO"]
+          out = os.environ["PUBLISH_DIR"]
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          api.create_repo(repo_id=repo, repo_type="dataset", private=False, exist_ok=True)
+
+          commit = open(os.environ["OLNEY_COMMIT_FILE"]).read().strip()
+          stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          status = {
+              "source": "https://github.com/Midwest-Stratospheric/olney-il-data",
+              "hf_repo": f"https://huggingface.co/datasets/{repo}",
+              "live_page": "https://www.midwestsds.com/olney-data.html",
+              "synced_utc": stamp,
+              "github_commit": commit,
+              "synced_by": "Unified-Open-Global-Weather workflow huggingface-olney-from-uogw.yml",
+          }
+          with open(os.path.join(out, "sync-status.json"), "w") as fh:
+              json.dump(status, fh, indent=2)
+              fh.write("\n")
+
+          info = api.upload_folder(
+              repo_id=repo,
+              repo_type="dataset",
+              folder_path=out,
+              commit_message=f"data(olney): sync {stamp}",
+          )
+          print("Uploaded:", getattr(info, "commit_url", info))
+          PY
