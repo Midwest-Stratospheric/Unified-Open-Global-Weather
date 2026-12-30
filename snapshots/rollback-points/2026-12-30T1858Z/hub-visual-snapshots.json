@@ -1,0 +1,187 @@
+{
+  "schema": "uogw.hub_visual_snapshots.v1",
+  "ok": true,
+  "date_utc": "2026-12-30",
+  "generated_at_utc": "2026-12-30T17:19:42Z",
+  "heat": {
+    "title": "Heat & humidity snapshot",
+    "global_temp_f": {
+      "n": 32,
+      "min": 9.0,
+      "max": 89.1,
+      "mean": 55.241,
+      "median": 50.5,
+      "pstdev": 22.226
+    },
+    "global_rh": {
+      "n": 32,
+      "min": 35.0,
+      "max": 98.0,
+      "mean": 70.125,
+      "median": 74.5,
+      "pstdev": 17.998
+    },
+    "casey_temp_f": {
+      "n": 24,
+      "min": 27.3,
+      "max": 38.1,
+      "mean": 32.692,
+      "median": 31.55,
+      "pstdev": 3.09
+    },
+    "heat_index_flags": [
+      {
+        "name": "Lagos, NG",
+        "temperature_f": 89.1,
+        "relative_humidity_pct": 65,
+        "heat_index_f": 100.3,
+        "level": "extreme_caution"
+      },
+      {
+        "name": "Jakarta, ID",
+        "temperature_f": 84.2,
+        "relative_humidity_pct": 81,
+        "heat_index_f": 94.9,
+        "level": "extreme_caution"
+      }
+    ],
+    "extremes": {
+      "hottest": {
+        "name": "Lagos, NG",
+        "id": "lagos_ng",
+        "temperature_c": 31.7,
+        "temperature_f": 89.1,
+        "lat": 6.5244,
+        "lon": 3.3792,
+        "country": "NG"
+      },
+      "coldest": {
+        "name": "Anchorage, AK, US",
+        "id": "anchorage_us",
+        "temperature_c": -12.8,
+        "temperature_f": 9.0,
+        "lat": 61.2181,
+        "lon": -149.9003,
+        "country": "US"
+      }
+    }
+  },
+  "marine": {
+    "title": "Marine NDBC snapshot",
+    "station_count": 6,
+    "rows": [
+      {
+        "station": "46026",
+        "wave_height_m": 4.3,
+        "water_temp_f": 64.9,
+        "air_temp_f": null
+      },
+      {
+        "station": "44025",
+        "wave_height_m": 1.6,
+        "water_temp_f": 59.2,
+        "air_temp_f": null
+      },
+      {
+        "station": "46013",
+        "wave_height_m": null,
+        "water_temp_f": null,
+        "air_temp_f": 61.9
+      },
+      {
+        "station": "46042",
+        "wave_height_m": null,
+        "water_temp_f": 68.2,
+        "air_temp_f": 62.2
+      },
+      {
+        "station": "41008",
+        "wave_height_m": null,
+        "water_temp_f": null,
+        "air_temp_f": 58.6
+      },
+      {
+        "station": "46029",
+        "wave_height_m": null,
+        "water_temp_f": 54.7,
+        "air_temp_f": 55.4
+      }
+    ]
+  },
+  "casey": {
+    "title": "Casey local conditions",
+    "date": "2026-12-29",
+    "observation_count": 24,
+    "temp_f_min": 27.3,
+    "temp_f_max": 38.1,
+    "temp_f_mean": 32.7,
+    "hourly": [
+      {
+        "time": "2026-12-29T12:00",
+        "temperature_f": 37.9,
+        "humidity": 86
+      },
+      {
+        "time": "2026-12-29T13:00",
+        "temperature_f": 37.9,
+        "humidity": 87
+      },
+      {
+        "time": "2026-12-29T14:00",
+        "temperature_f": 38.1,
+        "humidity": 80
+      },
+      {
+        "time": "2026-12-29T15:00",
+        "temperature_f": 37.9,
+        "humidity": 79
+      },
+      {
+        "time": "2026-12-29T16:00",
+        "temperature_f": 36.7,
+        "humidity": 84
+      },
+      {
+        "time": "2026-12-29T17:00",
+        "temperature_f": 34.3,
+        "humidity": 87
+      },
+      {
+        "time": "2026-12-29T18:00",
+        "temperature_f": 32.2,
+        "humidity": 88
+      },
+      {
+        "time": "2026-12-29T19:00",
+        "temperature_f": 30.0,
+        "humidity": 90
+      },
+      {
+        "time": "2026-12-29T20:00",
+        "temperature_f": 29.3,
+        "humidity": 89
+      },
+      {
+        "time": "2026-12-29T21:00",
+        "temperature_f": 29.1,
+        "humidity": 92
+      },
+      {
+        "time": "2026-12-29T22:00",
+        "temperature_f": 29.1,
+        "humidity": 91
+      },
+      {
+        "time": "2026-12-29T23:00",
+        "temperature_f": 27.3,
+        "humidity": 87
+      }
+    ]
+  },
+  "charts": {
+    "heat": "visuals/latest/hub-heat-cities.png",
+    "pressure": "visuals/latest/pressure-wind-sample.png",
+    "marine": "visuals/latest/hub-marine-waves.png",
+    "casey": "visuals/latest/hub-casey-recent.png"
+  }
+}
