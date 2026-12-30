@@ -1,0 +1,100 @@
+name: Hourly Hugging Face sync (Planetary Stability Score via UOGW secrets)
+
+# The planetary-stability-score repo has no HF_TOKEN secret; this repo does.
+# Copies data files only. No code from the other repo is run, and nothing is
+# written to the uogw dataset or to this repository.
+on:
+  schedule:
+    # Hourly at :47 UTC, after the :23 collector run in planetary-stability-score.
+    - cron: "47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: planetary-stability-huggingface-from-uogw
+  cancel-in-progress: false
+
+jobs:
+  sync-planetary-stability:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out Planetary Stability Score data (files only)
+        uses: actions/checkout@v4
+        with:
+          repository: Midwest-Stratospheric/planetary-stability-score
+          path: pss-source
+          fetch-depth: 1
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Hugging Face client
+        run: pip install --quiet "huggingface_hub>=0.24"
+
+      - name: Stage data files to publish
+        run: |
+          set -euo pipefail
+          SRC=pss-source
+          OUT="$RUNNER_TEMP/pss-publish"
+          mkdir -p "$OUT/data" "$OUT/docs"
+          # Copy data files only, from an allowlist. Scripts and workflows are never copied or run.
+          for f in scores.csv scores.parquet stations.csv stations.parquet last_collection.json; do
+            test -f "$SRC/data/$f" && cp "$SRC/data/$f" "$OUT/data/$f"
+          done
+          for f in METHODOLOGY.md DATA_DICTIONARY.md SOURCES_AND_LICENSING.md; do
+            test -f "$SRC/docs/$f" && cp "$SRC/docs/$f" "$OUT/docs/$f"
+          done
+          cp "$SRC/LICENSE-DATA" "$OUT/LICENSE-DATA"
+          cp "$SRC/huggingface/README.md" "$OUT/README.md"
+          test -s "$OUT/data/scores.csv"
+          test -s "$OUT/README.md"
+          git -C "$SRC" rev-parse HEAD > "$RUNNER_TEMP/pss-commit"
+          find "$OUT" -type f | sort
+
+      - name: Publish to Hugging Face dataset aerostratospheric/planetary-stability-score
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: aerostratospheric/planetary-stability-score
+          PSS_COMMIT_FILE: ${{ runner.temp }}/pss-commit
+          PUBLISH_DIR: ${{ runner.temp }}/pss-publish
+        run: |
+          set -euo pipefail
+          test -n "${HF_TOKEN}" || { echo "HF_TOKEN missing on UOGW repo"; exit 1; }
+          test "${HF_REPO}" = "aerostratospheric/planetary-stability-score"
+          python - << 'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from huggingface_hub import HfApi
+
+          repo = os.environ["HF_REPO"]
+          out = os.environ["PUBLISH_DIR"]
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          api.create_repo(repo_id=repo, repo_type="dataset", private=False, exist_ok=True)
+
+          commit = open(os.environ["PSS_COMMIT_FILE"]).read().strip()
+          stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          status = {
+              "source": "https://github.com/Midwest-Stratospheric/planetary-stability-score",
+              "hf_repo": f"https://huggingface.co/datasets/{repo}",
+              "live_score": "https://www.midwestsds.com/planetary-stability.html",
+              "synced_utc": stamp,
+              "github_commit": commit,
+              "synced_by": "Unified-Open-Global-Weather workflow huggingface-planetary-stability-from-uogw.yml",
+          }
+          with open(os.path.join(out, "sync-status.json"), "w") as fh:
+              json.dump(status, fh, indent=2)
+              fh.write(chr(10))
+
+          info = api.upload_folder(
+              repo_id=repo,
+              repo_type="dataset",
+              folder_path=out,
+              commit_message=f"data(planetary-stability): sync {stamp}",
+          )
+          print("Uploaded:", getattr(info, "commit_url", info))
+          PY
