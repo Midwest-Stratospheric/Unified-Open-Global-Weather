@@ -1,31 +1,13 @@
-# Citation
+# How to Cite Unified Open Global Weather (UOGW)
 
-## Cite UOGW
+## Software and Dataset Release (v1.20.0)
 
-> Midwest Stratospheric Data Systems (2026). Unified Open Global Weather (UOGW). https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather
+Higgs, J. D. (2026). Unified Open Global Weather (UOGW) (Version 1.20.0) [Computer software and dataset]. Aerostratospheric Incorporated. https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather/releases/tag/v1.20.0 (ORCID: 0009-0008-0022-6241; Zenodo DOI pending repository integration)
 
-## Always cite upstream sources
+## Main Technical Paper
 
-Examples:
+Higgs, J. D. (2026). Unified Open Global Weather (UOGW): An Open, Versioned Atmospheric Data Commons and Automated Screening Pipeline. Aerostratospheric Incorporated. https://www.midwestsds.com/research/uogw-paper.html (PDF: https://www.midwestsds.com/research/uogw-paper.pdf)
 
-- NOAA NCEI — IGRA, GHCNd
-- NOAA NDBC — buoy observations
-- Open-Meteo — city samples (CC BY 4.0)
-- NASA GLOBE — citizen science protocols
-- DWD, JMA, BOM, ECCC, and other national services when using their products
-- ECMWF / Copernicus for open reanalysis products
+## Companion Data Quality Paper
 
-UOGW is a **discovery and contribution layer**. Agencies and original projects remain the system of record for their observations.
-
-## License note
-
-Aerostratospheric first-party data and documentation: **CC BY 4.0** (see [`layers/LICENSE`](../layers/LICENSE)).  
-Third-party data keeps its own terms; see [`layers/ATTRIBUTION.md`](../layers/ATTRIBUTION.md). Code is not licensed under CC BY 4.0.
-
-## Contact
-
-Published by Aerostratospheric, Olney, Illinois.  
-launchcontrol@midwestsds.com  
-https://www.midwestsds.com  
-
-NASA GLOBE: **GO-4VW9B** · Ham: **KE9CFY**
+Higgs, J. D. (2026). Data Quality in Unified Open Global Weather (UOGW): Source Audits, Statistical Screening, and Snapshot Reproducibility. Aerostratospheric Incorporated. https://www.midwestsds.com/research/uogw-data-quality.html (PDF: https://www.midwestsds.com/research/uogw-data-quality.pdf)
