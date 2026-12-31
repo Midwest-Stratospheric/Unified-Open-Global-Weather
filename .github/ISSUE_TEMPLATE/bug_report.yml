@@ -1,0 +1,46 @@
+name: Bug report
+description: Report something in UOGW that is broken, missing, or wrong.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep UOGW reliable. Please do not include passwords, API keys, or personal data.
+  - type: input
+    id: area
+    attributes:
+      label: Where did it happen?
+      description: File path, workflow name, endpoint, or page.
+      placeholder: "data/latest/anomaly-report.json"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What you saw and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+  - type: input
+    id: version
+    attributes:
+      label: UOGW version or commit
+      placeholder: "v1.20.0"
+  - type: input
+    id: time
+    attributes:
+      label: When did you see it? (Central Time)
+      placeholder: "2026-12-31 1:00 PM CT"
+  - type: input
+    id: credit
+    attributes:
+      label: Name for contributor credit (optional)
+      description: If you would like to be credited by name on the contributors list, write your name here.

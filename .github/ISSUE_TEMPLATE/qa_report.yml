@@ -1,0 +1,45 @@
+name: QA report
+description: Report a data quality check, such as an outlier, gap, stale feed, or mismatch between sources.
+title: "qa: "
+labels: ["qa"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        QA reports help us check UOGW data. Accepted QA contributions are credited by name on the contributors list if you agree to be named.
+  - type: input
+    id: file
+    attributes:
+      label: File or endpoint checked
+      placeholder: "data/latest/global-cities.json"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: UOGW version, release tag, or snapshot date
+      placeholder: "v1.20.0 or snapshots/2026-12-31"
+  - type: dropdown
+    id: finding
+    attributes:
+      label: Type of finding
+      options:
+        - Outlier or implausible value
+        - Missing data or gap
+        - Stale feed
+        - Mismatch between sources
+        - Metadata or attribution problem
+        - No problem found (check passed)
+        - Other
+  - type: textarea
+    id: details
+    attributes:
+      label: What did you find?
+      description: Include values, timestamps, and how you checked.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name for contributor credit (optional)
+      description: Leave blank if you prefer not to be named.

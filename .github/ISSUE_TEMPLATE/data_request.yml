@@ -1,0 +1,39 @@
+name: Data request
+description: Ask for a dataset, time range, format, or source to be added or made easier to use.
+title: "data request: "
+labels: ["data request"]
+body:
+  - type: textarea
+    id: dataset
+    attributes:
+      label: What data do you need?
+      description: Describe the dataset, layer, station, or region.
+    validations:
+      required: true
+  - type: input
+    id: range
+    attributes:
+      label: Time range
+      placeholder: "August 2026 to December 2026"
+  - type: dropdown
+    id: format
+    attributes:
+      label: Preferred format
+      options:
+        - JSON
+        - CSV
+        - ZIP release package
+        - Other
+  - type: input
+    id: source
+    attributes:
+      label: Source or license notes (if you are suggesting a new source)
+      description: Include the authority URL and license if known. UOGW only accepts public, redistributable data.
+  - type: textarea
+    id: use
+    attributes:
+      label: How will you use it?
+  - type: input
+    id: credit
+    attributes:
+      label: Name for contributor credit (optional)

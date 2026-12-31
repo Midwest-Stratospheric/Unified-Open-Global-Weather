@@ -1,0 +1,120 @@
+name: Monthly UOGW Release
+
+# Monthly product release for UOGW. Runs on GitHub Actions only, with no outside service.
+# 1. Picks the next patch version (v1.20.0 -> v1.20.1). The weekly release keeps bumping the minor number.
+# 2. Bumps the version in CITATION.cff, codemeta.json and .zenodo.json.
+# 3. Rebuilds CHANGELOG.md from conventional commits and the published release notes.
+# 4. Commits, tags, and publishes a GitHub release whose notes credit the contributors.
+# Skips if a monthly release was already published in the current Central Time month,
+# unless run manually with force = true.
+
+on:
+  schedule:
+    - cron: "0 15 1 * *"
+  workflow_dispatch:
+    inputs:
+      exact_version:
+        description: "Optional exact version without v prefix (for example 1.21.0). Leave empty to bump the patch number."
+        required: false
+        type: string
+        default: ""
+      force:
+        description: "Release even if a monthly release already exists this month"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uogw-monthly-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+
+      - name: Decide version
+        id: meta
+        env:
+          EXACT: ${{ github.event.inputs.exact_version || '' }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+        run: |
+          set -euo pipefail
+          git fetch --tags --force
+          MONTH=$(TZ=America/Chicago date +%Y-%m)
+          echo "month=$MONTH" >> "$GITHUB_OUTPUT"
+          if [ -n "$EXACT" ]; then
+            VER="${EXACT#v}"
+          else
+            VER=$(python3 scripts/bump_version.py --print-next)
+          fi
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+          echo "tag=v$VER" >> "$GITHUB_OUTPUT"
+          SKIP=false
+          if git rev-parse "v$VER" >/dev/null 2>&1; then
+            echo "Tag v$VER already exists."
+            SKIP=true
+          fi
+          if [ "$FORCE" != "true" ] && git for-each-ref --format='%(contents:subject)' 'refs/tags/v*' | grep -qx "UOGW monthly release $MONTH"; then
+            echo "A monthly release already exists for $MONTH."
+            SKIP=true
+          fi
+          echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
+          echo "Next monthly version: v$VER (skip=$SKIP)"
+
+      - name: Bump version metadata and rebuild changelog
+        if: steps.meta.outputs.skip == 'false'
+        run: |
+          set -euo pipefail
+          DATE=$(TZ=America/Chicago date +%Y-%m-%d)
+          python3 scripts/bump_version.py --set "${{ steps.meta.outputs.version }}" --date "$DATE"
+          python3 scripts/freshness_badge.py
+          python3 scripts/build_changelog.py --next "${{ steps.meta.outputs.version }}"
+          python3 scripts/build_changelog.py --notes "${{ steps.meta.outputs.version }}" --out /tmp/monthly-notes.md
+          {
+            echo ""
+            echo "Product page: https://www.midwestsds.com/uogw.html"
+            echo "Changelog: https://www.midwestsds.com/uogw-changelog.html"
+            echo "Contributors: https://www.midwestsds.com/uogw-contributors.html"
+          } >> /tmp/monthly-notes.md
+
+      - name: Commit, tag, and push
+        if: steps.meta.outputs.skip == 'false'
+        run: |
+          set -euo pipefail
+          TAG="${{ steps.meta.outputs.tag }}"
+          MONTH="${{ steps.meta.outputs.month }}"
+          git config user.name "uogw-bot"
+          git config user.email "bot@midwestsds.com"
+          git add CITATION.cff codemeta.json .zenodo.json CHANGELOG.md status/version-badge.json status/freshness-badge.json
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "release(${TAG}): monthly release, changelog and citation version bump"
+          fi
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then break; fi
+            echo "Push retry $i"
+            sleep $((i * 5))
+          done
+          git tag -a "$TAG" -m "UOGW monthly release $MONTH"
+          git push origin "$TAG"
+
+      - name: Publish GitHub release
+        if: steps.meta.outputs.skip == 'false'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: UOGW ${{ steps.meta.outputs.tag }} (monthly)
+          body_path: /tmp/monthly-notes.md
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

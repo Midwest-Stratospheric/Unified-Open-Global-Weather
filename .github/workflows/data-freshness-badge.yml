@@ -1,0 +1,54 @@
+name: UOGW Data Freshness Badge
+
+# Refreshes status/freshness-badge.json and status/version-badge.json, which power the
+# shields.io endpoint badges in the README and on the UOGW product page.
+# Runs on GitHub Actions only.
+
+on:
+  schedule:
+    - cron: "35 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "status/last_update.json"
+      - "CITATION.cff"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uogw-freshness-badge
+  cancel-in-progress: false
+
+jobs:
+  badge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+
+      - name: Build badges
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          python3 scripts/freshness_badge.py
+
+      - name: Commit if changed
+        run: |
+          set -euo pipefail
+          git config user.name "uogw-bot"
+          git config user.email "bot@midwestsds.com"
+          git add status/freshness-badge.json status/version-badge.json
+          if git diff --cached --quiet; then
+            echo "Badges unchanged."
+            exit 0
+          fi
+          git commit -m "chore(status): refresh data freshness and version badges"
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main
+            sleep $((i * 5))
+          done
+          exit 1

@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest a new layer, product, chart, or improvement for UOGW.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like UOGW to do?
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change is it?
+      options:
+        - New data source or layer
+        - Data product or derived field
+        - Charts or visuals
+        - Documentation
+        - Automation or tooling
+        - Other
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything else we should know?
+  - type: input
+    id: credit
+    attributes:
+      label: Name for contributor credit (optional)
+      description: If you would like to be credited by name on the contributors list, write your name here.

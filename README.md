@@ -19,6 +19,11 @@ license_link: https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weath
 [![Visuals](https://img.shields.io/badge/charts-°F-00d4ff)](./visuals/latest/)
 [![Weekly report](https://img.shields.io/badge/reports-weekly-0ea5e9)](./reports/)
 [![Contributing](https://img.shields.io/badge/contributing-welcome-8b5cf6)](./CONTRIBUTING.md)
+[![UOGW version](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMidwest-Stratospheric%2FUnified-Open-Global-Weather%2Fmain%2Fstatus%2Fversion-badge.json)](https://www.midwestsds.com/uogw.html)
+[![Data freshness](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMidwest-Stratospheric%2FUnified-Open-Global-Weather%2Fmain%2Fstatus%2Ffreshness-badge.json)](./status/last_update.json)
+[![Contributors](https://img.shields.io/badge/contributors-UOGW-orange)](./CONTRIBUTORS.md)
+
+**Product page:** https://www.midwestsds.com/uogw.html · [Changelog](https://www.midwestsds.com/uogw-changelog.html) · [Roadmap](https://www.midwestsds.com/uogw-roadmap.html) · [Contributors](https://www.midwestsds.com/uogw-contributors.html)  
 
 **Start here:** [`science-package.json`](./data/latest/science-package.json) · [`science-analytics.json`](./data/latest/science-analytics.json) · [`hub-endpoints.json`](./data/latest/hub-endpoints.json) · [`docs/DATA_PACKAGES.md`](./docs/DATA_PACKAGES.md)  
 **Data Hub:** https://midwestsds.com/msds-data-hub.html  
