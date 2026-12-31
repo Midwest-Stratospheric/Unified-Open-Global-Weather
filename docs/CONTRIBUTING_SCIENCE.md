@@ -20,4 +20,4 @@ UOGW is curated by **Midwest Stratospheric Data Systems** as an open multi-layer
 
 ## Contact
 
-launchcontrol@midwestsds.com · https://www.midwestsds.com
+launchcontrol@midwestsds.com · https://www.aerostratospheric.com

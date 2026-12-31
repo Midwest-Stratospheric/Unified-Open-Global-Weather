@@ -3,7 +3,7 @@
 **Generated:** 2026-11-02 19:56 UTC
 **Curator:** Aerostratospheric
 **Repository:** https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather
-**Data Hub:** https://midwestsds.com/msds-data-hub.html
+**Data Hub:** https://www.aerostratospheric.com/msds-data-hub.html
 
 ---
 

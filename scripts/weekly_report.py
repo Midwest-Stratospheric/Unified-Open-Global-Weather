@@ -83,7 +83,7 @@ def main() -> int:
     lines.append(f"**Generated:** {now.strftime('%Y-%m-%d %H:%M')} UTC")
     lines.append("**Curator:** Aerostratospheric")
     lines.append("**Repository:** https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather")
-    lines.append("**Data Hub:** https://midwestsds.com/msds-data-hub.html")
+    lines.append("**Data Hub:** https://www.aerostratospheric.com/msds-data-hub.html")
     lines.append("")
     lines.append("---")
     lines.append("")

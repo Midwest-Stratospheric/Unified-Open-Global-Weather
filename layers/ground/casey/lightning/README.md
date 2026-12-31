@@ -28,4 +28,4 @@ This stream also has its own Hugging Face dataset with a full dataset card: http
 
 ## Source and license
 
-Data: Aerostratospheric. CC BY 4.0, attribution "Aerostratospheric (midwestsds.com)". Live panel: https://www.midwestsds.com/msds-data-hub.html#lightning
+Data: Aerostratospheric. CC BY 4.0, attribution "Aerostratospheric (https://www.aerostratospheric.com)". Live panel: https://www.aerostratospheric.com/msds-data-hub.html#lightning

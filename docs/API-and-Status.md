@@ -4,9 +4,9 @@
 
 | Resource | URL |
 |----------|-----|
-| Catalog | https://midwestsds.com/data/v1/catalog.json |
-| Data Hub | https://www.midwestsds.com/portal.html |
-| API docs | https://www.midwestsds.com/api.html |
+| Catalog | https://www.aerostratospheric.com/data/v1/catalog.json |
+| Data Hub | https://www.aerostratospheric.com/portal.html |
+| API docs | https://www.aerostratospheric.com/api.html |
 
 ## GitHub raw endpoints (this repo)
 

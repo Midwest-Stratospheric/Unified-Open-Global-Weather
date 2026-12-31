@@ -52,4 +52,4 @@ https://raw.githubusercontent.com/Midwest-Stratospheric/Unified-Open-Global-Weat
 https://raw.githubusercontent.com/Midwest-Stratospheric/Unified-Open-Global-Weather/main/data/latest/casey-hourly.json
 ```
 
-Curator: Midwest Stratospheric Data Systems · https://www.midwestsds.com
+Curator: Midwest Stratospheric Data Systems · https://www.aerostratospheric.com

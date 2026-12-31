@@ -1,6 +1,6 @@
 # Automations
 
-All schedules run on **GitHub Actions** inside this repository. They do not depend on midwestsds.com being online.
+All schedules run on **GitHub Actions** inside this repository. They do not depend on https://www.aerostratospheric.com being online.
 
 | Workflow | Schedule (UTC) | Output |
 |----------|----------------|--------|

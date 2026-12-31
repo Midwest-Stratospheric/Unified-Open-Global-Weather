@@ -1,7 +1,7 @@
 # Data Quality Assessment Summary (UOGW v1.20.0)
 
-Full companion paper: https://www.midwestsds.com/research/uogw-data-quality.html
-PDF version: https://www.midwestsds.com/research/uogw-data-quality.pdf
+Full companion paper: https://www.aerostratospheric.com/research/uogw-data-quality.html
+PDF version: https://www.aerostratospheric.com/research/uogw-data-quality.pdf
 
 ## Snapshot Evaluated: December 31, 2026
 

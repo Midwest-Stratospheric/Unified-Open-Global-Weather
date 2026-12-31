@@ -19,7 +19,7 @@ def main() -> int:
         "schema": "uogw.hub_endpoints.v1",
         "date_utc": date,
         "generated_at_utc": now_s,
-        "data_hub": "https://midwestsds.com/msds-data-hub.html",
+        "data_hub": "https://www.aerostratospheric.com/msds-data-hub.html",
         "repository": "https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather",
         "raw_base": RAW,
         "endpoints": {

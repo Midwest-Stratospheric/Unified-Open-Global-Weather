@@ -13,4 +13,4 @@ Short plain-language notes for each automated graph. Charts display temperatures
 | `anomaly-severity.png` | Count of UOGW research anomaly flags by severity (alert / watch / info). **Not** an NWS warning product. See [ANOMALY_GUIDE.md](./ANOMALY_GUIDE.md). |
 | `daily-summary-card.png` | One-page snapshot of today's visual package: city count, temperature span, Casey hours, NDBC samples, and anomaly total. |
 
-These descriptions are also embedded under each image in [`latest/CHARTS.md`](./latest/CHARTS.md) and on the [MSDS Data Hub](https://midwestsds.com/msds-data-hub.html).
+These descriptions are also embedded under each image in [`latest/CHARTS.md`](./latest/CHARTS.md) and on the [MSDS Data Hub](https://www.aerostratospheric.com/msds-data-hub.html).

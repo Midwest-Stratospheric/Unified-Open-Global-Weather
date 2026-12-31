@@ -213,7 +213,7 @@ def main() -> int:
             "gfs_casey": "visuals/latest/gfs-casey-forecast.png",
         },
         "curator": "Aerostratospheric",
-        "hub": "https://midwestsds.com/msds-data-hub.html#space-data",
+        "hub": "https://www.aerostratospheric.com/msds-data-hub.html#space-data",
     }
 
     for p in [

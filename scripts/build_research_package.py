@@ -134,7 +134,7 @@ def main() -> int:
         "generated_at_utc": now_s,
         "curator": "Aerostratospheric",
         "repository": "https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather",
-        "data_hub": "https://www.midwestsds.com/portal.html",
+        "data_hub": "https://www.aerostratospheric.com/portal.html",
         "purpose": "Daily multi-layer atmospheric research package.",
         "catalog": {
             "dataset_count": len((catalog.get("datasets") or [])),

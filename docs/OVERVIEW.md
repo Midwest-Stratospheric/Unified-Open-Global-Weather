@@ -1,11 +1,11 @@
 # Unified Open Global Weather (UOGW) Documentation
 
 Version: 1.20.0 (frozen December 31, 2026)
-Curator: Aerostratospheric Incorporated (https://www.midwestsds.com)
+Curator: Aerostratospheric Incorporated (https://www.aerostratospheric.com)
 Author: Jeremy David Higgs (ORCID: 0009-0008-0022-6241)
-Public Documentation: https://www.midwestsds.com/uogw-documentation.html
-Main Technical Paper: https://www.midwestsds.com/research/uogw-paper.html
-Companion Data Quality Paper: https://www.midwestsds.com/research/uogw-data-quality.html
+Public Documentation: https://www.aerostratospheric.com/uogw-documentation.html
+Main Technical Paper: https://www.aerostratospheric.com/research/uogw-paper.html
+Companion Data Quality Paper: https://www.aerostratospheric.com/research/uogw-data-quality.html
 
 ## 1. Overview
 

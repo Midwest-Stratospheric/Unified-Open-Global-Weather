@@ -1,6 +1,6 @@
 # Unified Open Global Weather (UOGW) Wiki
 
-**Curated by [Midwest Stratospheric Data Systems](https://www.midwestsds.com)**
+**Curated by [Midwest Stratospheric Data Systems](https://www.aerostratospheric.com)**
 
 Open multi-layer atmospheric commons — ground, marine, upper-air, stratospheric, satellite, and near-space — with independent daily automations and full attribution.
 
@@ -19,7 +19,7 @@ Open multi-layer atmospheric commons — ground, marine, upper-air, stratospheri
 ## Quick links
 
 - **Repository:** https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather
-- **Data Hub:** https://www.midwestsds.com/portal.html
+- **Data Hub:** https://www.aerostratospheric.com/portal.html
 - **Machine catalog:** [`catalog/catalog.json`](../catalog/catalog.json)
 - **Source registry:** [`sources/registry.json`](../sources/registry.json)
 - **Live status:** [`status/last_update.json`](../status/last_update.json)

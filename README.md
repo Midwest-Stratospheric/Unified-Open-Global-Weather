@@ -9,10 +9,10 @@ license_link: https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weath
 
 # Unified Open Global Weather (UOGW)
 
-**An open atmospheric data commons for research — curated by [Aerostratospheric](https://www.midwestsds.com)**
+**An open atmospheric data commons for research — curated by [Aerostratospheric](https://www.aerostratospheric.com)**
 
 [![License: mixed (see ATTRIBUTION)](https://img.shields.io/badge/license-first--party%20CC%20BY%204.0%20%C2%B7%20third--party%20own%20terms-lightblue.svg)](./layers/ATTRIBUTION.md)
-[![Data Hub](https://img.shields.io/badge/Data%20Hub-midwestsds.com-00d4ff)](https://midwestsds.com/msds-data-hub.html)
+[![Data Hub](https://img.shields.io/badge/Data%20Hub-www.aerostratospheric.com-00d4ff)](https://www.aerostratospheric.com/msds-data-hub.html)
 [![Catalog](https://img.shields.io/badge/catalog-25%2B%20datasets-0a1628)](./catalog/catalog.json)
 [![Anomaly detection](https://img.shields.io/badge/analytics-anomaly%20detection-orange)](./data/latest/anomaly-report.json)
 [![Science analytics](https://img.shields.io/badge/analytics-science%20package-blue)](./data/latest/science-analytics.json)
@@ -21,16 +21,16 @@ license_link: https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weath
 [![Contributing](https://img.shields.io/badge/contributing-welcome-8b5cf6)](./CONTRIBUTING.md)
 
 **Start here:** [`science-package.json`](./data/latest/science-package.json) · [`science-analytics.json`](./data/latest/science-analytics.json) · [`hub-endpoints.json`](./data/latest/hub-endpoints.json) · [`docs/DATA_PACKAGES.md`](./docs/DATA_PACKAGES.md)  
-**Data Hub:** https://midwestsds.com/msds-data-hub.html  
+**Data Hub:** https://www.aerostratospheric.com/msds-data-hub.html  
 **Sibling GIR (hazards / open geospatial):** [aerostratospheric-defense-gir](https://github.com/Midwest-Stratospheric/aerostratospheric-defense-gir)
 
 ---
 
 ## Operation Canis Major
 
-<img src="https://www.midwestsds.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
+<img src="https://www.aerostratospheric.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
 
-This project is part of [Operation Canis Major](https://www.midwestsds.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.midwestsds.com/operation-canis-major.html
+This project is part of [Operation Canis Major](https://www.aerostratospheric.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.aerostratospheric.com/operation-canis-major.html
 
 ## What UOGW is
 

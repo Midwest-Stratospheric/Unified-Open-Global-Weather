@@ -156,7 +156,7 @@ def main() -> int:
             f"{ALOFT_HOURS:.0f} hours), not radar tracking of each balloon."
         ),
         "curator": "Aerostratospheric",
-        "hub": "https://midwestsds.com/msds-data-hub.html#il-radiosondes",
+        "hub": "https://www.aerostratospheric.com/msds-data-hub.html#il-radiosondes",
     }
 
     for p in [

@@ -6,8 +6,8 @@ Higgs, J. D. (2026). Unified Open Global Weather (UOGW) (Version 1.20.0) [Comput
 
 ## Main Technical Paper
 
-Higgs, J. D. (2026). Unified Open Global Weather (UOGW): An Open, Versioned Atmospheric Data Commons and Automated Screening Pipeline. Aerostratospheric Incorporated. https://www.midwestsds.com/research/uogw-paper.html (PDF: https://www.midwestsds.com/research/uogw-paper.pdf)
+Higgs, J. D. (2026). Unified Open Global Weather (UOGW): An Open, Versioned Atmospheric Data Commons and Automated Screening Pipeline. Aerostratospheric Incorporated. https://www.aerostratospheric.com/research/uogw-paper.html (PDF: https://www.aerostratospheric.com/research/uogw-paper.pdf)
 
 ## Companion Data Quality Paper
 
-Higgs, J. D. (2026). Data Quality in Unified Open Global Weather (UOGW): Source Audits, Statistical Screening, and Snapshot Reproducibility. Aerostratospheric Incorporated. https://www.midwestsds.com/research/uogw-data-quality.html (PDF: https://www.midwestsds.com/research/uogw-data-quality.pdf)
+Higgs, J. D. (2026). Data Quality in Unified Open Global Weather (UOGW): Source Audits, Statistical Screening, and Snapshot Reproducibility. Aerostratospheric Incorporated. https://www.aerostratospheric.com/research/uogw-data-quality.html (PDF: https://www.aerostratospheric.com/research/uogw-data-quality.pdf)

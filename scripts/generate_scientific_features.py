@@ -216,7 +216,7 @@ def feature_4_fair_card(scorecard: dict, coverage: dict, now: datetime) -> dict:
         "title": "Unified Open Global Weather daily science package",
         "version_hint": "See GitHub Releases (vMAJOR.MINOR)",
         "repository": "https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather",
-        "data_hub": "https://midwestsds.com/msds-data-hub.html",
+        "data_hub": "https://www.aerostratospheric.com/msds-data-hub.html",
         "license_note": "Derived products often CC BY 4.0; always retain upstream terms",
         "findable": {
             "identifiers": [

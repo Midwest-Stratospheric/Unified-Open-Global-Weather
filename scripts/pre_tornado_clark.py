@@ -363,7 +363,7 @@ def main() -> int:
         "observations": scored["inputs"],
         "trend_hourly": series[:36],
         "chart": "visuals/latest/pre-tornado-clark-trend.png",
-        "hub": "https://midwestsds.com/msds-data-hub.html#pre-tornado",
+        "hub": "https://www.aerostratospheric.com/msds-data-hub.html#pre-tornado",
         "official_sources": [
             "https://www.weather.gov/",
             "https://www.spc.noaa.gov/",

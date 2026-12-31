@@ -1,6 +1,6 @@
 # Hugging Face daily mirror (UOGW)
 
-Published by **[Aerostratospheric](https://www.midwestsds.com/)**, Olney, Illinois.
+Published by **[Aerostratospheric](https://www.aerostratospheric.com/)**, Olney, Illinois.
 
 UOGW and GIR publish to **separate** Hugging Face datasets and model suites under [`aerostratospheric`](https://huggingface.co/aerostratospheric).
 
@@ -16,11 +16,11 @@ UOGW and GIR publish to **separate** Hugging Face datasets and model suites unde
 
 | Resource | Link |
 |----------|------|
-| Home | https://www.midwestsds.com/ |
-| About | https://midwestsds.com/about.html |
-| xDataHub | https://midwestsds.com/msds-data-hub.html |
-| Defense GIR | https://midwestsds.com/aerostratospheric-defense-gir.html |
-| Contact | https://midwestsds.com/contact/ |
+| Home | https://www.aerostratospheric.com/ |
+| About | https://www.aerostratospheric.com/about.html |
+| xDataHub | https://www.aerostratospheric.com/msds-data-hub.html |
+| Defense GIR | https://www.aerostratospheric.com/aerostratospheric-defense-gir.html |
+| Contact | https://www.aerostratospheric.com/contact/ |
 | GitHub | https://github.com/Midwest-Stratospheric |
 | Hugging Face | https://huggingface.co/aerostratospheric |
 

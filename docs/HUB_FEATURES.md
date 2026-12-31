@@ -1,6 +1,6 @@
-# MSDS Data Hub features (mirror of midwestsds.com/msds-data-hub.html)
+# MSDS Data Hub features (mirror of https://www.aerostratospheric.com/msds-data-hub.html)
 
-Public hub: https://midwestsds.com/msds-data-hub.html  
+Public hub: https://www.aerostratospheric.com/msds-data-hub.html  
 Main repository: https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weather
 
 ## Core UOGW products

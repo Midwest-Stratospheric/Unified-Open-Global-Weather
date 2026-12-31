@@ -29,4 +29,4 @@ Daily derived analytics for research and the MSDS Data Hub UI.
 
 ## Hub
 
-https://midwestsds.com/msds-data-hub.html loads `science-analytics.json` for the analytics panel.
+https://www.aerostratospheric.com/msds-data-hub.html loads `science-analytics.json` for the analytics panel.
