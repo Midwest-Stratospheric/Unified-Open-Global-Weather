@@ -12,7 +12,7 @@ license_link: https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weath
 **An open atmospheric data commons for research — curated by [Aerostratospheric](https://www.aerostratospheric.com)**
 
 [![License: mixed (see ATTRIBUTION)](https://img.shields.io/badge/license-first--party%20CC%20BY%204.0%20%C2%B7%20third--party%20own%20terms-lightblue.svg)](./layers/ATTRIBUTION.md)
-[![Data Hub](https://img.shields.io/badge/Data%20Hub-www.aerostratospheric.com-00d4ff)](https://www.aerostratospheric.com/msds-data-hub.html)
+[![Data Hub](https://img.shields.io/badge/Data%20Hub-www.aerostratospheric.com-00d4ff)](https://www.aerostratospheric.com/data-hub.html)
 [![Catalog](https://img.shields.io/badge/catalog-25%2B%20datasets-0a1628)](./catalog/catalog.json)
 [![Anomaly detection](https://img.shields.io/badge/analytics-anomaly%20detection-orange)](./data/latest/anomaly-report.json)
 [![Science analytics](https://img.shields.io/badge/analytics-science%20package-blue)](./data/latest/science-analytics.json)
@@ -21,7 +21,7 @@ license_link: https://github.com/Midwest-Stratospheric/Unified-Open-Global-Weath
 [![Contributing](https://img.shields.io/badge/contributing-welcome-8b5cf6)](./CONTRIBUTING.md)
 
 **Start here:** [`science-package.json`](./data/latest/science-package.json) · [`science-analytics.json`](./data/latest/science-analytics.json) · [`hub-endpoints.json`](./data/latest/hub-endpoints.json) · [`docs/DATA_PACKAGES.md`](./docs/DATA_PACKAGES.md)  
-**Data Hub:** https://www.aerostratospheric.com/msds-data-hub.html  
+**Data Hub:** https://www.aerostratospheric.com/data-hub.html  
 **Sibling GIR (hazards / open geospatial):** [aerostratospheric-defense-gir](https://github.com/Midwest-Stratospheric/aerostratospheric-defense-gir)
 
 ---
@@ -204,7 +204,7 @@ Published by Aerostratospheric, Olney, Illinois. · launchcontrol@midwestsds.com
 
 ## Aerostratospheric pages
 
-- [Data Hub](https://www.aerostratospheric.com/msds-data-hub.html)
+- [Data Hub](https://www.aerostratospheric.com/data-hub.html)
 - [Data handling and publication SOP](https://www.aerostratospheric.com/sop-ops-006-data-handling-and-publication.html)
 - [Standard Operating Procedures library](https://www.aerostratospheric.com/standard-operating-procedures.html)
 - [Research](https://www.aerostratospheric.com/research.html)
