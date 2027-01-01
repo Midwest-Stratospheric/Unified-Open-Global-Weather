@@ -22,12 +22,12 @@ Do not replace a comprehensive commit with a short latest-only window.
 | File | Role |
 |------|------|
 | `station.json` | Site metadata |
-| `latest.json` | Current window stats + daily rollup (2026-11-29 ingest) |
-| `hourly_2026-11-06_2026-11-29.csv` | 544 hours (2026-11-29 ingest) |
-| `2026-11-29.json` | Dated pointer for the 2026-11-29 ingest |
+| `latest.json` | Current window stats + daily rollup (2027-01-01 ingest) |
+| `hourly_2026-12-09_2027-01-01.csv` | 544 hours (2027-01-01 ingest) |
+| `2027-01-01.json` | Dated pointer for the 2027-01-01 ingest |
 | `minutes/YYYY-MM-DD.csv` | Minute CPM/µSv/h for the new window |
-| `hourly_2026-10-09_2026-10-31.csv` | Prior 534-hour window |
-| `2026-10-31.json` | Prior dated pointer |
+| `hourly_2026-11-06_2026-11-29.csv` | Prior window (2026-11-29 ingest) |
+| `2026-11-29.json` | Prior dated pointer |
 
 ## Ingest history
 
@@ -38,8 +38,11 @@ Do not replace a comprehensive commit with a short latest-only window.
 | 2026-10-09 | 2026-09-25 08:05 – 2026-10-09 09:30 | 20,244 | 338 |
 | 2026-10-31 | 2026-10-09 10:00 – 2026-10-31 15:12 | 31,986 | 534 |
 | 2026-11-29 | 2026-11-06 20:38 – 2026-11-29 11:53 | 32,596 | 544 |
+| 2027-01-01 | 2026-12-09 21:11 – 2027-01-01 12:46 | 32,614 | 544 |
 
-Window stats for 2026-11-29 ingest: mean 15.01 CPM / 0.0975 µSv/h (min 2 / max 32 CPM).
+Window stats for 2027-01-01 ingest: mean 14.63 CPM / 0.095 µSv/h (min 2 / max 33 CPM).
+
+For the 2027-01-01 ingest, three export rows were excluded from the derived series: one invalid timestamp, one conflicting duplicate timestamp, and one incomplete final minute. Details are recorded in latest.json under meta.data_quality. The export also has no reading for 2026-12-22 06:45.
 
 ## Units
 
