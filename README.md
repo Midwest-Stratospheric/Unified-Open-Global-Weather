@@ -200,3 +200,12 @@ Published by Aerostratospheric, Olney, Illinois. · launchcontrol@midwestsds.com
 <p align="center">
   <img src="./aero.svg" alt="Aerostratospheric" width="220"/>
 </p>
+
+
+## Aerostratospheric pages
+
+- [Data Hub](https://www.aerostratospheric.com/msds-data-hub.html)
+- [Data handling and publication SOP](https://www.aerostratospheric.com/sop-ops-006-data-handling-and-publication.html)
+- [Standard Operating Procedures library](https://www.aerostratospheric.com/standard-operating-procedures.html)
+- [Research](https://www.aerostratospheric.com/research.html)
+- [How to cite UOGW data](https://www.aerostratospheric.com/contact/knowledgebase.php?article=583)
