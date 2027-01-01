@@ -1,0 +1,710 @@
+{
+  "schema": "uogw.anomaly_report.v2",
+  "date_utc": "2027-01-01",
+  "generated_at_utc": "2027-01-01T17:38:38Z",
+  "curator": "Aerostratospheric",
+  "disclaimer": "Research screening only \u2014 not an official weather warning service.",
+  "methods": {
+    "absolute_thresholds": {
+      "temperature_c": {
+        "alert_high": 40,
+        "watch_high": 35,
+        "watch_low": -20,
+        "alert_low": -30
+      },
+      "pressure_msl_hpa": {
+        "watch_low": 980,
+        "info_high": 1040
+      },
+      "wind_speed_ms": {
+        "watch": 15,
+        "alert": 25
+      },
+      "wave_height_m": {
+        "watch": 4,
+        "alert": 6
+      },
+      "docs": "docs/ANOMALY_METHODS.md",
+      "config": "analytics/anomaly-thresholds.json"
+    },
+    "zscore_normalization": {
+      "z_pop": "(x-mean)/pstdev \u2014 primary trigger at |z|>=2.5 watch, |z|>=3 alert",
+      "z_sample": "(x-mean)/sample_stdev \u2014 reported for comparison",
+      "z_mad": "0.6745*(x-median)/MAD \u2014 robust; watch 3.5 / alert 5.0",
+      "s_range": "(x-mean)/(max-min+eps) \u2014 diagnostic",
+      "percentile": "empirical rank percent in baseline+today"
+    },
+    "examples_doc": "docs/ANOMALY_METHODS.md"
+  },
+  "counts": {
+    "total": 3,
+    "alert": 1,
+    "watch": 2,
+    "info": 0
+  },
+  "anomalies": [
+    {
+      "kind": "low_pressure",
+      "severity": "watch",
+      "subject": "London, UK",
+      "metric": "pressure_msl_hpa",
+      "value": 978.2,
+      "threshold": 980,
+      "detail": "Very low MSLP <= 980 hPa (example: 972 hPa deep low)"
+    },
+    {
+      "kind": "low_pressure",
+      "severity": "watch",
+      "subject": "Paris, FR",
+      "metric": "pressure_msl_hpa",
+      "value": 978.3,
+      "threshold": 980,
+      "detail": "Very low MSLP <= 980 hPa (example: 972 hPa deep low)"
+    },
+    {
+      "kind": "temp_zscore_mad",
+      "severity": "alert",
+      "subject": "Auckland, NZ",
+      "metric": "z_mad",
+      "value": 5.396,
+      "threshold": 5.0,
+      "detail": "Robust MAD z-score |z|>=5 (outlier-resistant)",
+      "extra": {
+        "methods": {
+          "n": 7,
+          "x": 21.6,
+          "z_pop": 2.1668,
+          "z_sample": 2.0061,
+          "z_mad": 5.396,
+          "s_range": 0.6264,
+          "percentile": 87.5,
+          "mean": 19.9714,
+          "median": 20.0,
+          "pstdev": 0.7516,
+          "sample_stdev": 0.8118,
+          "mad": 0.2
+        }
+      }
+    }
+  ],
+  "zscore_by_city": [
+    {
+      "id": "casey_il",
+      "name": "Casey, IL, US",
+      "methods": {
+        "n": 7,
+        "x": 5.4,
+        "z_pop": 1.3091,
+        "z_sample": 1.2119,
+        "z_mad": 1.1382,
+        "s_range": 0.4831,
+        "percentile": 87.5,
+        "mean": 0.7143,
+        "median": -0.0,
+        "pstdev": 3.5795,
+        "sample_stdev": 3.8663,
+        "mad": 3.2
+      }
+    },
+    {
+      "id": "chicago_il",
+      "name": "Chicago, IL, US",
+      "methods": {
+        "n": 7,
+        "x": 1.9,
+        "z_pop": 1.1814,
+        "z_sample": 1.0937,
+        "z_mad": 1.165,
+        "s_range": 0.4211,
+        "percentile": 75.0,
+        "mean": 0.3,
+        "median": -0.0,
+        "pstdev": 1.3544,
+        "sample_stdev": 1.4629,
+        "mad": 1.1
+      }
+    },
+    {
+      "id": "houston_tx",
+      "name": "Houston, TX, US",
+      "methods": {
+        "n": 7,
+        "x": 16.5,
+        "z_pop": 1.9815,
+        "z_sample": 1.8345,
+        "z_mad": 1.7458,
+        "s_range": 0.6704,
+        "percentile": 87.5,
+        "mean": 7.9857,
+        "median": 7.7,
+        "pstdev": 4.297,
+        "sample_stdev": 4.6413,
+        "mad": 3.4
+      }
+    },
+    {
+      "id": "toronto_ca",
+      "name": "Toronto, CA",
+      "methods": {
+        "n": 7,
+        "x": 1.6,
+        "z_pop": 1.2328,
+        "z_sample": 1.1413,
+        "z_mad": 1.0896,
+        "s_range": 0.4478,
+        "percentile": 87.5,
+        "mean": -0.7286,
+        "median": -0.5,
+        "pstdev": 1.8889,
+        "sample_stdev": 2.0402,
+        "mad": 1.3
+      }
+    },
+    {
+      "id": "mexico_city_mx",
+      "name": "Mexico City, MX",
+      "methods": {
+        "n": 7,
+        "x": 8.0,
+        "z_pop": -0.52,
+        "z_sample": -0.4814,
+        "z_mad": -0.0749,
+        "s_range": -0.1617,
+        "percentile": 37.5,
+        "mean": 8.6143,
+        "median": 8.1,
+        "pstdev": 1.1813,
+        "sample_stdev": 1.276,
+        "mad": 0.9
+      }
+    },
+    {
+      "id": "sao_paulo_br",
+      "name": "Sao Paulo, BR",
+      "methods": {
+        "n": 7,
+        "x": 30.5,
+        "z_pop": -0.2764,
+        "z_sample": -0.2559,
+        "z_mad": -0.2998,
+        "s_range": -0.0849,
+        "percentile": 37.5,
+        "mean": 30.8143,
+        "median": 30.9,
+        "pstdev": 1.1369,
+        "sample_stdev": 1.228,
+        "mad": 0.9
+      }
+    },
+    {
+      "id": "buenos_aires_ar",
+      "name": "Buenos Aires, AR",
+      "methods": {
+        "n": 7,
+        "x": 24.9,
+        "z_pop": 0.8792,
+        "z_sample": 0.8139,
+        "z_mad": 1.0713,
+        "s_range": 0.2998,
+        "percentile": 75.0,
+        "mean": 22.7714,
+        "median": 22.2,
+        "pstdev": 2.4212,
+        "sample_stdev": 2.6152,
+        "mad": 1.7
+      }
+    },
+    {
+      "id": "lima_pe",
+      "name": "Lima, PE",
+      "methods": {
+        "n": 7,
+        "x": 27.3,
+        "z_pop": 1.3817,
+        "z_sample": 1.2792,
+        "z_mad": 0.6745,
+        "s_range": 0.4914,
+        "percentile": 87.5,
+        "mean": 26.0714,
+        "median": 26.3,
+        "pstdev": 0.8892,
+        "sample_stdev": 0.9604,
+        "mad": 1.0
+      }
+    },
+    {
+      "id": "london_uk",
+      "name": "London, UK",
+      "methods": {
+        "n": 7,
+        "x": 3.7,
+        "z_pop": -1.8194,
+        "z_sample": -1.6845,
+        "z_mad": -1.4663,
+        "s_range": -0.5812,
+        "percentile": 12.5,
+        "mean": 8.8143,
+        "median": 8.7,
+        "pstdev": 2.8109,
+        "sample_stdev": 3.0361,
+        "mad": 2.3
+      }
+    },
+    {
+      "id": "paris_fr",
+      "name": "Paris, FR",
+      "methods": {
+        "n": 7,
+        "x": 10.8,
+        "z_pop": 0.3767,
+        "z_sample": 0.3487,
+        "z_mad": 0.6745,
+        "s_range": 0.1062,
+        "percentile": 62.5,
+        "mean": 10.3857,
+        "median": 10.4,
+        "pstdev": 1.0999,
+        "sample_stdev": 1.188,
+        "mad": 0.4
+      }
+    },
+    {
+      "id": "berlin_de",
+      "name": "Berlin, DE",
+      "methods": {
+        "n": 7,
+        "x": 6.2,
+        "z_pop": -1.7886,
+        "z_sample": -1.656,
+        "z_mad": -1.8212,
+        "s_range": -0.5552,
+        "percentile": 12.5,
+        "mean": 8.6429,
+        "median": 8.9,
+        "pstdev": 1.3658,
+        "sample_stdev": 1.4752,
+        "mad": 1.0
+      }
+    },
+    {
+      "id": "madrid_es",
+      "name": "Madrid, ES",
+      "methods": {
+        "n": 7,
+        "x": 10.2,
+        "z_pop": -0.0493,
+        "z_sample": -0.0457,
+        "z_mad": 0.0,
+        "s_range": -0.0174,
+        "percentile": 50.0,
+        "mean": 10.3286,
+        "median": 10.2,
+        "pstdev": 2.6053,
+        "sample_stdev": 2.8141,
+        "mad": 2.4
+      }
+    },
+    {
+      "id": "rome_it",
+      "name": "Rome, IT",
+      "methods": {
+        "n": 7,
+        "x": 14.6,
+        "z_pop": 0.7203,
+        "z_sample": 0.6669,
+        "z_mad": 0.6295,
+        "s_range": 0.2281,
+        "percentile": 62.5,
+        "mean": 13.3,
+        "median": 13.2,
+        "pstdev": 1.8048,
+        "sample_stdev": 1.9494,
+        "mad": 1.5
+      }
+    },
+    {
+      "id": "oslo_no",
+      "name": "Oslo, NO",
+      "methods": {
+        "n": 7,
+        "x": 2.4,
+        "z_pop": -0.0719,
+        "z_sample": -0.0666,
+        "z_mad": 0.0,
+        "s_range": -0.0214,
+        "percentile": 50.0,
+        "mean": 2.5714,
+        "median": 2.4,
+        "pstdev": 2.3843,
+        "sample_stdev": 2.5753,
+        "mad": 1.4
+      }
+    },
+    {
+      "id": "stockholm_se",
+      "name": "Stockholm, SE",
+      "methods": {
+        "n": 7,
+        "x": 3.1,
+        "z_pop": -0.9158,
+        "z_sample": -0.8478,
+        "z_mad": -0.6745,
+        "s_range": -0.3524,
+        "percentile": 31.25,
+        "mean": 4.6857,
+        "median": 4.5,
+        "pstdev": 1.7316,
+        "sample_stdev": 1.8703,
+        "mad": 1.4
+      }
+    },
+    {
+      "id": "reykjavik_is",
+      "name": "Reykjavik, IS",
+      "methods": {
+        "n": 7,
+        "x": -3.8,
+        "z_pop": -1.6273,
+        "z_sample": -1.5066,
+        "z_mad": -1.8308,
+        "s_range": -0.4984,
+        "percentile": 12.5,
+        "mean": 0.6857,
+        "median": -0.0,
+        "pstdev": 2.7565,
+        "sample_stdev": 2.9774,
+        "mad": 1.4
+      }
+    },
+    {
+      "id": "moscow_ru",
+      "name": "Moscow, RU",
+      "methods": {
+        "n": 7,
+        "x": 0.8,
+        "z_pop": 0.8629,
+        "z_sample": 0.7989,
+        "z_mad": 0.6745,
+        "s_range": 0.297,
+        "percentile": 75.0,
+        "mean": -0.3286,
+        "median": -0.3,
+        "pstdev": 1.3079,
+        "sample_stdev": 1.4127,
+        "mad": 1.1
+      }
+    },
+    {
+      "id": "istanbul_tr",
+      "name": "Istanbul, TR",
+      "methods": {
+        "n": 7,
+        "x": 13.4,
+        "z_pop": 1.8187,
+        "z_sample": 1.6838,
+        "z_mad": 1.5289,
+        "s_range": 0.5672,
+        "percentile": 87.5,
+        "mean": 9.6,
+        "median": 10.0,
+        "pstdev": 2.0894,
+        "sample_stdev": 2.2568,
+        "mad": 1.5
+      }
+    },
+    {
+      "id": "cairo_eg",
+      "name": "Cairo, EG",
+      "methods": {
+        "n": 7,
+        "x": 19.6,
+        "z_pop": 0.0751,
+        "z_sample": 0.0696,
+        "z_mad": 0.0,
+        "s_range": 0.0268,
+        "percentile": 50.0,
+        "mean": 19.5571,
+        "median": 19.6,
+        "pstdev": 0.5704,
+        "sample_stdev": 0.6161,
+        "mad": 0.6
+      }
+    },
+    {
+      "id": "nairobi_ke",
+      "name": "Nairobi, KE",
+      "methods": {
+        "n": 7,
+        "x": 28.1,
+        "z_pop": 1.2764,
+        "z_sample": 1.1818,
+        "z_mad": 0.9315,
+        "s_range": 0.4655,
+        "percentile": 87.5,
+        "mean": 25.4,
+        "median": 25.2,
+        "pstdev": 2.1153,
+        "sample_stdev": 2.2847,
+        "mad": 2.1
+      }
+    },
+    {
+      "id": "johannesburg_za",
+      "name": "Johannesburg, ZA",
+      "methods": {
+        "n": 7,
+        "x": 26.7,
+        "z_pop": -0.0615,
+        "z_sample": -0.0569,
+        "z_mad": 0.0,
+        "s_range": -0.0201,
+        "percentile": 50.0,
+        "mean": 26.8143,
+        "median": 26.7,
+        "pstdev": 1.8597,
+        "sample_stdev": 2.0087,
+        "mad": 1.4
+      }
+    },
+    {
+      "id": "lagos_ng",
+      "name": "Lagos, NG",
+      "methods": {
+        "n": 7,
+        "x": 30.9,
+        "z_pop": 0.2852,
+        "z_sample": 0.264,
+        "z_mad": 0.0,
+        "s_range": 0.0929,
+        "percentile": 50.0,
+        "mean": 30.7143,
+        "median": 30.9,
+        "pstdev": 0.6512,
+        "sample_stdev": 0.7034,
+        "mad": 0.6
+      }
+    },
+    {
+      "id": "dubai_ae",
+      "name": "Dubai, AE",
+      "methods": {
+        "n": 7,
+        "x": 21.1,
+        "z_pop": -1.4305,
+        "z_sample": -1.3244,
+        "z_mad": -1.0117,
+        "s_range": -0.5368,
+        "percentile": 12.5,
+        "mean": 22.8714,
+        "median": 22.9,
+        "pstdev": 1.2383,
+        "sample_stdev": 1.3376,
+        "mad": 1.2
+      }
+    },
+    {
+      "id": "mumbai_in",
+      "name": "Mumbai, IN",
+      "methods": {
+        "n": 7,
+        "x": 28.1,
+        "z_pop": 1.2716,
+        "z_sample": 1.1773,
+        "z_mad": 1.1382,
+        "s_range": 0.4817,
+        "percentile": 87.5,
+        "mean": 26.0286,
+        "median": 25.4,
+        "pstdev": 1.6289,
+        "sample_stdev": 1.7595,
+        "mad": 1.6
+      }
+    },
+    {
+      "id": "beijing_cn",
+      "name": "Beijing, CN",
+      "methods": {
+        "n": 7,
+        "x": -2.0,
+        "z_pop": 0.5673,
+        "z_sample": 0.5252,
+        "z_mad": 0.1499,
+        "s_range": 0.1964,
+        "percentile": 62.5,
+        "mean": -3.7286,
+        "median": -2.2,
+        "pstdev": 3.0471,
+        "sample_stdev": 3.2913,
+        "mad": 0.9
+      }
+    },
+    {
+      "id": "tokyo_jp",
+      "name": "Tokyo, JP",
+      "methods": {
+        "n": 7,
+        "x": 2.2,
+        "z_pop": -1.5078,
+        "z_sample": -1.396,
+        "z_mad": -2.0235,
+        "s_range": -0.494,
+        "percentile": 12.5,
+        "mean": 3.3857,
+        "median": 3.7,
+        "pstdev": 0.7864,
+        "sample_stdev": 0.8494,
+        "mad": 0.5
+      }
+    },
+    {
+      "id": "seoul_kr",
+      "name": "Seoul, KR",
+      "methods": {
+        "n": 7,
+        "x": -7.3,
+        "z_pop": -1.0935,
+        "z_sample": -1.0124,
+        "z_mad": -1.9441,
+        "s_range": -0.3449,
+        "percentile": 25.0,
+        "mean": -3.4714,
+        "median": -2.4,
+        "pstdev": 3.5013,
+        "sample_stdev": 3.7818,
+        "mad": 1.7
+      }
+    },
+    {
+      "id": "singapore_sg",
+      "name": "Singapore, SG",
+      "methods": {
+        "n": 7,
+        "x": 24.9,
+        "z_pop": 0.2783,
+        "z_sample": 0.2576,
+        "z_mad": 0.0,
+        "s_range": 0.0918,
+        "percentile": 50.0,
+        "mean": 24.7714,
+        "median": 24.9,
+        "pstdev": 0.462,
+        "sample_stdev": 0.499,
+        "mad": 0.2
+      }
+    },
+    {
+      "id": "bangkok_th",
+      "name": "Bangkok, TH",
+      "methods": {
+        "n": 7,
+        "x": 31.4,
+        "z_pop": 1.3854,
+        "z_sample": 1.2827,
+        "z_mad": 0.7358,
+        "s_range": 0.4731,
+        "percentile": 87.5,
+        "mean": 28.5143,
+        "median": 29.0,
+        "pstdev": 2.0829,
+        "sample_stdev": 2.2498,
+        "mad": 2.2
+      }
+    },
+    {
+      "id": "jakarta_id",
+      "name": "Jakarta, ID",
+      "methods": {
+        "n": 7,
+        "x": 28.2,
+        "z_pop": 0.8902,
+        "z_sample": 0.8241,
+        "z_mad": 0.6745,
+        "s_range": 0.273,
+        "percentile": 75.0,
+        "mean": 26.9714,
+        "median": 27.1,
+        "pstdev": 1.3802,
+        "sample_stdev": 1.4908,
+        "mad": 1.1
+      }
+    },
+    {
+      "id": "sydney_au",
+      "name": "Sydney, AU",
+      "methods": {
+        "n": 7,
+        "x": 18.5,
+        "z_pop": -0.8604,
+        "z_sample": -0.7966,
+        "z_mad": -1.0792,
+        "s_range": -0.2582,
+        "percentile": 25.0,
+        "mean": 20.6429,
+        "median": 20.9,
+        "pstdev": 2.4905,
+        "sample_stdev": 2.69,
+        "mad": 1.5
+      }
+    },
+    {
+      "id": "auckland_nz",
+      "name": "Auckland, NZ",
+      "methods": {
+        "n": 7,
+        "x": 21.6,
+        "z_pop": 2.1668,
+        "z_sample": 2.0061,
+        "z_mad": 5.396,
+        "s_range": 0.6264,
+        "percentile": 87.5,
+        "mean": 19.9714,
+        "median": 20.0,
+        "pstdev": 0.7516,
+        "sample_stdev": 0.8118,
+        "mad": 0.2
+      }
+    },
+    {
+      "id": "honolulu_us",
+      "name": "Honolulu, HI, US",
+      "methods": {
+        "n": 7,
+        "x": 21.5,
+        "z_pop": 0.544,
+        "z_sample": 0.5036,
+        "z_mad": 0.0,
+        "s_range": 0.2232,
+        "percentile": 50.0,
+        "mean": 21.1429,
+        "median": 21.5,
+        "pstdev": 0.6565,
+        "sample_stdev": 0.7091,
+        "mad": 0.3
+      }
+    },
+    {
+      "id": "anchorage_us",
+      "name": "Anchorage, AK, US",
+      "methods": {
+        "n": 7,
+        "x": -10.0,
+        "z_pop": 1.1783,
+        "z_sample": 1.0909,
+        "z_mad": 0.6745,
+        "s_range": 0.409,
+        "percentile": 75.0,
+        "mean": -12.9857,
+        "median": -12.8,
+        "pstdev": 2.534,
+        "sample_stdev": 2.737,
+        "mad": 2.8
+      }
+    }
+  ],
+  "inputs": {
+    "global_cities": true,
+    "ndbc": true,
+    "casey": true,
+    "baseline_files_used": 34
+  }
+}
